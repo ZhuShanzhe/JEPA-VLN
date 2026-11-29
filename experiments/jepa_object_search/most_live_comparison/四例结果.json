@@ -1,0 +1,120 @@
+{
+  "accepted_count": 4,
+  "cases": [
+    {
+      "ordinal": 1,
+      "target": "时钟",
+      "quota": 2,
+      "native": {
+        "found": 1,
+        "capped_found": 1,
+        "success": false,
+        "steps": 90,
+        "reports": 2,
+        "reached_during_actionable_states": 1
+      },
+      "retest": {
+        "found": 1,
+        "capped_found": 1,
+        "success": false,
+        "steps": 95,
+        "reports": 2,
+        "reached_during_actionable_states": 1
+      },
+      "identity_overlap": {
+        "retained_instances": 1,
+        "newly_credited": 0,
+        "lost_baseline_instances": 0
+      },
+      "different_from_native_and_executed": 0
+    },
+    {
+      "ordinal": 14,
+      "target": "彩色风景画",
+      "quota": 3,
+      "native": {
+        "found": 0,
+        "capped_found": 0,
+        "success": false,
+        "steps": 300,
+        "reports": 2,
+        "reached_during_actionable_states": 1
+      },
+      "retest": {
+        "found": 1,
+        "capped_found": 1,
+        "success": false,
+        "steps": 300,
+        "reports": 1,
+        "reached_during_actionable_states": 1
+      },
+      "identity_overlap": {
+        "retained_instances": 0,
+        "newly_credited": 1,
+        "lost_baseline_instances": 0
+      },
+      "different_from_native_and_executed": 0
+    },
+    {
+      "ordinal": 21,
+      "target": "镜子",
+      "quota": 3,
+      "native": {
+        "found": 2,
+        "capped_found": 2,
+        "success": false,
+        "steps": 274,
+        "reports": 3,
+        "reached_during_actionable_states": 2
+      },
+      "retest": {
+        "found": 2,
+        "capped_found": 2,
+        "success": false,
+        "steps": 263,
+        "reports": 3,
+        "reached_during_actionable_states": 2
+      },
+      "identity_overlap": {
+        "retained_instances": 2,
+        "newly_credited": 0,
+        "lost_baseline_instances": 0
+      },
+      "different_from_native_and_executed": 7
+    },
+    {
+      "ordinal": 32,
+      "target": "白门",
+      "quota": 3,
+      "native": {
+        "found": 2,
+        "capped_found": 2,
+        "success": false,
+        "steps": 125,
+        "reports": 3,
+        "reached_during_actionable_states": 2
+      },
+      "retest": {
+        "found": 4,
+        "capped_found": 3,
+        "success": true,
+        "steps": 147,
+        "reports": 3,
+        "reached_during_actionable_states": 4
+      },
+      "identity_overlap": {
+        "retained_instances": 2,
+        "newly_credited": 2,
+        "lost_baseline_instances": 0
+      },
+      "different_from_native_and_executed": 0
+    }
+  ],
+  "unscored_prefix": {
+    "ordinal": 39,
+    "target": "灯",
+    "reason": "user_early_stop",
+    "executed_steps": 264,
+    "different_from_native_and_executed": 0
+  }
+}

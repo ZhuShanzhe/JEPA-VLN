@@ -1,5 +1,7 @@
 # 多实例寻物中的前沿选择
 
+[MOST-Nav 四例整屋配对结果与问题记录](most_live_comparison/README.md)
+
 [位置与朝向联合去重对照](revisit_pose_20261129/README.md)
 
 [联合选择观察位置与朝向的闭环对照](joint_audit_20261129/README.md)
