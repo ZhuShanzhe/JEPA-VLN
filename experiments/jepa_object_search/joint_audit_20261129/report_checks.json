@@ -1,0 +1,12 @@
+{
+  "seven": {
+    "unreported / no qualifying size": 5,
+    "unreported / passing box available": 1,
+    "correct / passing box available": 1
+  },
+  "lost": {
+    "unreported / no qualifying size": 2,
+    "unreported / passing box available": 3,
+    "false / passing box available": 1
+  }
+}

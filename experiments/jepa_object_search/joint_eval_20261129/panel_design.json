@@ -1,0 +1,22 @@
+{
+  "groups": {
+    "72": 72,
+    "94": 94
+  },
+  "prior": {
+    "correct": 57,
+    "unreported": 95,
+    "false": 14
+  },
+  "seven": {
+    "turn": 1,
+    "missing_candidate": 2,
+    "seen_candidate": 4
+  },
+  "prespecified_sha256": "9903c76a86de3812085484a10ab33983b3afe17c3e179a21f0a1834c234b9bc1",
+  "task_hashes": {
+    "72": "2113db2980ba3e1165094b6ecf88535cc0b784497716174db02379fa4453f0d9",
+    "94": "b8f8639d6e3dfa6b9e0f47a5cdb993b219612198f3204403e1439e259f3016ea"
+  },
+  "previous_scores_sha256": "81b6c975c459970aa3a8559947977bd1ba787d0110c88514c11ea4f0375f1e88"
+}

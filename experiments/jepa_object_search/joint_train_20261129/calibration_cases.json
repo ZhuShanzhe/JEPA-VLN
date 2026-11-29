@@ -1,0 +1,41 @@
+{
+  "calibration_groups": 72,
+  "by_possible_mapped_endpoint": {
+    "both": {
+      "groups": 16,
+      "old_clear": 6,
+      "new_clear": 15,
+      "new_selected_turn": 4
+    },
+    "neither": {
+      "groups": 32,
+      "old_clear": 0,
+      "new_clear": 0,
+      "new_selected_turn": 19
+    },
+    "only_yaw": {
+      "groups": 17,
+      "old_clear": 2,
+      "new_clear": 7,
+      "new_selected_turn": 11
+    },
+    "only_move": {
+      "groups": 7,
+      "old_clear": 0,
+      "new_clear": 4,
+      "new_selected_turn": 2
+    }
+  },
+  "correct_changes": {
+    "1_to_1": 6,
+    "0_to_0": 44,
+    "0_to_1": 20,
+    "1_to_0": 2
+  },
+  "chosen_motion": {
+    "move_selected": 36,
+    "move_reached": 21,
+    "move_clear": 15
+  },
+  "verified_same_endpoint_triples": 1080
+}

@@ -1,0 +1,26 @@
+{
+  "arm": "joint",
+  "source": {
+    "blocked_reroute_20261129/blocked_inspection.py": "ef39e659ba02c6553356a992b3a23684b0cd864e17990f31bf154a790c7f0cee",
+    "blocked_reroute_20261129/check_contract.py": "28cbcc97ec9e84b0f92eb107a573f360f9c43ba2184e8ef2a890b3004f0d30ab",
+    "blocked_reroute_20261129/new_waypoint.py": "e9ab9de7a1186715326d530c0f0c0c3b79eaeb1aa67c2a55f1fbb231dd97975d",
+    "blocked_eval_20261129/evaluate.py": "3e74502c01907824c914d767cbfe8262d9e57a28d8d46422ab0e036c4eb81a55",
+    "low_eval_20261129/final_panel_design.json": "74ba814708e7fc7687b8953c4bbd658699f8b47ccee02418543d2cccc6b3cf6a",
+    "low_eval_20261129/low_panel.py": "186600608aed3e34e01076a78671664dda39819c39d23adab359d101288157bc",
+    "layout_audit_20261129/inspection.py": "6369f541ffc549de1c489b7151b1f670bf3efd5fddd1d30a1eb7c051bdf141f0",
+    "layout_detour_v2_20261129/grid_policy.py": "235ef395a6c70e8e73645adddae16716cab62eb8807c8d6c36f8d1ab4bc01356",
+    "clarity_fix_20261129/strict_rescue.py": "1103efc49955d569e7c9357d2ada82fe9f34cfe891efb4d271da66377d017221",
+    "low_memory_20261129/low_memory.py": "2adefd0e83e7bc142996ba5fa75efec65144112b5d53e32331c6490aadd02218",
+    "low_route_v2_20261129/low_inspection.py": "c8b3cf15febffe6fb820ba0b9f9c55bd0a2a38943ac3a9cc17a0eb50165fb9a3",
+    "low_route_v2_20261129/equivalent_route.py": "d418ecb6dae638bdff22becdef228f1eeb9c64074f71c18e288ceeb1980d9da4",
+    "joint_eval_20261129/joint_panel.py": "b9759c60ef0f0b4b36a7d00bab2aa17365d9e94c068e7889db83c312e9d4c8e2",
+    "joint_eval_20261129/compare.py": "e47b6fd2fd8095a5f0c0508636257a0d0411096203de4660811e72b8b5cd1d47",
+    "joint_eval_20261129/panel_design.json": "d03278fb615c877713e713e47ad143b36aa7ce616ab30932bf1e7b37eeb78f6c",
+    "blocked_eval_20261129/frozen_freeze.json": "c928ac5e09e8d6232fac4ac22a32f1eeb807e4fbffe6f2e0e3188dbc0ee44a09",
+    "joint_pose_20261129/blocked_inspection.py": "0b98d54d6cf7aeaa9479f2be22ffb0142bd58bdfe59b5a943c406bee1fbb7eae",
+    "joint_pose_20261129/joint_features.py": "b80140f44a563ad6ab8b45850a340c12ce04df29bf156a16b82f94bc5927180d",
+    "joint_pose_20261129/joint_waypoint.py": "e3ec682d08f92509bb8629fc2afb3b7b4370f6bf3082631c389826c20b59b817",
+    "joint_train_20261129/joint_ranker.py": "6e2e9e3ec497881c74200b6877b00f5c9837fe044222041b2ff6c99002cdfcf5",
+    "joint_train_20261129/private_joint.pt": "9814f29a5e7600b482f5a658ced8a1e29f329b9590bc2db35475bf6bbc2679e9"
+  }
+}

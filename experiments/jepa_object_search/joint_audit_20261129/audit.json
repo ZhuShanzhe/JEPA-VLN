@@ -1,0 +1,105 @@
+{
+  "transitions": {
+    "all": {
+      "correct -> correct": 51,
+      "unreported -> unreported": 93,
+      "false -> false": 14,
+      "correct -> unreported": 5,
+      "lost: previous visible True, now visible False": 2,
+      "lost: now unreported": 5,
+      "lost: old turns": 47,
+      "lost: old forward attempts": 36,
+      "lost: old visible level frames": 15,
+      "lost: new turns": 68,
+      "lost: new forward attempts": 34,
+      "lost: new visible level frames": 17,
+      "lost: previous visible True, now visible True": 4,
+      "unreported -> correct": 2,
+      "gained: previous visible True, now visible True": 1,
+      "gained: now correct": 2,
+      "gained: old turns": 27,
+      "gained: old forward attempts": 17,
+      "gained: old visible level frames": 1,
+      "gained: new turns": 19,
+      "gained: new forward attempts": 8,
+      "gained: new visible level frames": 2,
+      "gained: previous visible False, now visible True": 1,
+      "correct -> false": 1,
+      "lost: now false": 1
+    },
+    "72": {
+      "correct -> correct": 26,
+      "unreported -> unreported": 39,
+      "false -> false": 4,
+      "correct -> unreported": 3,
+      "lost: previous visible True, now visible False": 2,
+      "lost: now unreported": 3,
+      "lost: old turns": 23,
+      "lost: old forward attempts": 27,
+      "lost: old visible level frames": 4,
+      "lost: new turns": 35,
+      "lost: new forward attempts": 18,
+      "lost: new visible level frames": 3,
+      "lost: previous visible True, now visible True": 1
+    },
+    "94": {
+      "unreported -> unreported": 54,
+      "false -> false": 10,
+      "correct -> correct": 25,
+      "correct -> unreported": 2,
+      "lost: previous visible True, now visible True": 3,
+      "lost: now unreported": 2,
+      "lost: old turns": 24,
+      "lost: old forward attempts": 9,
+      "lost: old visible level frames": 11,
+      "lost: new turns": 33,
+      "lost: new forward attempts": 16,
+      "lost: new visible level frames": 14,
+      "unreported -> correct": 2,
+      "gained: previous visible True, now visible True": 1,
+      "gained: now correct": 2,
+      "gained: old turns": 27,
+      "gained: old forward attempts": 17,
+      "gained: old visible level frames": 1,
+      "gained: new turns": 19,
+      "gained: new forward attempts": 8,
+      "gained: new visible level frames": 2,
+      "gained: previous visible False, now visible True": 1,
+      "correct -> false": 1,
+      "lost: now false": 1
+    }
+  },
+  "by_house": [
+    {
+      "cases": 24,
+      "before": 7,
+      "after": 7
+    },
+    {
+      "cases": 24,
+      "before": 10,
+      "after": 9
+    },
+    {
+      "cases": 24,
+      "before": 12,
+      "after": 10
+    },
+    {
+      "cases": 26,
+      "before": 6,
+      "after": 5
+    },
+    {
+      "cases": 37,
+      "before": 12,
+      "after": 13
+    },
+    {
+      "cases": 31,
+      "before": 10,
+      "after": 9
+    }
+  ],
+  "identical_prefix_cases": 166
+}

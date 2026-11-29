@@ -1,0 +1,17 @@
+{
+  "template_families": {
+    "pure_turn": 11,
+    "lateral": 108,
+    "bent": 68,
+    "grid": 234
+  },
+  "same_position_different_heading_changes_score": true,
+  "translating_features_match_old_16": true,
+  "blocked_translation_excluded": true,
+  "one_step_pure_turns_in_blocked_fixture": 2,
+  "no_obstruction_actions_equal": true,
+  "actions_charged": 18,
+  "action_budget": 18,
+  "selected": 4,
+  "arrived": 4
+}

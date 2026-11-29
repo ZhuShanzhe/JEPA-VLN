@@ -1,0 +1,28 @@
+{
+  "groups": {
+    "no_witness/unreported/unseen": 3,
+    "chosen/unreported/seen": 1,
+    "alternate/unreported/unseen": 2,
+    "chosen/correct/seen": 1
+  },
+  "by_original_cause": {
+    "seen_candidate": {
+      "alternate/unreported/unseen": 2,
+      "no_witness/unreported/unseen": 1,
+      "chosen/correct/seen": 1
+    },
+    "missing_candidate": {
+      "chosen/unreported/seen": 1,
+      "no_witness/unreported/unseen": 1
+    },
+    "turn": {
+      "no_witness/unreported/unseen": 1
+    }
+  },
+  "endpoint_opportunities": {
+    "groups_with_any_clear_endpoint": 4,
+    "groups_choosing_any_clear_endpoint": 2,
+    "groups_with_clear_other_heading_at_one_selected_position": 0
+  },
+  "protocol": "Seven prespecified unsuccessful cases. Every admitted candidate at every selected recovery decision was physically played from the recorded pose and accumulated low map, including mandatory camera costs. Area counts use a same-instance horizontal frame >=369 pixels along the sequence after a primitive. The online policy may veto or replan before reaching that state. A negative candidate pool is not a proof of impossibility."
+}

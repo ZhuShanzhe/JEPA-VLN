@@ -1,0 +1,20 @@
+{
+  "train": {
+    "turn_only_positions": 142,
+    "turn_only_position_with_yaw_contrast": 62,
+    "translated_positions": 338,
+    "translated_position_with_yaw_contrast": 43,
+    "obstruction_events": 142,
+    "events_with_yaw_contrast": 77,
+    "branches": 7952
+  },
+  "val": {
+    "turn_only_positions": 72,
+    "turn_only_position_with_yaw_contrast": 33,
+    "translated_positions": 194,
+    "translated_position_with_yaw_contrast": 31,
+    "obstruction_events": 72,
+    "events_with_yaw_contrast": 40,
+    "branches": 4032
+  }
+}

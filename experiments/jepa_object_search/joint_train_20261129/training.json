@@ -1,0 +1,272 @@
+{
+  "train": {
+    "houses": 12,
+    "triggers": 142,
+    "candidates": 7952,
+    "turn_only": 1562,
+    "one_leg": 2130,
+    "two_leg": 2130,
+    "three_leg": 2130,
+    "reached": 2576,
+    "clear": 579
+  },
+  "calibration": {
+    "houses": 6,
+    "triggers": 72,
+    "candidates": 4032,
+    "turn_only": 792,
+    "one_leg": 1080,
+    "two_leg": 1080,
+    "three_leg": 1080,
+    "reached": 1374,
+    "clear": 293
+  },
+  "original_weights": {
+    "all": {
+      "groups": 72,
+      "reached": 71,
+      "same_target_clear": 7,
+      "attainable_in_pool": 45,
+      "selected_yaw": 71,
+      "clear_yaw": 7,
+      "by_house": [
+        {
+          "groups": 12,
+          "reached": 12,
+          "same_target_clear": 3,
+          "attainable_in_pool": 10,
+          "selected_yaw": 12,
+          "clear_yaw": 3
+        },
+        {
+          "groups": 12,
+          "reached": 12,
+          "same_target_clear": 1,
+          "attainable_in_pool": 5,
+          "selected_yaw": 12,
+          "clear_yaw": 1
+        },
+        {
+          "groups": 12,
+          "reached": 12,
+          "same_target_clear": 0,
+          "attainable_in_pool": 7,
+          "selected_yaw": 12,
+          "clear_yaw": 0
+        },
+        {
+          "groups": 12,
+          "reached": 12,
+          "same_target_clear": 1,
+          "attainable_in_pool": 6,
+          "selected_yaw": 12,
+          "clear_yaw": 1
+        },
+        {
+          "groups": 12,
+          "reached": 12,
+          "same_target_clear": 1,
+          "attainable_in_pool": 9,
+          "selected_yaw": 12,
+          "clear_yaw": 1
+        },
+        {
+          "groups": 12,
+          "reached": 11,
+          "same_target_clear": 1,
+          "attainable_in_pool": 8,
+          "selected_yaw": 11,
+          "clear_yaw": 1
+        }
+      ]
+    },
+    "mapped": {
+      "groups": 72,
+      "reached": 72,
+      "same_target_clear": 8,
+      "attainable_in_pool": 40,
+      "selected_yaw": 71,
+      "clear_yaw": 7,
+      "by_house": [
+        {
+          "groups": 12,
+          "reached": 12,
+          "same_target_clear": 3,
+          "attainable_in_pool": 9,
+          "selected_yaw": 12,
+          "clear_yaw": 3
+        },
+        {
+          "groups": 12,
+          "reached": 12,
+          "same_target_clear": 1,
+          "attainable_in_pool": 5,
+          "selected_yaw": 12,
+          "clear_yaw": 1
+        },
+        {
+          "groups": 12,
+          "reached": 12,
+          "same_target_clear": 0,
+          "attainable_in_pool": 7,
+          "selected_yaw": 12,
+          "clear_yaw": 0
+        },
+        {
+          "groups": 12,
+          "reached": 12,
+          "same_target_clear": 1,
+          "attainable_in_pool": 5,
+          "selected_yaw": 12,
+          "clear_yaw": 1
+        },
+        {
+          "groups": 12,
+          "reached": 12,
+          "same_target_clear": 1,
+          "attainable_in_pool": 6,
+          "selected_yaw": 12,
+          "clear_yaw": 1
+        },
+        {
+          "groups": 12,
+          "reached": 12,
+          "same_target_clear": 2,
+          "attainable_in_pool": 8,
+          "selected_yaw": 11,
+          "clear_yaw": 1
+        }
+      ]
+    },
+    "heading_contrasts": {
+      "endpoints": 31,
+      "selected_clear": 17
+    }
+  },
+  "trained_weights": {
+    "all": {
+      "groups": 72,
+      "reached": 51,
+      "same_target_clear": 28,
+      "attainable_in_pool": 45,
+      "selected_yaw": 27,
+      "clear_yaw": 10,
+      "by_house": [
+        {
+          "groups": 12,
+          "reached": 11,
+          "same_target_clear": 9,
+          "attainable_in_pool": 10,
+          "selected_yaw": 3,
+          "clear_yaw": 2
+        },
+        {
+          "groups": 12,
+          "reached": 9,
+          "same_target_clear": 4,
+          "attainable_in_pool": 5,
+          "selected_yaw": 5,
+          "clear_yaw": 1
+        },
+        {
+          "groups": 12,
+          "reached": 7,
+          "same_target_clear": 4,
+          "attainable_in_pool": 7,
+          "selected_yaw": 5,
+          "clear_yaw": 2
+        },
+        {
+          "groups": 12,
+          "reached": 9,
+          "same_target_clear": 3,
+          "attainable_in_pool": 6,
+          "selected_yaw": 6,
+          "clear_yaw": 1
+        },
+        {
+          "groups": 12,
+          "reached": 8,
+          "same_target_clear": 3,
+          "attainable_in_pool": 9,
+          "selected_yaw": 4,
+          "clear_yaw": 1
+        },
+        {
+          "groups": 12,
+          "reached": 7,
+          "same_target_clear": 5,
+          "attainable_in_pool": 8,
+          "selected_yaw": 4,
+          "clear_yaw": 3
+        }
+      ]
+    },
+    "mapped": {
+      "groups": 72,
+      "reached": 57,
+      "same_target_clear": 26,
+      "attainable_in_pool": 40,
+      "selected_yaw": 36,
+      "clear_yaw": 11,
+      "by_house": [
+        {
+          "groups": 12,
+          "reached": 12,
+          "same_target_clear": 8,
+          "attainable_in_pool": 9,
+          "selected_yaw": 5,
+          "clear_yaw": 2
+        },
+        {
+          "groups": 12,
+          "reached": 9,
+          "same_target_clear": 4,
+          "attainable_in_pool": 5,
+          "selected_yaw": 5,
+          "clear_yaw": 1
+        },
+        {
+          "groups": 12,
+          "reached": 9,
+          "same_target_clear": 3,
+          "attainable_in_pool": 7,
+          "selected_yaw": 7,
+          "clear_yaw": 2
+        },
+        {
+          "groups": 12,
+          "reached": 9,
+          "same_target_clear": 3,
+          "attainable_in_pool": 5,
+          "selected_yaw": 7,
+          "clear_yaw": 2
+        },
+        {
+          "groups": 12,
+          "reached": 8,
+          "same_target_clear": 2,
+          "attainable_in_pool": 6,
+          "selected_yaw": 6,
+          "clear_yaw": 1
+        },
+        {
+          "groups": 12,
+          "reached": 10,
+          "same_target_clear": 6,
+          "attainable_in_pool": 8,
+          "selected_yaw": 6,
+          "clear_yaw": 3
+        }
+      ]
+    },
+    "heading_contrasts": {
+      "endpoints": 31,
+      "selected_clear": 28
+    }
+  },
+  "epochs": 30,
+  "seed": 29841,
+  "checkpoint_sha256": "9814f29a5e7600b482f5a658ced8a1e29f329b9590bc2db35475bf6bbc2679e9",
+  "rule": "Candidate sets identical for both models; old 16-dimensional ranker is extended by zero weights on 8 jointly encoded pose/heading features. Same-location turns previously unsupported are also offered to the old-weight comparison. Mapped requires no unknown or blocked body-centre midpoint/endpoints."
+}

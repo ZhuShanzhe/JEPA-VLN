@@ -1,0 +1,15 @@
+{
+  "first_blockage": 23,
+  "remaining": 7,
+  "shortest_turns": 2,
+  "qualified_orientations": [
+    {
+      "action": 2,
+      "length": 2,
+      "area": 454,
+      "stage": "visited",
+      "closest_previous_distance_m": 0.1285,
+      "previous_pose_matches": 1
+    }
+  ]
+}
