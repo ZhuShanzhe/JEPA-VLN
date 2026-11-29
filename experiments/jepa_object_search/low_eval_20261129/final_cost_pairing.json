@@ -1,0 +1,47 @@
+{
+  "72": {
+    "cost_aware": {
+      "unreported": 39,
+      "forward": 445,
+      "actions": 1329,
+      "bumps": 28,
+      "down": 73,
+      "extra_observation_groups": 70,
+      "groups_with_collision": 17,
+      "groups_reaching_step_cap": 11,
+      "correct": 29,
+      "false": 4
+    },
+    "paired": {
+      "correct->unreported": 3,
+      "unreported->unreported": 36,
+      "correct->correct": 28,
+      "unreported->correct": 1,
+      "false->false": 4
+    }
+  },
+  "94": {
+    "cost_aware": {
+      "unreported": 59,
+      "forward": 502,
+      "actions": 1834,
+      "bumps": 35,
+      "down": 106,
+      "extra_observation_groups": 90,
+      "groups_with_collision": 27,
+      "groups_reaching_step_cap": 19,
+      "correct": 25,
+      "false": 10
+    },
+    "paired": {
+      "unreported->unreported": 53,
+      "correct->correct": 24,
+      "correct->false": 1,
+      "false->unreported": 1,
+      "false->false": 8,
+      "unreported->correct": 1,
+      "correct->unreported": 5,
+      "unreported->false": 1
+    }
+  }
+}

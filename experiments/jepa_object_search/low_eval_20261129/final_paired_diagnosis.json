@@ -1,0 +1,105 @@
+{
+  "72": {
+    "paired": {
+      "correct->unreported": 3,
+      "unreported->unreported": 36,
+      "correct->correct": 28,
+      "unreported->correct": 1,
+      "false->false": 4
+    },
+    "groups": {
+      "loss": {
+        "n": 3,
+        "old_seen": 3,
+        "new_seen": 1,
+        "new_budget_ended": 1,
+        "new_down": 3,
+        "new_forward": 10,
+        "old_forward": 24,
+        "old_stall": 2,
+        "new_stall": 0,
+        "new_early_end_unreported": 2,
+        "new_found_blocker": 3
+      },
+      "other": {
+        "n": 68,
+        "old_seen": 43,
+        "new_seen": 42,
+        "new_budget_ended": 11,
+        "new_down": 73,
+        "new_forward": 430,
+        "old_forward": 492,
+        "old_stall": 94,
+        "new_stall": 26,
+        "new_early_end_unreported": 25,
+        "new_found_blocker": 21
+      },
+      "gain": {
+        "n": 1,
+        "old_seen": 0,
+        "new_seen": 1,
+        "new_budget_ended": 0,
+        "new_down": 1,
+        "new_forward": 8,
+        "old_forward": 7,
+        "old_stall": 3,
+        "new_stall": 1,
+        "new_early_end_unreported": 0,
+        "new_found_blocker": 0
+      }
+    }
+  },
+  "94": {
+    "paired": {
+      "unreported->unreported": 53,
+      "correct->correct": 24,
+      "correct->false": 1,
+      "false->unreported": 1,
+      "false->false": 8,
+      "unreported->correct": 1,
+      "correct->unreported": 5,
+      "unreported->false": 1
+    },
+    "groups": {
+      "other": {
+        "n": 87,
+        "old_seen": 49,
+        "new_seen": 47,
+        "new_budget_ended": 15,
+        "new_down": 97,
+        "new_forward": 464,
+        "old_forward": 565,
+        "old_stall": 173,
+        "new_stall": 35,
+        "new_early_end_unreported": 39,
+        "new_found_blocker": 36
+      },
+      "loss": {
+        "n": 6,
+        "old_seen": 6,
+        "new_seen": 4,
+        "new_budget_ended": 3,
+        "new_down": 10,
+        "new_forward": 32,
+        "old_forward": 50,
+        "old_stall": 12,
+        "new_stall": 0,
+        "new_early_end_unreported": 2,
+        "new_found_blocker": 6
+      },
+      "gain": {
+        "n": 1,
+        "old_seen": 1,
+        "new_seen": 1,
+        "new_budget_ended": 0,
+        "new_down": 1,
+        "new_forward": 4,
+        "old_forward": 7,
+        "old_stall": 5,
+        "new_stall": 0,
+        "new_early_end_unreported": 0,
+        "new_found_blocker": 1
+      }
+    }
+  }
+}

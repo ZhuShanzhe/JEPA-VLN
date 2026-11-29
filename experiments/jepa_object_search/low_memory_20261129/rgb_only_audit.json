@@ -1,0 +1,10 @@
+{
+  "source": "read-only live VGGT response + native pose-free NavAgent map reconstruction",
+  "mapper_keyframes": 253,
+  "floor_support": 12950,
+  "status": "multi_view_low_hits",
+  "positive_low_cells": 1523,
+  "free_cells_from_rgb": 0,
+  "extra_geometry_requests_on_reuse": 0,
+  "stale_snapshot_cleared": true
+}

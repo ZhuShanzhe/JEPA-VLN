@@ -1,0 +1,10 @@
+{
+  "houses": 3,
+  "reused_observed_cell_checks": 3462,
+  "reused_clear_sweeps": 14,
+  "reused_blocked_sweeps": 10,
+  "stable_attempt_keys": 24,
+  "translated_new_origins": 19,
+  "requests": 24,
+  "coverage": "First eight existing camera starts per house, real Habitat low-depth frames then change odometry origin; controlled native mapping metadata; no benchmark scoring or real robot. Test replay of stale native revision, floor/episode/epoch isolation, conflicts and duplicate frame IDs."
+}

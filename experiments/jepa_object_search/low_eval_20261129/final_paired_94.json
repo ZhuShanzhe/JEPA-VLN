@@ -1,0 +1,395 @@
+{
+  "groups": 94,
+  "arms": {
+    "grid": {
+      "unreported": 55,
+      "actions": 1790,
+      "bumps": 190,
+      "forward": 622,
+      "down": 0,
+      "up": 0,
+      "ever_clear_level": 56,
+      "correct": 30,
+      "false": 9,
+      "low_counts": {}
+    },
+    "level_only": {
+      "unreported": 89,
+      "actions": 1437,
+      "bumps": 0,
+      "forward": 0,
+      "down": 0,
+      "up": 0,
+      "ever_clear_level": 17,
+      "false": 3,
+      "correct": 2,
+      "low_counts": {
+        "level_surveys": 90
+      }
+    },
+    "cached_pitch": {
+      "unreported": 59,
+      "actions": 1834,
+      "bumps": 35,
+      "forward": 500,
+      "down": 108,
+      "up": 108,
+      "ever_clear_level": 52,
+      "correct": 25,
+      "false": 10,
+      "low_counts": {
+        "new_probe_pairs": 108,
+        "probes_on_known_clear": 0,
+        "probe_clear": 80,
+        "forward_attempts": 500,
+        "forward_stalls": 35,
+        "cached_clear_forwards": 420,
+        "known_obstacle_vetoes": 23,
+        "probe_blocked": 28,
+        "insufficient_probe_budget": 2
+      }
+    },
+    "no_cache_pitch": {
+      "unreported": 69,
+      "actions": 2015,
+      "bumps": 23,
+      "forward": 376,
+      "down": 404,
+      "up": 404,
+      "ever_clear_level": 44,
+      "correct": 17,
+      "false": 8,
+      "low_counts": {
+        "new_probe_pairs": 404,
+        "probes_on_known_clear": 311,
+        "probe_clear": 376,
+        "forward_attempts": 376,
+        "forward_stalls": 23,
+        "known_obstacle_vetoes": 21,
+        "probe_blocked": 28,
+        "insufficient_probe_budget": 27
+      }
+    },
+    "passive": {
+      "unreported": 57,
+      "actions": 1803,
+      "bumps": 127,
+      "forward": 594,
+      "down": 0,
+      "up": 0,
+      "ever_clear_level": 55,
+      "correct": 27,
+      "false": 10,
+      "low_counts": {
+        "forward_attempts": 594,
+        "forward_stalls": 127,
+        "known_obstacle_vetoes": 15,
+        "cached_clear_forwards": 97
+      }
+    },
+    "cost_aware": {
+      "unreported": 59,
+      "actions": 1834,
+      "bumps": 35,
+      "forward": 502,
+      "down": 106,
+      "up": 106,
+      "ever_clear_level": 51,
+      "correct": 25,
+      "false": 10,
+      "low_counts": {
+        "known_detour_queries": 111,
+        "new_probe_pairs": 106,
+        "probes_on_known_clear": 0,
+        "probe_clear": 78,
+        "forward_attempts": 502,
+        "forward_stalls": 35,
+        "cached_clear_forwards": 424,
+        "known_obstacle_vetoes": 23,
+        "probe_blocked": 28,
+        "known_detours_selected": 4,
+        "known_detour_extra_actions": 3,
+        "insufficient_probe_budget": 1
+      }
+    }
+  },
+  "transitions": {
+    "grid": {
+      "unreported->unreported": 55,
+      "correct->correct": 30,
+      "false->false": 9
+    },
+    "level_only": {
+      "unreported->unreported": 55,
+      "correct->unreported": 28,
+      "false->unreported": 6,
+      "false->false": 3,
+      "correct->correct": 2
+    },
+    "cached_pitch": {
+      "unreported->unreported": 53,
+      "correct->correct": 24,
+      "correct->false": 1,
+      "false->unreported": 1,
+      "false->false": 8,
+      "unreported->correct": 1,
+      "correct->unreported": 5,
+      "unreported->false": 1
+    },
+    "no_cache_pitch": {
+      "unreported->unreported": 53,
+      "correct->correct": 16,
+      "correct->false": 1,
+      "false->unreported": 3,
+      "false->false": 6,
+      "correct->unreported": 13,
+      "unreported->correct": 1,
+      "unreported->false": 1
+    },
+    "passive": {
+      "unreported->unreported": 55,
+      "correct->correct": 27,
+      "correct->false": 1,
+      "false->false": 9,
+      "correct->unreported": 2
+    },
+    "cost_aware": {
+      "unreported->unreported": 53,
+      "correct->correct": 24,
+      "correct->false": 1,
+      "false->unreported": 1,
+      "false->false": 8,
+      "unreported->correct": 1,
+      "correct->unreported": 5,
+      "unreported->false": 1
+    }
+  },
+  "by_house": [
+    {
+      "arm": "grid",
+      "houses": [
+        {
+          "unreported": 20,
+          "actions": 693,
+          "bumps": 63,
+          "forward": 251,
+          "down": 0,
+          "up": 0,
+          "ever_clear_level": 22,
+          "correct": 14,
+          "false": 3
+        },
+        {
+          "unreported": 19,
+          "actions": 548,
+          "bumps": 69,
+          "forward": 177,
+          "down": 0,
+          "up": 0,
+          "ever_clear_level": 16,
+          "correct": 6,
+          "false": 1
+        },
+        {
+          "unreported": 16,
+          "actions": 549,
+          "bumps": 58,
+          "forward": 194,
+          "down": 0,
+          "up": 0,
+          "ever_clear_level": 18,
+          "correct": 10,
+          "false": 5
+        }
+      ]
+    },
+    {
+      "arm": "level_only",
+      "houses": [
+        {
+          "unreported": 36,
+          "actions": 579,
+          "bumps": 0,
+          "forward": 0,
+          "down": 0,
+          "up": 0,
+          "ever_clear_level": 4,
+          "false": 1
+        },
+        {
+          "unreported": 25,
+          "actions": 391,
+          "bumps": 0,
+          "forward": 0,
+          "down": 0,
+          "up": 0,
+          "ever_clear_level": 3,
+          "correct": 1
+        },
+        {
+          "unreported": 28,
+          "actions": 467,
+          "bumps": 0,
+          "forward": 0,
+          "down": 0,
+          "up": 0,
+          "ever_clear_level": 10,
+          "false": 2,
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "arm": "cached_pitch",
+      "houses": [
+        {
+          "unreported": 21,
+          "actions": 711,
+          "bumps": 10,
+          "forward": 204,
+          "down": 41,
+          "up": 41,
+          "ever_clear_level": 20,
+          "correct": 12,
+          "false": 4
+        },
+        {
+          "unreported": 21,
+          "actions": 550,
+          "bumps": 11,
+          "forward": 122,
+          "down": 31,
+          "up": 31,
+          "ever_clear_level": 13,
+          "correct": 4,
+          "false": 1
+        },
+        {
+          "unreported": 17,
+          "actions": 573,
+          "bumps": 14,
+          "forward": 174,
+          "down": 36,
+          "up": 36,
+          "ever_clear_level": 19,
+          "false": 5,
+          "correct": 9
+        }
+      ]
+    },
+    {
+      "arm": "no_cache_pitch",
+      "houses": [
+        {
+          "unreported": 25,
+          "actions": 804,
+          "bumps": 8,
+          "forward": 153,
+          "down": 165,
+          "up": 165,
+          "ever_clear_level": 16,
+          "correct": 8,
+          "false": 4
+        },
+        {
+          "unreported": 24,
+          "actions": 572,
+          "bumps": 6,
+          "forward": 95,
+          "down": 104,
+          "up": 104,
+          "ever_clear_level": 11,
+          "correct": 1,
+          "false": 1
+        },
+        {
+          "unreported": 20,
+          "actions": 639,
+          "bumps": 9,
+          "forward": 128,
+          "down": 135,
+          "up": 135,
+          "ever_clear_level": 17,
+          "false": 3,
+          "correct": 8
+        }
+      ]
+    },
+    {
+      "arm": "passive",
+      "houses": [
+        {
+          "unreported": 21,
+          "actions": 703,
+          "bumps": 40,
+          "forward": 247,
+          "down": 0,
+          "up": 0,
+          "ever_clear_level": 22,
+          "correct": 12,
+          "false": 4
+        },
+        {
+          "unreported": 20,
+          "actions": 560,
+          "bumps": 49,
+          "forward": 169,
+          "down": 0,
+          "up": 0,
+          "ever_clear_level": 15,
+          "correct": 5,
+          "false": 1
+        },
+        {
+          "unreported": 16,
+          "actions": 540,
+          "bumps": 38,
+          "forward": 178,
+          "down": 0,
+          "up": 0,
+          "ever_clear_level": 18,
+          "correct": 10,
+          "false": 5
+        }
+      ]
+    },
+    {
+      "arm": "cost_aware",
+      "houses": [
+        {
+          "unreported": 21,
+          "actions": 711,
+          "bumps": 11,
+          "forward": 205,
+          "down": 40,
+          "up": 40,
+          "ever_clear_level": 19,
+          "correct": 12,
+          "false": 4
+        },
+        {
+          "unreported": 21,
+          "actions": 549,
+          "bumps": 10,
+          "forward": 122,
+          "down": 30,
+          "up": 30,
+          "ever_clear_level": 13,
+          "correct": 4,
+          "false": 1
+        },
+        {
+          "unreported": 17,
+          "actions": 574,
+          "bumps": 14,
+          "forward": 175,
+          "down": 36,
+          "up": 36,
+          "ever_clear_level": 19,
+          "false": 5,
+          "correct": 9
+        }
+      ]
+    }
+  ]
+}

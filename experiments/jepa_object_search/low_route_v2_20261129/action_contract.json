@@ -1,0 +1,62 @@
+{
+  "verification": "calibrated plane or low wall, no target truth in policy; real controller with deterministic proposals",
+  "first_visit": {
+    "new_probe_pairs": 1,
+    "probes_on_known_clear": 0,
+    "probe_clear": 1,
+    "forward_attempts": 3,
+    "forward_stalls": 0,
+    "cached_clear_forwards": 2,
+    "previously_inspected_clear_forwards": 1
+  },
+  "same_episode_new_request": {
+    "cached_clear_forwards": 3,
+    "previously_inspected_clear_forwards": 1,
+    "forward_attempts": 3,
+    "forward_stalls": 0
+  },
+  "fresh_each_translation": {
+    "new_probe_pairs": 2,
+    "probes_on_known_clear": 1,
+    "probe_clear": 2,
+    "forward_attempts": 2,
+    "forward_stalls": 0,
+    "insufficient_probe_budget": 2
+  },
+  "low_wall": {
+    "new_probe_pairs": 1,
+    "probes_on_known_clear": 0,
+    "probe_blocked": 1,
+    "known_obstacle_vetoes": 1
+  },
+  "missing_depth": {
+    "new_probe_pairs": 1,
+    "probes_on_known_clear": 0,
+    "probe_unknown": 1,
+    "previous_inconclusive_probe_skipped": 1
+  },
+  "revisit_missing": {
+    "previous_inconclusive_probe_skipped": 2
+  },
+  "insufficient_budget": {
+    "insufficient_probe_budget": 2
+  },
+  "original_actions": {
+    "level_surveys": 1
+  },
+  "epoch_reset": {
+    "new_probe_pairs": 1,
+    "probes_on_known_clear": 0,
+    "probe_clear": 1,
+    "map_changed_during_scan": 1
+  },
+  "external_map_loss": {
+    "new_probe_pairs": 1,
+    "probes_on_known_clear": 0,
+    "probe_clear": 1,
+    "map_changed_during_scan": 1
+  },
+  "temporary_veto_release": true,
+  "real_collision_stays_separate": true,
+  "equal_pose_route_candidates": 2
+}

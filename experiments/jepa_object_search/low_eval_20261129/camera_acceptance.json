@@ -1,0 +1,8 @@
+{
+  "houses": 6,
+  "matched_triplets": 18,
+  "charged_actions": 36,
+  "median_fraction_of_pixels_depth_changed_over_5cm": 0.9453531901041667,
+  "original_rgb_and_depth_restored_exactly": 18,
+  "preserved_body_pose": 18
+}

@@ -1,0 +1,57 @@
+{
+  "groups": 18,
+  "first_pass": {
+    "forward_queries": 181,
+    "initial_unknown": 21,
+    "extra_looks": 21,
+    "after_look_clear": 15,
+    "clear_moved": 134,
+    "initial_clear": 130,
+    "clear_stalled": 11,
+    "after_look_blocked": 5,
+    "blocked_stalled": 34,
+    "initial_blocked": 30,
+    "blocked_moved": 1,
+    "after_look_unknown": 1,
+    "unknown_stalled": 1
+  },
+  "revisit_with_memory": {
+    "forward_queries": 181,
+    "initial_clear": 144,
+    "clear_moved": 133,
+    "clear_stalled": 11,
+    "initial_blocked": 36,
+    "blocked_stalled": 34,
+    "blocked_moved": 2,
+    "initial_unknown": 1,
+    "unresolved_attempt_already_made": 1,
+    "unknown_stalled": 1
+  },
+  "revisit_after_reset": {
+    "forward_queries": 181,
+    "initial_unknown": 21,
+    "extra_looks": 21,
+    "after_look_clear": 15,
+    "clear_moved": 134,
+    "initial_clear": 130,
+    "clear_stalled": 11,
+    "after_look_blocked": 5,
+    "blocked_stalled": 34,
+    "initial_blocked": 30,
+    "blocked_moved": 1,
+    "after_look_unknown": 1,
+    "unknown_stalled": 1
+  },
+  "level_only": {
+    "forward_queries": 181,
+    "initial_unknown": 108,
+    "unknown_moved": 84,
+    "unknown_stalled": 24,
+    "initial_clear": 55,
+    "clear_stalled": 4,
+    "initial_blocked": 18,
+    "blocked_stalled": 18,
+    "clear_moved": 51
+  },
+  "protocol": "Six preselected frozen paths per house on three HSSD validation houses. Replay measured level depth and odometry in order. At each recorded forward decision, query the upcoming swept area and request a tilt only for unknown, previously unattempted areas. Each tilt is rendered at the original physical pose at -65 degrees, followed by restoring the recorded horizontal image. Carry memory into an identical return traversal or reset it for the paired control. Physics outcomes from the earlier grid policy are used only in the post-query audit. Actions do not respond to the audit, so saved looks are not a navigation score."
+}

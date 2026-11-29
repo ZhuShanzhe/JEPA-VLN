@@ -1,0 +1,54 @@
+{
+  "72": {
+    "grid": {
+      "complete": 72,
+      "physical_tilt_pairs": 0
+    },
+    "level_only": {
+      "complete": 72,
+      "physical_tilt_pairs": 0
+    },
+    "cached_pitch": {
+      "complete": 72,
+      "physical_tilt_pairs": 77
+    },
+    "no_cache_pitch": {
+      "complete": 72,
+      "physical_tilt_pairs": 341
+    },
+    "passive": {
+      "complete": 72,
+      "physical_tilt_pairs": 0
+    },
+    "cost_aware": {
+      "complete": 72,
+      "physical_tilt_pairs": 73
+    }
+  },
+  "94": {
+    "grid": {
+      "complete": 94,
+      "physical_tilt_pairs": 0
+    },
+    "level_only": {
+      "complete": 94,
+      "physical_tilt_pairs": 0
+    },
+    "cached_pitch": {
+      "complete": 94,
+      "physical_tilt_pairs": 108
+    },
+    "no_cache_pitch": {
+      "complete": 94,
+      "physical_tilt_pairs": 404
+    },
+    "passive": {
+      "complete": 94,
+      "physical_tilt_pairs": 0
+    },
+    "cost_aware": {
+      "complete": 94,
+      "physical_tilt_pairs": 106
+    }
+  }
+}

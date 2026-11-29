@@ -1,0 +1,19 @@
+{
+  "host_checks": [
+    {
+      "exploration_actions": 2,
+      "local_actions": 20,
+      "local_looks": 0,
+      "initial_low_state": "blocked",
+      "status": "confirmed"
+    },
+    {
+      "exploration_actions": 2,
+      "local_actions": 26,
+      "local_looks": 0,
+      "initial_low_state": "clear",
+      "status": "budget_exhausted"
+    }
+  ],
+  "protocol": "Two Habitat starts, real local actor and cameras; controlled native registration from odometry and an otherwise empty native map. Prior exploration pays two camera actions separately. Interface test only."
+}
