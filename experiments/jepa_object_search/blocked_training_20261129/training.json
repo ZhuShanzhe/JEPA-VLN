@@ -1,0 +1,182 @@
+{
+  "train": {
+    "houses": 12,
+    "events": 142,
+    "candidates": 3408,
+    "reached": 599,
+    "reached_clear": 207,
+    "triggers": {
+      "contact": 116,
+      "low_obstacle": 26
+    }
+  },
+  "calibration": {
+    "houses": 6,
+    "events": 72,
+    "candidates": 1728,
+    "reached": 356,
+    "reached_clear": 95,
+    "triggers": {
+      "low_obstacle": 13,
+      "contact": 59
+    }
+  },
+  "baseline": {
+    "all": {
+      "by_house": [
+        {
+          "groups": 12,
+          "reachable": 7,
+          "clear": 6
+        },
+        {
+          "groups": 12,
+          "reachable": 6,
+          "clear": 2
+        },
+        {
+          "groups": 12,
+          "reachable": 6,
+          "clear": 2
+        },
+        {
+          "groups": 12,
+          "reachable": 6,
+          "clear": 1
+        },
+        {
+          "groups": 12,
+          "reachable": 8,
+          "clear": 3
+        },
+        {
+          "groups": 12,
+          "reachable": 7,
+          "clear": 3
+        }
+      ],
+      "groups": 72,
+      "reachable": 40,
+      "clear": 17
+    },
+    "admitted": {
+      "by_house": [
+        {
+          "groups": 11,
+          "reachable": 7,
+          "clear": 6
+        },
+        {
+          "groups": 10,
+          "reachable": 6,
+          "clear": 2
+        },
+        {
+          "groups": 9,
+          "reachable": 6,
+          "clear": 1
+        },
+        {
+          "groups": 10,
+          "reachable": 4,
+          "clear": 1
+        },
+        {
+          "groups": 8,
+          "reachable": 4,
+          "clear": 2
+        },
+        {
+          "groups": 8,
+          "reachable": 6,
+          "clear": 3
+        }
+      ],
+      "groups": 56,
+      "reachable": 33,
+      "clear": 15
+    }
+  },
+  "adapted": {
+    "all": {
+      "by_house": [
+        {
+          "groups": 12,
+          "reachable": 7,
+          "clear": 6
+        },
+        {
+          "groups": 12,
+          "reachable": 6,
+          "clear": 3
+        },
+        {
+          "groups": 12,
+          "reachable": 5,
+          "clear": 4
+        },
+        {
+          "groups": 12,
+          "reachable": 5,
+          "clear": 2
+        },
+        {
+          "groups": 12,
+          "reachable": 6,
+          "clear": 3
+        },
+        {
+          "groups": 12,
+          "reachable": 8,
+          "clear": 4
+        }
+      ],
+      "groups": 72,
+      "reachable": 37,
+      "clear": 22
+    },
+    "admitted": {
+      "by_house": [
+        {
+          "groups": 11,
+          "reachable": 7,
+          "clear": 6
+        },
+        {
+          "groups": 10,
+          "reachable": 6,
+          "clear": 3
+        },
+        {
+          "groups": 9,
+          "reachable": 5,
+          "clear": 4
+        },
+        {
+          "groups": 10,
+          "reachable": 4,
+          "clear": 1
+        },
+        {
+          "groups": 8,
+          "reachable": 4,
+          "clear": 2
+        },
+        {
+          "groups": 8,
+          "reachable": 6,
+          "clear": 3
+        }
+      ],
+      "groups": 56,
+      "reachable": 32,
+      "clear": 19
+    }
+  },
+  "recommended": false,
+  "selection_rule": "Top route over candidates whose sampled centreline is fully observed/free: more correct endpoints total, reached count at least equal and more house gains than losses. Scores do not use test houses.",
+  "seed": 29483,
+  "epochs": 30,
+  "sha256": "33227fd2e2a898bb8ca2c16fb6afa2c1bdb85ca6d4e46144cd52674f7504d555",
+  "teacher": "Frozen current and reached terminal visual embeddings; same instance mask area 369 pixels only as training/evaluation label. Interventions at measured contacts or low-depth obstacle vetoes; endpoint metric excludes reporting accuracy."
+}

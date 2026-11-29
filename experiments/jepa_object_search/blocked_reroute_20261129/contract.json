@@ -1,0 +1,12 @@
+{
+  "initial_block_detected_after": 2,
+  "new_viewpoints_selected": 6,
+  "new_views_physically_reached": 6,
+  "charged_actions": 18,
+  "action_cap": 18,
+  "open_route_equal": true,
+  "target_facing_all": true,
+  "rejected_original_endpoint": true,
+  "visibility_ray_respects_obstacle_height": true,
+  "fixture": "Controlled map, synthetic RGB-D, deterministic actuator. Uses the trained JEPA and traversability models, replaces the initial proposal and never emits a report."
+}

@@ -1,5 +1,7 @@
 # 多实例寻物中的前沿选择
 
+[原路线受阻后的 JEPA 观察位重选](blocked_audit_20261129/README.md)
+
 [探索中的低处障碍记忆、主动补看与路线判定](low_obstacle_audit_20261129/README.md)
 
 [按房间布局绕行与清晰度确认](layout_audit_20261129/README.md)

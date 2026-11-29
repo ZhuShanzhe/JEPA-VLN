@@ -1,0 +1,18 @@
+{
+  "arm": "trained",
+  "previous_fingerprint": "74ba814708e7fc7687b8953c4bbd658699f8b47ccee02418543d2cccc6b3cf6a",
+  "task_fingerprints": {
+    "72": "2113db2980ba3e1165094b6ecf88535cc0b784497716174db02379fa4453f0d9",
+    "94": "b8f8639d6e3dfa6b9e0f47a5cdb993b219612198f3204403e1439e259f3016ea"
+  },
+  "source": {
+    "blocked_reroute_20261129/blocked_inspection.py": "ef39e659ba02c6553356a992b3a23684b0cd864e17990f31bf154a790c7f0cee",
+    "blocked_reroute_20261129/check_contract.py": "28cbcc97ec9e84b0f92eb107a573f360f9c43ba2184e8ef2a890b3004f0d30ab",
+    "blocked_reroute_20261129/new_waypoint.py": "e9ab9de7a1186715326d530c0f0c0c3b79eaeb1aa67c2a55f1fbb231dd97975d",
+    "blocked_eval_20261129/evaluate.py": "3e74502c01907824c914d767cbfe8262d9e57a28d8d46422ab0e036c4eb81a55",
+    "low_eval_20261129/final_panel_design.json": "74ba814708e7fc7687b8953c4bbd658699f8b47ccee02418543d2cccc6b3cf6a",
+    "blocked_training_20261129/blocked_ranker.py": "3dd2a08dcdef7fab7dbc22346bbd8bf2668d6cf3486771243512adbf82ab2d21",
+    "blocked_training_20261129/private_blocked.pt": "33227fd2e2a898bb8ca2c16fb6afa2c1bdb85ca6d4e46144cd52674f7504d555"
+  },
+  "accepted_control_fingerprint": "5f051ef8c6394abdc9d09e21be49713d6ab6d110d1a01b051d07f336518c988b"
+}

@@ -1,0 +1,33 @@
+{
+  "protocol": "Cases prespecified as previous grid correct and previous cached_pitch unsuccessful. Reconstruct the first recovery pose by replaying the prefix; search physical lateral and two-leg trajectories, each forward must be collision-free and move at least 0.23m, end displacement >=0.35m, same instance visible with >=369 pixels in a horizontal frame. Remaining original budget. Post-hoc semantic masks only; absence of a witness is inconclusive. Visibility alone does not verify a report.",
+  "arm": "frozen",
+  "results": {
+    "72": {
+      "count": 3,
+      "witness": {
+        "unverified": 2,
+        "side_view": 1
+      },
+      "first_witness_fully_low_clear": 0,
+      "report_by_witness": {
+        "unverified/correct": 1,
+        "side_view/unreported": 1,
+        "unverified/unreported": 1
+      }
+    },
+    "94": {
+      "count": 6,
+      "witness": {
+        "side_view": 5,
+        "unverified": 1
+      },
+      "first_witness_fully_low_clear": 2,
+      "report_by_witness": {
+        "side_view/false": 1,
+        "side_view/unreported": 3,
+        "unverified/unreported": 1,
+        "side_view/correct": 1
+      }
+    }
+  }
+}

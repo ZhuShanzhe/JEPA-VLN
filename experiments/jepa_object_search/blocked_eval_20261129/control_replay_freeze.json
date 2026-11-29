@@ -1,0 +1,13 @@
+{
+  "arm": "control_replay",
+  "previous_fingerprint": "74ba814708e7fc7687b8953c4bbd658699f8b47ccee02418543d2cccc6b3cf6a",
+  "task_fingerprints": {
+    "72": "2113db2980ba3e1165094b6ecf88535cc0b784497716174db02379fa4453f0d9",
+    "94": "b8f8639d6e3dfa6b9e0f47a5cdb993b219612198f3204403e1439e259f3016ea"
+  },
+  "source": {
+    "blocked_eval_20261129/evaluate.py": "3e74502c01907824c914d767cbfe8262d9e57a28d8d46422ab0e036c4eb81a55",
+    "low_eval_20261129/final_panel_design.json": "74ba814708e7fc7687b8953c4bbd658699f8b47ccee02418543d2cccc6b3cf6a"
+  },
+  "accepted_control_fingerprint": "5f051ef8c6394abdc9d09e21be49713d6ab6d110d1a01b051d07f336518c988b"
+}

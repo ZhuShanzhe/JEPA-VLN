@@ -1,0 +1,28 @@
+[
+  {
+    "status": "confirmed",
+    "low_counts": {
+      "known_obstacle_vetoes": 1,
+      "first_recovery_step": 2,
+      "recovery_triggers": 1,
+      "recovery_attempted": 3,
+      "recovery_candidates": 42,
+      "recovery_waypoints": 3,
+      "cached_clear_forwards": 11,
+      "forward_attempts": 11,
+      "forward_stalls": 0,
+      "recovery_forwards": 11,
+      "recovery_reached": 2,
+      "recovery_missed_endpoint": 0
+    }
+  },
+  {
+    "status": "budget_exhausted",
+    "low_counts": {
+      "cached_clear_forwards": 17,
+      "forward_attempts": 17,
+      "forward_stalls": 0,
+      "recovery_forwards": 0
+    }
+  }
+]

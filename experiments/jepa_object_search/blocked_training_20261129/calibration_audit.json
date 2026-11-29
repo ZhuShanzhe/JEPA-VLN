@@ -1,0 +1,27 @@
+{
+  "full": {
+    "groups": 72,
+    "clear_prior": 17,
+    "clear_adapted": 22,
+    "clear_1_to_1": 16,
+    "some_reachable": 65,
+    "some_clear_reachable": 30,
+    "both_clear_and_not_clear_choices": 30,
+    "clear_0_to_0": 49,
+    "clear_1_to_0": 1,
+    "clear_0_to_1": 6
+  },
+  "admitted": {
+    "groups": 56,
+    "clear_prior": 15,
+    "clear_adapted": 19,
+    "clear_1_to_1": 14,
+    "some_reachable": 39,
+    "some_clear_reachable": 22,
+    "both_clear_and_not_clear_choices": 16,
+    "clear_0_to_0": 36,
+    "no_admitted_routes": 16,
+    "clear_1_to_0": 1,
+    "clear_0_to_1": 5
+  }
+}
