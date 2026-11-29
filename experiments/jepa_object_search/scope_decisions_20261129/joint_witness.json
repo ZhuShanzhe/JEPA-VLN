@@ -1,0 +1,23 @@
+{
+  "arrival": {
+    "unverified/no_clear/unreported/never_area": 27,
+    "physical_only/no_clear/unreported/never_area": 1,
+    "strict_movement/no_clear/unreported/never_area": 2,
+    "strict_movement/alternate_clear/unreported/never_area": 4
+  },
+  "no_selection": {
+    "unverified/no_clear/unreported/never_area": 3,
+    "area_at_obstruction/no_clear/unreported/earlier_area": 1,
+    "turn/no_clear/unreported/never_area": 1,
+    "proven_no_remaining_view/no_clear/unreported/earlier_area": 2,
+    "turn/no_clear/unreported/earlier_area": 3,
+    "physical_only/no_clear/unreported/never_area": 2,
+    "unverified/no_clear/unreported/earlier_area": 1
+  },
+  "no_arrival": {
+    "unverified/no_clear/unreported/never_area": 1,
+    "turn/chosen_clear/false/never_area": 1,
+    "strict_movement/chosen_clear/false/never_area": 1,
+    "unverified/no_clear/false/never_area": 1
+  }
+}

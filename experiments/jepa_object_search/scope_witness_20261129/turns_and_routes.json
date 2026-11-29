@@ -1,0 +1,62 @@
+{
+  "protocol": "51 frozen unsuccessful, actual episode never achieved target area on a later horizontal frame after first blocked decision. At the query pose try up to six yaw actions per direction within actual budget, then categorize exclusively by the least demanding verified alternative (trigger frame, pure turns, translating previously or newly cleared terrain, physical-only, short exhaustive negative, unverified). Threshold is visibility not an instance report.",
+  "counts": {
+    "total": 51,
+    "unknown": 33,
+    "proven_unavailable_remaining": 2,
+    "also_has_translation_witness": 2,
+    "area_at_trigger": 1,
+    "turn_only": 5,
+    "physical_move_low_gate_veto": 3,
+    "prior_clear_move": 4,
+    "probe_and_move": 3
+  },
+  "by_online_stage": {
+    "unknown": {
+      "reached": 27,
+      "no_selected": 4,
+      "selected_not_reached": 2
+    },
+    "proven_unavailable_remaining": {
+      "no_selected": 2
+    },
+    "area_at_trigger": {
+      "no_selected": 1
+    },
+    "turn_only": {
+      "no_selected": 4,
+      "selected_not_reached": 1
+    },
+    "physical_move_low_gate_veto": {
+      "reached": 1,
+      "no_selected": 2
+    },
+    "prior_clear_move": {
+      "reached": 3,
+      "selected_not_reached": 1
+    },
+    "probe_and_move": {
+      "reached": 3
+    }
+  },
+  "turn_steps": {
+    "0": 1,
+    "2": 3,
+    "3": 1,
+    "1": 1
+  },
+  "short_turn_witnesses": [
+    {
+      "remaining": 2,
+      "turns": 2
+    },
+    {
+      "remaining": 2,
+      "turns": 2
+    },
+    {
+      "remaining": 3,
+      "turns": 1
+    }
+  ]
+}

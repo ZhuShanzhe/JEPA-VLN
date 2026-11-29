@@ -1,0 +1,60 @@
+{
+  "default_policy": "frozen",
+  "totals": {
+    "correct": 57,
+    "unreported": 95,
+    "false": 14
+  },
+  "categories": {
+    "qualifying_size_unreported": {
+      "unreported": 25
+    },
+    "recovery_not_triggered": {
+      "unreported": 22,
+      "false": 10
+    },
+    "arrived_without_qualifying_size": {
+      "unreported": 34
+    },
+    "no_alternate_selected": {
+      "unreported": 13
+    },
+    "selected_not_reached": {
+      "unreported": 1
+    },
+    "early_incorrect_report": {
+      "false": 4
+    }
+  },
+  "evidence": {
+    "qualifying_size_unreported": {
+      "scoring_box_without_verified_view_separation": 16,
+      "no_proposed_box_on_large_target": 4,
+      "no_box_met_scoring_on_large_target": 1,
+      "other_policy_correct_after_identical_prefix": 4,
+      "scoring_box_at_multiple_positions": 4
+    },
+    "recovery_not_triggered": {
+      "verifier_never_received_large_target": 22,
+      "no_proposed_box_on_large_target": 2,
+      "scoring_box_without_verified_view_separation": 2,
+      "scoring_box_at_multiple_positions": 4,
+      "no_box_met_scoring_on_large_target": 2
+    },
+    "arrived_without_qualifying_size": {
+      "verifier_never_received_large_target": 34,
+      "other_policy_correct_after_identical_prefix": 1
+    },
+    "no_alternate_selected": {
+      "verifier_never_received_large_target": 13
+    },
+    "selected_not_reached": {
+      "verifier_never_received_large_target": 1
+    },
+    "early_incorrect_report": {
+      "verifier_never_received_large_target": 3,
+      "no_box_met_scoring_on_large_target": 1
+    }
+  },
+  "frame_protocol": "Physical replay verified all 166 original first accept steps, outcomes and bumps. Box quality is scored after replay against the requested instance on the actual horizontal frames processed by the verifier. After trigger uses t > first_recovery_step. View separation uses the auxiliary verifier displacement setting; it does not prove anchor validity."
+}

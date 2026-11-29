@@ -1,0 +1,58 @@
+{
+  "method": "For each unsuccessful frozen-arm episode replay until the first obstruction; start episodes without a trigger at the original sensor pose. Offline enumerate side and bent action sequences on actual physics; budget from query, at least 0.35m displacement, same target >=369 pixels at level endpoint, all forward >=0.23m/no collision. Replay up to 12 positive witnesses with the causal low map and charged tilt/restore; a pass concerns low geometry only, not online candidate generation, JEPA ranking or report identity. Finite search negatives inconclusive.",
+  "groups": {
+    "no_trigger/seen": {
+      "cases": 10,
+      "physical": 10,
+      "passes_budgeted_low_checks": 10,
+      "area_met_at_query_pose": 0,
+      "witness_fully_prior_clear": 0
+    },
+    "triggered/unseen": {
+      "cases": 51,
+      "physical": 12,
+      "passes_budgeted_low_checks": 8,
+      "area_met_at_query_pose": 1,
+      "witness_fully_prior_clear": 5
+    },
+    "triggered/seen": {
+      "cases": 26,
+      "physical": 24,
+      "passes_budgeted_low_checks": 24,
+      "area_met_at_query_pose": 10,
+      "witness_fully_prior_clear": 21
+    },
+    "no_trigger/unseen": {
+      "cases": 22,
+      "physical": 10,
+      "passes_budgeted_low_checks": 9,
+      "area_met_at_query_pose": 0,
+      "witness_fully_prior_clear": 0
+    }
+  },
+  "stage_by_evidence": {
+    "no_trigger/seen": {
+      "no_selected/strict": 10
+    },
+    "triggered/unseen": {
+      "reached/no_witness": 27,
+      "no_selected/no_witness": 10,
+      "no_selected/physical_only": 3,
+      "reached/physical_only": 1,
+      "selected_not_reached/no_witness": 2,
+      "reached/strict": 6,
+      "selected_not_reached/strict": 2
+    },
+    "triggered/seen": {
+      "reached/strict": 19,
+      "selected_not_reached/no_witness": 2,
+      "selected_not_reached/strict": 4,
+      "no_selected/strict": 1
+    },
+    "no_trigger/unseen": {
+      "no_selected/no_witness": 12,
+      "no_selected/strict": 9,
+      "no_selected/physical_only": 1
+    }
+  }
+}

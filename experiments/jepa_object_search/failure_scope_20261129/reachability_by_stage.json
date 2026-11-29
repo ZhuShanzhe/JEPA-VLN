@@ -1,0 +1,108 @@
+{
+  "by_failure_stage": {
+    "qualifying_size_unreported": {
+      "cases": 25,
+      "witness_area_with_low_checks": 23,
+      "witness_body_only": 0,
+      "witness_all_steps_previously_clear": 20,
+      "proved_area_impossible_from_trigger": 0
+    },
+    "recovery_not_triggered": {
+      "cases": 32,
+      "witness_area_with_low_checks": 19,
+      "witness_body_only": 1,
+      "witness_all_steps_previously_clear": 0,
+      "proved_area_impossible_from_trigger": 0
+    },
+    "arrived_without_qualifying_size": {
+      "cases": 34,
+      "witness_area_with_low_checks": 6,
+      "witness_body_only": 1,
+      "witness_all_steps_previously_clear": 3,
+      "proved_area_impossible_from_trigger": 0
+    },
+    "no_alternate_selected": {
+      "cases": 13,
+      "witness_area_with_low_checks": 0,
+      "witness_body_only": 3,
+      "witness_all_steps_previously_clear": 0,
+      "proved_area_impossible_from_trigger": 2
+    },
+    "selected_not_reached": {
+      "cases": 1,
+      "witness_area_with_low_checks": 0,
+      "witness_body_only": 0,
+      "witness_all_steps_previously_clear": 0,
+      "proved_area_impossible_from_trigger": 0
+    },
+    "early_incorrect_report": {
+      "cases": 4,
+      "witness_area_with_low_checks": 3,
+      "witness_body_only": 0,
+      "witness_all_steps_previously_clear": 3,
+      "proved_area_impossible_from_trigger": 0
+    }
+  },
+  "partition": {
+    "qualifying_size_unreported/no_certificate": 2,
+    "recovery_not_triggered/no_certificate": 12,
+    "arrived_without_qualifying_size/no_certificate": 27,
+    "recovery_not_triggered/budgeted_low_checked_witness": 19,
+    "qualifying_size_unreported/budgeted_low_checked_witness": 23,
+    "no_alternate_selected/no_certificate": 8,
+    "recovery_not_triggered/body_witness_only": 1,
+    "selected_not_reached/no_certificate": 1,
+    "no_alternate_selected/body_witness_only": 3,
+    "arrived_without_qualifying_size/body_witness_only": 1,
+    "no_alternate_selected/exhausted_from_trigger": 2,
+    "arrived_without_qualifying_size/budgeted_low_checked_witness": 6,
+    "early_incorrect_report/budgeted_low_checked_witness": 3,
+    "early_incorrect_report/no_certificate": 1
+  },
+  "least_demanding_tested_evidence": {
+    "arrived_without_qualifying_size": {
+      "no_certificate": 27,
+      "body_witness_only": 1,
+      "additional_low_observation_approach": 3,
+      "previously_clear_approach": 3
+    },
+    "no_alternate_selected": {
+      "no_certificate": 4,
+      "area_at_trigger": 1,
+      "pure_turn": 4,
+      "exhausted_from_trigger": 2,
+      "body_witness_only": 2
+    },
+    "selected_not_reached": {
+      "no_certificate": 1
+    },
+    "early_incorrect_report": {
+      "pure_turn": 1,
+      "previously_clear_approach": 1,
+      "no_certificate": 1
+    }
+  },
+  "focus_with_combined_witnesses": {
+    "arrived_without_qualifying_size": {
+      "cases": 34,
+      "admitted_candidate_with_visible_endpoint_or_enroute": 4,
+      "undetermined": 27,
+      "alternative_physically_clear_but_low_veto": 1,
+      "alternative_with_low_checks_or_paired_success": 6
+    },
+    "no_alternate_selected": {
+      "cases": 13,
+      "admitted_candidate_with_visible_endpoint_or_enroute": 0,
+      "undetermined": 4,
+      "area_at_trigger": 1,
+      "alternative_with_low_checks_or_paired_success": 4,
+      "exhausted_from_trigger": 2,
+      "alternative_physically_clear_but_low_veto": 2
+    },
+    "selected_not_reached": {
+      "cases": 1,
+      "admitted_candidate_with_visible_endpoint_or_enroute": 0,
+      "undetermined": 1
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "counts": {
+    "min_remaining": 2,
+    "checked": 5,
+    "exhausted_without_area": 2,
+    "rendered_nodes": 85,
+    "rotation_alone_sufficient": 3,
+    "area_reachable": 3
+  },
+  "scope": "From the actual policy obstruction pose only. For <=6 remaining steps, enumerate forward/left/right primitive sequences including partial/collided motion from depth zero through the remaining horizon. Test >=369 same-instance pixels at every horizontal frame. Look-down and level never translate the agent and downward frames cannot be reported. An exhaustive negative addresses that pose/budget, not intrinsic impossibility from the episode origin."
+}

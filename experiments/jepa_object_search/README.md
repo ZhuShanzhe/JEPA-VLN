@@ -1,5 +1,7 @@
 # 多实例寻物中的前沿选择
 
+[受阻绕行的失败归因与可改进范围](failure_scope_20261129/README.md)
+
 [原路线受阻后的 JEPA 观察位重选](blocked_audit_20261129/README.md)
 
 [探索中的低处障碍记忆、主动补看与路线判定](low_obstacle_audit_20261129/README.md)
