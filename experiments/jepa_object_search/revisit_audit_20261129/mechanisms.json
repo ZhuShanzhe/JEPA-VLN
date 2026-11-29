@@ -1,0 +1,40 @@
+{
+  "seven": {
+    "selected/unreported/area": 2,
+    "alternate/unreported/no area": 2,
+    "none/unreported/no area": 2,
+    "selected/correct/area": 1
+  },
+  "turn": {
+    "first_trigger_step": 23,
+    "remaining": 7,
+    "target_path": [
+      2,
+      2
+    ],
+    "verified_target_px": 454,
+    "first_decision": {
+      "after_geometry": true,
+      "generated": 11,
+      "shortlisted": 11,
+      "admitted": 11,
+      "chosen_actions": [
+        2,
+        2
+      ],
+      "in_shortlist": true,
+      "passed_check": true,
+      "model_rank": 1,
+      "similarity": 0.4861672202125308,
+      "model_score": 0.010797014515396856,
+      "decision_rank": 1,
+      "top_score": 0.010797014515396856,
+      "top_similarity": 0.4861672202125308,
+      "without_soft_penalty_rank": 1
+    },
+    "two_left_executed": true,
+    "at_two_left_area": true,
+    "online_reached_area": true,
+    "report": "unreported"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "gate_threshold": 0.8350000000000001,
+  "frames": [
+    {
+      "step": 25,
+      "area": 454,
+      "accept": false,
+      "candidate": true,
+      "reason": "insufficient_identity_or_clarity",
+      "memory_state": "trusted_initial",
+      "p_clear": 0.1044040954571409,
+      "p_same": 0.9277610290526443,
+      "p_initial": 0.4331393692989848,
+      "estimated_pixels": 86.98503112792969,
+      "target_coverage": 0.947136563876652,
+      "bbox_iou": 0.8611111111111112,
+      "bbox_meets_all_oracle_criteria": true
+    }
+  ]
+}

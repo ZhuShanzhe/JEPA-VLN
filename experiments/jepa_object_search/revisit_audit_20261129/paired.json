@@ -1,0 +1,499 @@
+{
+  "groups": {
+    "all": {
+      "old": {
+        "ever_clear_level": 100,
+        "clear_after_recovery": 44,
+        "actions": 3160,
+        "forward": 959,
+        "bumps": 72,
+        "correct": 57,
+        "groups": 166,
+        "unreported": 95,
+        "false": 14
+      },
+      "joint": {
+        "ever_clear_level": 100,
+        "clear_after_recovery": 43,
+        "actions": 3290,
+        "forward": 940,
+        "bumps": 66,
+        "correct": 53,
+        "groups": 166,
+        "unreported": 98,
+        "false": 15
+      },
+      "revisit": {
+        "ever_clear_level": 101,
+        "clear_after_recovery": 45,
+        "actions": 3298,
+        "forward": 939,
+        "bumps": 66,
+        "correct": 53,
+        "groups": 166,
+        "unreported": 98,
+        "false": 15
+      },
+      "joint_to_revisit": {
+        "correct->correct": 53,
+        "unreported->unreported": 98,
+        "false->false": 15
+      },
+      "old_to_revisit": {
+        "correct->correct": 51,
+        "unreported->unreported": 93,
+        "false->false": 14,
+        "correct->unreported": 5,
+        "unreported->correct": 2,
+        "correct->false": 1
+      }
+    },
+    "suite_72": {
+      "old": {
+        "ever_clear_level": 45,
+        "clear_after_recovery": 13,
+        "actions": 1324,
+        "forward": 444,
+        "bumps": 28,
+        "correct": 29,
+        "groups": 72,
+        "unreported": 39,
+        "false": 4
+      },
+      "joint": {
+        "ever_clear_level": 43,
+        "clear_after_recovery": 10,
+        "actions": 1382,
+        "forward": 430,
+        "bumps": 27,
+        "correct": 26,
+        "groups": 72,
+        "unreported": 42,
+        "false": 4
+      },
+      "revisit": {
+        "ever_clear_level": 44,
+        "clear_after_recovery": 11,
+        "actions": 1386,
+        "forward": 430,
+        "bumps": 28,
+        "correct": 26,
+        "groups": 72,
+        "unreported": 42,
+        "false": 4
+      },
+      "joint_to_revisit": {
+        "correct->correct": 26,
+        "unreported->unreported": 42,
+        "false->false": 4
+      },
+      "old_to_revisit": {
+        "correct->correct": 26,
+        "unreported->unreported": 39,
+        "false->false": 4,
+        "correct->unreported": 3
+      }
+    },
+    "triggered": {
+      "old": {
+        "ever_clear_level": 51,
+        "clear_after_recovery": 44,
+        "actions": 2092,
+        "forward": 542,
+        "bumps": 70,
+        "correct": 18,
+        "groups": 95,
+        "unreported": 73,
+        "false": 4
+      },
+      "joint": {
+        "ever_clear_level": 51,
+        "clear_after_recovery": 43,
+        "actions": 2222,
+        "forward": 523,
+        "bumps": 64,
+        "correct": 14,
+        "groups": 95,
+        "unreported": 76,
+        "false": 5
+      },
+      "revisit": {
+        "ever_clear_level": 52,
+        "clear_after_recovery": 45,
+        "actions": 2230,
+        "forward": 522,
+        "bumps": 64,
+        "correct": 14,
+        "groups": 95,
+        "unreported": 76,
+        "false": 5
+      },
+      "joint_to_revisit": {
+        "correct->correct": 14,
+        "unreported->unreported": 76,
+        "false->false": 5
+      },
+      "old_to_revisit": {
+        "correct->correct": 12,
+        "unreported->unreported": 71,
+        "correct->unreported": 5,
+        "false->false": 4,
+        "unreported->correct": 2,
+        "correct->false": 1
+      }
+    },
+    "old_57": {
+      "old": {
+        "ever_clear_level": 57,
+        "clear_after_recovery": 18,
+        "actions": 763,
+        "forward": 334,
+        "bumps": 15,
+        "correct": 57,
+        "groups": 57
+      },
+      "joint": {
+        "ever_clear_level": 55,
+        "clear_after_recovery": 16,
+        "actions": 786,
+        "forward": 330,
+        "bumps": 16,
+        "correct": 51,
+        "groups": 57,
+        "unreported": 5,
+        "false": 1
+      },
+      "revisit": {
+        "ever_clear_level": 55,
+        "clear_after_recovery": 16,
+        "actions": 786,
+        "forward": 330,
+        "bumps": 16,
+        "correct": 51,
+        "groups": 57,
+        "unreported": 5,
+        "false": 1
+      },
+      "joint_to_revisit": {
+        "correct->correct": 51,
+        "unreported->unreported": 5,
+        "false->false": 1
+      },
+      "old_to_revisit": {
+        "correct->correct": 51,
+        "correct->unreported": 5,
+        "correct->false": 1
+      }
+    },
+    "joint_53": {
+      "old": {
+        "ever_clear_level": 52,
+        "clear_after_recovery": 13,
+        "actions": 701,
+        "forward": 308,
+        "bumps": 15,
+        "correct": 51,
+        "groups": 53,
+        "unreported": 2
+      },
+      "joint": {
+        "ever_clear_level": 53,
+        "clear_after_recovery": 14,
+        "actions": 690,
+        "forward": 297,
+        "bumps": 13,
+        "correct": 53,
+        "groups": 53
+      },
+      "revisit": {
+        "ever_clear_level": 53,
+        "clear_after_recovery": 14,
+        "actions": 690,
+        "forward": 297,
+        "bumps": 13,
+        "correct": 53,
+        "groups": 53
+      },
+      "joint_to_revisit": {
+        "correct->correct": 53
+      },
+      "old_to_revisit": {
+        "correct->correct": 51,
+        "unreported->correct": 2
+      }
+    },
+    "not_triggered": {
+      "old": {
+        "ever_clear_level": 49,
+        "clear_after_recovery": 0,
+        "actions": 1068,
+        "forward": 417,
+        "bumps": 2,
+        "correct": 39,
+        "groups": 71,
+        "unreported": 22,
+        "false": 10
+      },
+      "joint": {
+        "ever_clear_level": 49,
+        "clear_after_recovery": 0,
+        "actions": 1068,
+        "forward": 417,
+        "bumps": 2,
+        "correct": 39,
+        "groups": 71,
+        "unreported": 22,
+        "false": 10
+      },
+      "revisit": {
+        "ever_clear_level": 49,
+        "clear_after_recovery": 0,
+        "actions": 1068,
+        "forward": 417,
+        "bumps": 2,
+        "correct": 39,
+        "groups": 71,
+        "unreported": 22,
+        "false": 10
+      },
+      "joint_to_revisit": {
+        "correct->correct": 39,
+        "unreported->unreported": 22,
+        "false->false": 10
+      },
+      "old_to_revisit": {
+        "correct->correct": 39,
+        "unreported->unreported": 22,
+        "false->false": 10
+      }
+    },
+    "seven": {
+      "old": {
+        "ever_clear_level": 0,
+        "clear_after_recovery": 0,
+        "actions": 168,
+        "forward": 41,
+        "bumps": 2,
+        "unreported": 7,
+        "groups": 7
+      },
+      "joint": {
+        "ever_clear_level": 2,
+        "clear_after_recovery": 2,
+        "actions": 165,
+        "forward": 39,
+        "bumps": 1,
+        "unreported": 6,
+        "groups": 7,
+        "correct": 1
+      },
+      "revisit": {
+        "ever_clear_level": 3,
+        "clear_after_recovery": 3,
+        "actions": 166,
+        "forward": 39,
+        "bumps": 1,
+        "unreported": 6,
+        "groups": 7,
+        "correct": 1
+      },
+      "joint_to_revisit": {
+        "unreported->unreported": 6,
+        "correct->correct": 1
+      },
+      "old_to_revisit": {
+        "unreported->unreported": 6,
+        "unreported->correct": 1
+      }
+    },
+    "turn": {
+      "old": {
+        "ever_clear_level": 0,
+        "clear_after_recovery": 0,
+        "actions": 29,
+        "forward": 6,
+        "bumps": 1,
+        "unreported": 1,
+        "groups": 1
+      },
+      "joint": {
+        "ever_clear_level": 0,
+        "clear_after_recovery": 0,
+        "actions": 29,
+        "forward": 6,
+        "bumps": 1,
+        "unreported": 1,
+        "groups": 1
+      },
+      "revisit": {
+        "ever_clear_level": 1,
+        "clear_after_recovery": 1,
+        "actions": 30,
+        "forward": 6,
+        "bumps": 1,
+        "unreported": 1,
+        "groups": 1
+      },
+      "joint_to_revisit": {
+        "unreported->unreported": 1
+      },
+      "old_to_revisit": {
+        "unreported->unreported": 1
+      }
+    },
+    "suite_94": {
+      "old": {
+        "ever_clear_level": 55,
+        "clear_after_recovery": 31,
+        "actions": 1836,
+        "forward": 515,
+        "bumps": 44,
+        "unreported": 56,
+        "groups": 94,
+        "false": 10,
+        "correct": 28
+      },
+      "joint": {
+        "ever_clear_level": 57,
+        "clear_after_recovery": 33,
+        "actions": 1908,
+        "forward": 510,
+        "bumps": 39,
+        "unreported": 56,
+        "groups": 94,
+        "false": 11,
+        "correct": 27
+      },
+      "revisit": {
+        "ever_clear_level": 57,
+        "clear_after_recovery": 34,
+        "actions": 1912,
+        "forward": 509,
+        "bumps": 38,
+        "unreported": 56,
+        "groups": 94,
+        "false": 11,
+        "correct": 27
+      },
+      "joint_to_revisit": {
+        "unreported->unreported": 56,
+        "false->false": 11,
+        "correct->correct": 27
+      },
+      "old_to_revisit": {
+        "unreported->unreported": 54,
+        "false->false": 10,
+        "correct->correct": 25,
+        "correct->unreported": 2,
+        "unreported->correct": 2,
+        "correct->false": 1
+      }
+    },
+    "missing_candidate": {
+      "old": {
+        "ever_clear_level": 0,
+        "clear_after_recovery": 0,
+        "actions": 43,
+        "forward": 6,
+        "bumps": 0,
+        "unreported": 2,
+        "groups": 2
+      },
+      "joint": {
+        "ever_clear_level": 1,
+        "clear_after_recovery": 1,
+        "actions": 44,
+        "forward": 9,
+        "bumps": 0,
+        "unreported": 2,
+        "groups": 2
+      },
+      "revisit": {
+        "ever_clear_level": 1,
+        "clear_after_recovery": 1,
+        "actions": 44,
+        "forward": 9,
+        "bumps": 0,
+        "unreported": 2,
+        "groups": 2
+      },
+      "joint_to_revisit": {
+        "unreported->unreported": 2
+      },
+      "old_to_revisit": {
+        "unreported->unreported": 2
+      }
+    },
+    "seen_candidate": {
+      "old": {
+        "ever_clear_level": 0,
+        "clear_after_recovery": 0,
+        "actions": 96,
+        "forward": 29,
+        "bumps": 1,
+        "unreported": 4,
+        "groups": 4
+      },
+      "joint": {
+        "ever_clear_level": 1,
+        "clear_after_recovery": 1,
+        "actions": 92,
+        "forward": 24,
+        "bumps": 0,
+        "unreported": 3,
+        "groups": 4,
+        "correct": 1
+      },
+      "revisit": {
+        "ever_clear_level": 1,
+        "clear_after_recovery": 1,
+        "actions": 92,
+        "forward": 24,
+        "bumps": 0,
+        "unreported": 3,
+        "groups": 4,
+        "correct": 1
+      },
+      "joint_to_revisit": {
+        "unreported->unreported": 3,
+        "correct->correct": 1
+      },
+      "old_to_revisit": {
+        "unreported->unreported": 3,
+        "unreported->correct": 1
+      }
+    }
+  },
+  "invariants": {
+    "prefix_through_first_trigger": 95,
+    "full_without_trigger": 71
+  },
+  "changed_case_visibility": {},
+  "revisit_counts": {
+    "new_probe_pairs": 185,
+    "probe_clear": 135,
+    "forward_attempts": 939,
+    "forward_stalls": 66,
+    "recovery_forwards": 318,
+    "cached_clear_forwards": 804,
+    "recovery_triggers": 130,
+    "recovery_attempted": 381,
+    "recovery_candidates": 17678,
+    "recovery_waypoints": 375,
+    "joint_grid_selected": 59,
+    "joint_off_axis_selected": 357,
+    "joint_pure_turn_selected": 240,
+    "recovery_reached": 328,
+    "joint_pure_turn_reached": 239,
+    "recovery_missed_endpoint": 2,
+    "joint_lateral_selected": 61,
+    "joint_lateral_reached": 44,
+    "probe_blocked": 47,
+    "joint_grid_reached": 37,
+    "known_obstacle_vetoes": 20,
+    "joint_bent_selected": 15,
+    "probe_unknown": 3,
+    "joint_bent_reached": 8,
+    "recovery_no_route": 6
+  }
+}

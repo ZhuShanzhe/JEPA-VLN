@@ -1,0 +1,7 @@
+{
+  "turn/adequate_box/unreported": 1,
+  "missing_candidate/adequate_box/unreported": 1,
+  "seen_candidate/not_visible/unreported": 3,
+  "missing_candidate/not_visible/unreported": 1,
+  "seen_candidate/adequate_box/correct": 1
+}
