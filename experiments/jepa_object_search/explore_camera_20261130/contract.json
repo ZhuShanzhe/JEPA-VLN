@@ -1,0 +1,10 @@
+{
+  "native_owner_cases": 10,
+  "input_or_budget_gates": 6,
+  "upcoming_turn_requires_no_extra_action": true,
+  "nearby_registered_view_reused": true,
+  "episode_peek_cap_with_map_resets": 4,
+  "occluding_wall_blocks_local_reuse": true,
+  "side_capture_return_and_forward_verified": true,
+  "equal_length_u_turn_rotations": 6
+}

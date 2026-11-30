@@ -1,5 +1,7 @@
 # 多实例寻物中的前沿选择
 
+[探索路径、遮挡与视角覆盖](explore_camera_audit_20261130/README.md) · [时钟与镜子选路](clock_mirror_choice_20261130/README.md) · [画作可见性](painting_visibility_20261130/README.md) · [可选相机覆盖控制](explore_camera_20261130/README.md)
+
 [四例剩余缺口与灯具截断诊断](most_remaining_20261130/README.md) · [镜子观察位与可见性](most_resume_analysis_20261130/README.md)
 
 [断点续接](most_resume_20261130/README.md) · [补看与回正](most_resume_align_20261130/README.md) · [真实运动与平移对照](most_resume_check_20261130/README.md) · [原地转向图像核验](most_resume_yaw_20261130/README.md)

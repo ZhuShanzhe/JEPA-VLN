@@ -1,0 +1,48 @@
+{
+  "nearer": {
+    "nearest_viewpoint_m": 0.807,
+    "control_pixels": 1065,
+    "surface_samples": 64,
+    "original": {
+      "visible_target_pixels": 0,
+      "inside": 64,
+      "stopped_in_front": 64,
+      "median_depth_gap_m": 2.053
+    },
+    "aimed": {
+      "visible_target_pixels": 0,
+      "inside": 64,
+      "stopped_in_front": 64,
+      "median_depth_gap_m": 2.345,
+      "foreground_class_counts": {
+        "sliding door": 64
+      }
+    },
+    "distinct_positions": 147,
+    "highest_target_pixels": 0,
+    "positions_with_all_sampled_rays_occluded": 147
+  },
+  "farther": {
+    "nearest_viewpoint_m": 11.548,
+    "control_pixels": 1240,
+    "surface_samples": 64,
+    "original": {
+      "visible_target_pixels": 0,
+      "inside": 0,
+      "stopped_in_front": 0,
+      "median_depth_gap_m": null
+    },
+    "aimed": {
+      "visible_target_pixels": 0,
+      "inside": 64,
+      "stopped_in_front": 64,
+      "median_depth_gap_m": 12.632,
+      "foreground_class_counts": {
+        "wall": 64
+      }
+    },
+    "distinct_positions": 147,
+    "highest_target_pixels": 0,
+    "positions_with_all_sampled_rays_occluded": 147
+  }
+}

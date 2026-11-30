@@ -1,0 +1,18 @@
+{
+  "positions": 110,
+  "yaws_per_position": 12,
+  "uncredited_targets": [
+    {
+      "actual_peak": 0,
+      "any_locations": 0,
+      "at_least_103_locations": 0,
+      "peak_pixels": 0
+    },
+    {
+      "actual_peak": 0,
+      "any_locations": 0,
+      "at_least_103_locations": 0,
+      "peak_pixels": 0
+    }
+  ]
+}

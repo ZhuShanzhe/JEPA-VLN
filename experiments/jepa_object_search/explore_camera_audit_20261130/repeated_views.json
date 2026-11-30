@@ -1,0 +1,17 @@
+{
+  "clock": {
+    "observed_after_turn": 49,
+    "returned_to_exact_camera_pose": 2,
+    "last_seen_within_two_steps": 1
+  },
+  "painting": {
+    "observed_after_turn": 130,
+    "returned_to_exact_camera_pose": 4,
+    "last_seen_within_two_steps": 1
+  },
+  "mirror": {
+    "observed_after_turn": 143,
+    "returned_to_exact_camera_pose": 18,
+    "last_seen_within_two_steps": 14
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "actionable_frames": 300,
+  "unique_historical_positions": 147,
+  "included_poststep300": false,
+  "native_hfov": 120,
+  "native_pitch_deg": -15.0,
+  "native_angle_samples": 1764,
+  "extra_pitch_samples": 7056,
+  "extra_pitch_is_native": false,
+  "targets": {
+    "nearer": {
+      "actual_peak_pixels": 0,
+      "native_unique_locations": {
+        "any": 0,
+        "103px": 0,
+        "512px": 0,
+        "center103px": 0
+      },
+      "augmented_unique_locations": {
+        "any": 0,
+        "103px": 0,
+        "512px": 0,
+        "center103px": 0
+      },
+      "annotated_control": {
+        "reachable_views": 171,
+        "nonzero_views": 128,
+        "best_px": 61727,
+        "max_center_px": 22319
+      }
+    },
+    "farther": {
+      "actual_peak_pixels": 0,
+      "native_unique_locations": {
+        "any": 0,
+        "103px": 0,
+        "512px": 0,
+        "center103px": 0
+      },
+      "augmented_unique_locations": {
+        "any": 0,
+        "103px": 0,
+        "512px": 0,
+        "center103px": 0
+      },
+      "annotated_control": {
+        "reachable_views": 57,
+        "nonzero_views": 42,
+        "best_px": 19591,
+        "max_center_px": 14039
+      }
+    },
+    "credited": {
+      "actual_peak_pixels": 0,
+      "native_unique_locations": {
+        "any": 0,
+        "103px": 0,
+        "512px": 0,
+        "center103px": 0
+      },
+      "augmented_unique_locations": {
+        "any": 0,
+        "103px": 0,
+        "512px": 0,
+        "center103px": 0
+      },
+      "annotated_control": {
+        "reachable_views": 144,
+        "nonzero_views": 43,
+        "best_px": 35053,
+        "max_center_px": 16443
+      }
+    }
+  },
+  "closest_approach_report_control": {
+    "prefix_step": 274,
+    "actions": 7,
+    "nearer_reportable_at_final_action": true,
+    "nearer_peak_pixels": 0
+  },
+  "guided_sight_checks": [
+    {
+      "target": "farther",
+      "prefix_step": 0,
+      "remaining": 300,
+      "verified": true,
+      "actions_to_centered_view": 79,
+      "first_any": 78,
+      "first_centered103": 79,
+      "official_reportable_at_sight": true,
+      "centered_within_remaining_actions": true
+    },
+    {
+      "target": "nearer",
+      "prefix_step": 274,
+      "remaining": 26,
+      "verified": false
+    },
+    {
+      "target": "nearer",
+      "prefix_step": 0,
+      "remaining": 300,
+      "verified": true,
+      "actions_to_centered_view": 18,
+      "first_any": 14,
+      "first_centered103": 18,
+      "official_reportable_at_sight": false,
+      "centered_within_remaining_actions": true
+    },
+    {
+      "target": "nearer",
+      "prefix_step": 274,
+      "remaining": 26,
+      "verified": true,
+      "actions_to_centered_view": 28,
+      "first_any": 26,
+      "first_centered103": 28,
+      "official_reportable_at_sight": false,
+      "centered_within_remaining_actions": false
+    }
+  ],
+  "original_resolution": {
+    "all_historical_native": {
+      "rendered": 1764,
+      "peak_pixels": {
+        "nearer": 0,
+        "farther": 0,
+        "credited": 0
+      }
+    },
+    "branch_report_point": {
+      "rendered": 12,
+      "peak_pixels": {
+        "nearer": 0,
+        "farther": 0,
+        "credited": 0
+      }
+    },
+    "surface_checks": {
+      "nearer": {
+        "validated_patches": 9,
+        "projectable_with_measured_depth": 9,
+        "consistently_in_front_count": 9,
+        "min_depth_gap_m": 1.925,
+        "max_depth_gap_m": 2.901
+      },
+      "farther": {
+        "validated_patches": 9,
+        "projectable_with_measured_depth": 9,
+        "consistently_in_front_count": 9,
+        "min_depth_gap_m": 9.367,
+        "max_depth_gap_m": 11.848
+      }
+    },
+    "terminal": {
+      "peak_pixels": {
+        "nearer": 0,
+        "farther": 0,
+        "credited": 0
+      },
+      "position_already_in_history": false,
+      "full_trajectory_unique_positions": 148,
+      "extra_action_budget": 0,
+      "terminal_native_yaws": 12
+    }
+  }
+}

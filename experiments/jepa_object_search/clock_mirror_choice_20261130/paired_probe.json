@@ -1,0 +1,122 @@
+{
+  "clock": {
+    "shared_prefix_then_divergence": {
+      "original": {
+        "start": 6.385,
+        "end": 5.397,
+        "best": 5.397,
+        "max_pixels": 6,
+        "distance_travelled_m": 1.0
+      },
+      "current": {
+        "start": 6.385,
+        "end": 5.704,
+        "best": 5.704,
+        "max_pixels": 2,
+        "distance_travelled_m": 0.75
+      }
+    },
+    "local_direction_probes": [
+      {
+        "branch_step": 94,
+        "start_nearest": 3.737,
+        "tested": 12,
+        "moved_at_least_25cm": 12,
+        "headings_improving_nearest_by_50cm": 4,
+        "headings_worsening_nearest_by_50cm": 8,
+        "best_endpoint_nearest": 1.864,
+        "max_semantic_pixels_over_probe": 14,
+        "headings_any_missed_instance_pixels": 3
+      }
+    ],
+    "registered_evidence": [
+      {
+        "largest_label": "wall",
+        "largest_label_fraction": 0.726,
+        "largest_is_eligible": false,
+        "largest_is_finally_credited": false,
+        "clean_background_median_color_error": 2.33,
+        "recovered_overlay_interior_px": 1712
+      },
+      {
+        "largest_label": "wall",
+        "largest_label_fraction": 0.923,
+        "largest_is_eligible": false,
+        "largest_is_finally_credited": false,
+        "clean_background_median_color_error": 2.67,
+        "recovered_overlay_interior_px": 1966
+      }
+    ]
+  },
+  "mirror": {
+    "shared_prefix_then_divergence": {
+      "original": {
+        "start": 7.649,
+        "end": 7.484,
+        "best": 7.169,
+        "max_pixels": 0,
+        "distance_travelled_m": 1.817
+      },
+      "current": {
+        "start": 7.649,
+        "end": 7.463,
+        "best": 7.463,
+        "max_pixels": 0,
+        "distance_travelled_m": 0.25
+      }
+    },
+    "local_direction_probes": [
+      {
+        "branch_step": 148,
+        "start_nearest": 4.718,
+        "tested": 12,
+        "moved_at_least_25cm": 12,
+        "headings_improving_nearest_by_50cm": 3,
+        "headings_worsening_nearest_by_50cm": 6,
+        "best_endpoint_nearest": 2.718,
+        "max_semantic_pixels_over_probe": 0,
+        "headings_any_missed_instance_pixels": 0
+      },
+      {
+        "branch_step": 150,
+        "start_nearest": 5.169,
+        "tested": 12,
+        "moved_at_least_25cm": 8,
+        "headings_improving_nearest_by_50cm": 2,
+        "headings_worsening_nearest_by_50cm": 2,
+        "best_endpoint_nearest": 4.399,
+        "max_semantic_pixels_over_probe": 0,
+        "headings_any_missed_instance_pixels": 0
+      },
+      {
+        "branch_step": 262,
+        "start_nearest": 10.503,
+        "tested": 12,
+        "moved_at_least_25cm": 6,
+        "headings_improving_nearest_by_50cm": 5,
+        "headings_worsening_nearest_by_50cm": 0,
+        "best_endpoint_nearest": 8.542,
+        "max_semantic_pixels_over_probe": 0,
+        "headings_any_missed_instance_pixels": 0
+      }
+    ],
+    "registered_evidence": [
+      {
+        "largest_label": "wall",
+        "largest_label_fraction": 1.0,
+        "largest_is_eligible": false,
+        "largest_is_finally_credited": false,
+        "clean_background_median_color_error": 2.33,
+        "recovered_overlay_interior_px": 5746
+      },
+      {
+        "largest_label": "photo mount",
+        "largest_label_fraction": 1.0,
+        "largest_is_eligible": false,
+        "largest_is_finally_credited": false,
+        "clean_background_median_color_error": 1.67,
+        "recovered_overlay_interior_px": 31273
+      }
+    ]
+  }
+}
