@@ -1,0 +1,32 @@
+{
+  "episodes": 70,
+  "houses": 10,
+  "total": {
+    "reports": 128,
+    "correct_new": 59,
+    "credited_instances": 117,
+    "false_positive": 58,
+    "repeat": 30
+  },
+  "supported": {
+    "reports": 64,
+    "correct_new": 28,
+    "credited_instances": 61,
+    "false_positive": 29,
+    "repeat": 17
+  },
+  "deferred": {
+    "reports": 24,
+    "correct_new": 8,
+    "credited_instances": 24,
+    "false_positive": 16,
+    "repeat": 5
+  },
+  "reasons": {
+    "registered_region_supported": 7,
+    "incomplete_observations": 13,
+    "insufficient_contradiction": 20,
+    "no_bound_target_and_source_context_contradicts": 24,
+    "unsupported_goal_type": 64
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "arms": {
+    "MatchedTurnAgent": "de0b08633d8037d94f4341acc07bc6f3d7c15508dbe73c29fe0dd33c739553b5",
+    "SharedClaimAgent": "fc707079ff38751aca48a64041bacc6d1f48e91c87168df6d57f09eb6797cd7a"
+  },
+  "base_spec": "92cea25ed0c43237750d6659c18685824ead0b3a6d8b562b190d2955a7d1905e",
+  "distinct_spec_fields": [
+    "agent"
+  ],
+  "full_episodes_launched": 0
+}

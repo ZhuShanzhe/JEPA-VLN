@@ -1,5 +1,7 @@
 # 多实例寻物中的前沿选择
 
+[共享上报流程与复看策略](claim_control_20261130e/README.md) · [跨视角身份核查](claim_control_identity_20261130e/README.md) · [来源图像复核](claim_control_vision_20261130e/README.md) · [候选视角配对评估](claim_control_eval_20261130e/README.md)
+
 [时钟与镜子整屋实测对照](integrated_navigation_20261130d/README.md) · [配对计分与实际动作](integrated_navigation_20261130d/paired_scores.json)
 
 [上报前复核](report_reverify_20261130c/README.md) · [门洞记忆与探索](opening_memory_20261130c/README.md) · [HSSD 复看视角训练](verification_view_20261130c/README.md) · [HM3D 复看位迁移及执行](verify_pose_transfer_20261130c/README.md)

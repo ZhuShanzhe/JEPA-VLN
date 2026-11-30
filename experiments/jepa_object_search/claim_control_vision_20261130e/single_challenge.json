@@ -1,0 +1,146 @@
+{
+  "dev": {
+    "next_archived": {
+      "originally_credited": {
+        "initially_held": 0,
+        "available": 0,
+        "restored": 0,
+        "any_category_proposals": 0,
+        "local_semantic_support": 0,
+        "geometrically_bound": 0,
+        "reasons": {}
+      },
+      "originally_no_new": {
+        "initially_held": 1,
+        "available": 1,
+        "restored": 0,
+        "any_category_proposals": 0,
+        "local_semantic_support": 0,
+        "geometrically_bound": 0,
+        "reasons": {
+          "no_bound_target_and_source_context_contradicts": 1
+        }
+      }
+    },
+    "turn_left": {
+      "originally_credited": {
+        "initially_held": 0,
+        "available": 0,
+        "restored": 0,
+        "any_category_proposals": 0,
+        "local_semantic_support": 0,
+        "geometrically_bound": 0,
+        "reasons": {}
+      },
+      "originally_no_new": {
+        "initially_held": 1,
+        "available": 1,
+        "restored": 0,
+        "any_category_proposals": 0,
+        "local_semantic_support": 0,
+        "geometrically_bound": 0,
+        "reasons": {
+          "no_bound_target_and_source_context_contradicts": 1
+        }
+      }
+    }
+  },
+  "controls": {
+    "next_archived": {
+      "originally_credited": {
+        "initially_held": 1,
+        "available": 0,
+        "restored": 0,
+        "any_category_proposals": 0,
+        "local_semantic_support": 0,
+        "geometrically_bound": 0,
+        "reasons": {}
+      },
+      "originally_no_new": {
+        "initially_held": 2,
+        "available": 1,
+        "restored": 0,
+        "any_category_proposals": 1,
+        "local_semantic_support": 0,
+        "geometrically_bound": 0,
+        "reasons": {
+          "no_bound_target_and_source_context_contradicts": 1
+        }
+      }
+    },
+    "turn_left": {
+      "originally_credited": {
+        "initially_held": 1,
+        "available": 1,
+        "restored": 0,
+        "any_category_proposals": 0,
+        "local_semantic_support": 0,
+        "geometrically_bound": 0,
+        "reasons": {
+          "no_bound_target_and_source_context_contradicts": 1
+        }
+      },
+      "originally_no_new": {
+        "initially_held": 2,
+        "available": 2,
+        "restored": 0,
+        "any_category_proposals": 1,
+        "local_semantic_support": 0,
+        "geometrically_bound": 0,
+        "reasons": {
+          "no_bound_target_and_source_context_contradicts": 2
+        }
+      }
+    }
+  },
+  "heldout": {
+    "next_archived": {
+      "originally_credited": {
+        "initially_held": 8,
+        "available": 7,
+        "restored": 0,
+        "any_category_proposals": 5,
+        "local_semantic_support": 0,
+        "geometrically_bound": 0,
+        "reasons": {
+          "no_bound_target_and_source_context_contradicts": 7
+        }
+      },
+      "originally_no_new": {
+        "initially_held": 16,
+        "available": 9,
+        "restored": 0,
+        "any_category_proposals": 8,
+        "local_semantic_support": 2,
+        "geometrically_bound": 0,
+        "reasons": {
+          "no_bound_target_and_source_context_contradicts": 9
+        }
+      }
+    },
+    "turn_left": {
+      "originally_credited": {
+        "initially_held": 8,
+        "available": 8,
+        "restored": 0,
+        "any_category_proposals": 7,
+        "local_semantic_support": 2,
+        "geometrically_bound": 0,
+        "reasons": {
+          "no_bound_target_and_source_context_contradicts": 8
+        }
+      },
+      "originally_no_new": {
+        "initially_held": 16,
+        "available": 16,
+        "restored": 0,
+        "any_category_proposals": 12,
+        "local_semantic_support": 3,
+        "geometrically_bound": 0,
+        "reasons": {
+          "no_bound_target_and_source_context_contradicts": 16
+        }
+      }
+    }
+  }
+}

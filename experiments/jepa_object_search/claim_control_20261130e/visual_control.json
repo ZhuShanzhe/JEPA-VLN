@@ -1,0 +1,41 @@
+{
+  "dev": {
+    "stats": {
+      "requested": 3,
+      "new": 1,
+      "deferred": 1,
+      "deferred_new": 0,
+      "deferred_official_fp": 1
+    },
+    "second_opinions": {
+      "ABSENT,ABSENT": 1
+    }
+  },
+  "heldout": {
+    "stats": {
+      "requested": 128,
+      "new": 59,
+      "deferred": 15,
+      "deferred_new": 3,
+      "deferred_official_fp": 12
+    },
+    "second_opinions": {
+      "ABSENT,ABSENT": 15,
+      "ABSENT,VISIBLE": 6,
+      "VISIBLE,VISIBLE": 1,
+      "VISIBLE,ABSENT": 1
+    }
+  },
+  "controls": {
+    "stats": {
+      "requested": 19,
+      "new": 10,
+      "deferred": 3,
+      "deferred_new": 1,
+      "deferred_official_fp": 2
+    },
+    "second_opinions": {
+      "ABSENT,ABSENT": 3
+    }
+  }
+}

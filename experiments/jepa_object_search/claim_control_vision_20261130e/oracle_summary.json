@@ -1,0 +1,64 @@
+{
+  "heldout": {
+    "originally_credited": {
+      "rows": 8,
+      "source_status": {
+        "annotated_target_in_source": 2,
+        "no_annotated_target_in_verified_boxes": 6
+      },
+      "current_with_annotated_target": 5,
+      "source_with_credited_instance": 2,
+      "source_100px_or_more": 2
+    },
+    "originally_no_new": {
+      "rows": 16,
+      "source_status": {
+        "no_annotated_target_in_verified_boxes": 16
+      },
+      "current_with_annotated_target": 5,
+      "source_with_credited_instance": 0,
+      "source_100px_or_more": 0
+    }
+  },
+  "dev": {
+    "originally_credited": {
+      "rows": 1,
+      "source_status": {
+        "annotated_target_in_source": 1
+      },
+      "current_with_annotated_target": 1,
+      "source_with_credited_instance": 1,
+      "source_100px_or_more": 1
+    },
+    "originally_no_new": {
+      "rows": 2,
+      "source_status": {
+        "annotated_target_in_source": 1,
+        "no_annotated_target_in_verified_boxes": 1
+      },
+      "current_with_annotated_target": 1,
+      "source_with_credited_instance": 0,
+      "source_100px_or_more": 1
+    }
+  },
+  "controls": {
+    "originally_credited": {
+      "rows": 1,
+      "source_status": {
+        "no_annotated_target_in_verified_boxes": 1
+      },
+      "current_with_annotated_target": 0,
+      "source_with_credited_instance": 0,
+      "source_100px_or_more": 0
+    },
+    "originally_no_new": {
+      "rows": 2,
+      "source_status": {
+        "no_annotated_target_in_verified_boxes": 2
+      },
+      "current_with_annotated_target": 0,
+      "source_with_credited_instance": 0,
+      "source_100px_or_more": 0
+    }
+  }
+}

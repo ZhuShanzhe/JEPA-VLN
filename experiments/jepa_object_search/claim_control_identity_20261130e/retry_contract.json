@@ -1,0 +1,18 @@
+{
+  "same_view_native_capture_alias_verified": true,
+  "observed_recheck": {
+    "source": "observed_rotation_and_registered_features",
+    "yaw": 30,
+    "bearing_shift": 35.46,
+    "inliers": 34,
+    "box_inliers": 28,
+    "projected_iou": 0.667
+  },
+  "wrong_motion_direction": "unknown",
+  "translation": "unknown",
+  "disappearing_pending": "awaiting_separate_registered_instance",
+  "same_frame_distinct_synthetic_release": "allow",
+  "sent_reference_count_after_rechecks": 1,
+  "independently_unlinked_without_transitive_evidence": "allow",
+  "paid_calls": 0
+}

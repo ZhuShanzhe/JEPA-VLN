@@ -1,0 +1,70 @@
+{
+  "offline": true,
+  "external_requests": 0,
+  "modified_policy_decisions_sampled": 0,
+  "eligible_historical_correct_preliminary_events_inspected": 5,
+  "combined_agent_sha256": "46ce95c924313f96e28003f464dc049d83bb60f28f71ca298f9de06338b1aacc",
+  "events": [
+    {
+      "case": "clock",
+      "archived_action": "REPORT_FOUND",
+      "decision_source": "historical",
+      "original_images": 4,
+      "candidate_images": 4,
+      "original_prompt_byte_identical": true,
+      "original_image_bytes_and_order_preserved": true,
+      "same_system_and_generation_settings": true,
+      "warning": false,
+      "registered_crop_sent": false
+    },
+    {
+      "case": "clock",
+      "archived_action": "REPORT_FOUND",
+      "decision_source": "historical",
+      "original_images": 3,
+      "candidate_images": 3,
+      "original_prompt_byte_identical": true,
+      "original_image_bytes_and_order_preserved": true,
+      "same_system_and_generation_settings": true,
+      "warning": false,
+      "registered_crop_sent": false
+    },
+    {
+      "case": "mirror",
+      "archived_action": "REPORT_FOUND",
+      "decision_source": "historical",
+      "original_images": 4,
+      "candidate_images": 4,
+      "original_prompt_byte_identical": true,
+      "original_image_bytes_and_order_preserved": true,
+      "same_system_and_generation_settings": true,
+      "warning": true,
+      "registered_crop_sent": false,
+      "three_image_contract_modified_input": true
+    },
+    {
+      "case": "historically_correct_1",
+      "archived_action": "REPORT_FOUND",
+      "decision_source": "historical",
+      "original_images": 4,
+      "candidate_images": 4,
+      "original_prompt_byte_identical": true,
+      "original_image_bytes_and_order_preserved": true,
+      "same_system_and_generation_settings": true,
+      "warning": true,
+      "registered_crop_sent": false
+    },
+    {
+      "case": "historically_correct_2",
+      "archived_action": "REPORT_FOUND",
+      "decision_source": "historical",
+      "original_images": 3,
+      "candidate_images": 4,
+      "original_prompt_byte_identical": true,
+      "original_image_bytes_and_order_preserved": true,
+      "same_system_and_generation_settings": true,
+      "warning": true,
+      "registered_crop_sent": true
+    }
+  ]
+}

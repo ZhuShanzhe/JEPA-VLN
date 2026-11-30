@@ -1,0 +1,45 @@
+{
+  "direct_checkpoint": "c15935a1533bb19dd4dffbeeefdefd30c58e00c7e96cbe9304f67215b09cffc4",
+  "hm_action_budget": 6,
+  "hm_start_counts": [
+    8,
+    12,
+    15,
+    12,
+    36
+  ],
+  "hssd_action_budget": 24,
+  "hssd_choices": 79,
+  "hssd_heldout": [
+    {
+      "groups": 48,
+      "house": 0
+    },
+    {
+      "groups": 56,
+      "house": 1
+    },
+    {
+      "groups": 52,
+      "house": 2
+    }
+  ],
+  "input_fields": {
+    "hm3d": [
+      "rgb",
+      "crop",
+      "box",
+      "anchor",
+      "cells"
+    ],
+    "hssd": [
+      "current_56",
+      "candidate_32"
+    ]
+  },
+  "preexisting_training_weights": "1225271c0c78b3ee9ea0ac1880fdda846e184ee0ba36c1c2eb24d67c9b630b5c",
+  "reported_scores_already_known": true,
+  "source_hash": "3d77a790637f88163ced12d0e067ee4439d4aa0f70cfd5e8b0952d9a3c4a6d22",
+  "total_source_files": 417,
+  "train_houses": 12
+}

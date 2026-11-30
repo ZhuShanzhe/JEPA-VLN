@@ -1,0 +1,11 @@
+{
+  "code_sha256": "5cf86ce6ca71df947d7870adb4cce0669500f6a623fa4a7043bdec2e17b53d1e",
+  "receipt_list_sha256": "d7653196614a50bdbed06afabcaa2fb2ccb49a2bc3d88c1dc1d6423c6bc6110f",
+  "heldout_episodes": 70,
+  "selection": "All native accepted episodes outside all five development houses",
+  "signals": "Four CLIP crops: two tight, two wider; local box Grounding DINO, current RGB proposals and restricted feature correspondences",
+  "action": "Request another look; uncertain frames do not positively corroborate; no hard rejection",
+  "registered_detector_support": 0.45,
+  "current_detector_support": 0.4,
+  "match_iou": 0.25
+}

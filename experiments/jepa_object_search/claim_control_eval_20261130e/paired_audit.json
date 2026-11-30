@@ -1,0 +1,484 @@
+{
+  "hm_history": [
+    {
+      "both": 14,
+      "difference_pp": 3.57,
+      "endpoint": "strict",
+      "groups": 56,
+      "left": "jepa",
+      "left_only": 2,
+      "left_success": 16,
+      "neither": 40,
+      "paired_house_signflip_p": 0.5,
+      "per_house": [
+        {
+          "diff_hits": 0,
+          "house": 1,
+          "n": 4
+        },
+        {
+          "diff_hits": 1,
+          "house": 2,
+          "n": 7
+        },
+        {
+          "diff_hits": 0,
+          "house": 3,
+          "n": 9
+        },
+        {
+          "diff_hits": 0,
+          "house": 4,
+          "n": 6
+        },
+        {
+          "diff_hits": 1,
+          "house": 5,
+          "n": 30
+        }
+      ],
+      "right": "direct",
+      "right_only": 0,
+      "right_success": 14,
+      "whole_house_bootstrap_95pp": [
+        0.0,
+        8.62
+      ],
+      "within_start_exact_p_under_independence": 0.5
+    },
+    {
+      "both": 22,
+      "difference_pp": -5.36,
+      "endpoint": "hit",
+      "groups": 56,
+      "left": "jepa",
+      "left_only": 1,
+      "left_success": 23,
+      "neither": 29,
+      "paired_house_signflip_p": 1.0,
+      "per_house": [
+        {
+          "diff_hits": 0,
+          "house": 1,
+          "n": 4
+        },
+        {
+          "diff_hits": 1,
+          "house": 2,
+          "n": 7
+        },
+        {
+          "diff_hits": 0,
+          "house": 3,
+          "n": 9
+        },
+        {
+          "diff_hits": 0,
+          "house": 4,
+          "n": 6
+        },
+        {
+          "diff_hits": -4,
+          "house": 5,
+          "n": 30
+        }
+      ],
+      "right": "direct",
+      "right_only": 4,
+      "right_success": 26,
+      "whole_house_bootstrap_95pp": [
+        -11.65,
+        8.33
+      ],
+      "within_start_exact_p_under_independence": 0.375
+    },
+    {
+      "both": 15,
+      "difference_pp": 0.0,
+      "endpoint": "strict",
+      "groups": 56,
+      "left": "jepa",
+      "left_only": 1,
+      "left_success": 16,
+      "neither": 39,
+      "paired_house_signflip_p": 1.0,
+      "per_house": [
+        {
+          "diff_hits": 0,
+          "house": 1,
+          "n": 4
+        },
+        {
+          "diff_hits": 0,
+          "house": 2,
+          "n": 7
+        },
+        {
+          "diff_hits": -1,
+          "house": 3,
+          "n": 9
+        },
+        {
+          "diff_hits": 0,
+          "house": 4,
+          "n": 6
+        },
+        {
+          "diff_hits": 1,
+          "house": 5,
+          "n": 30
+        }
+      ],
+      "right": "old",
+      "right_only": 1,
+      "right_success": 16,
+      "whole_house_bootstrap_95pp": [
+        -7.5,
+        2.91
+      ],
+      "within_start_exact_p_under_independence": 1.0
+    },
+    {
+      "both": 21,
+      "difference_pp": -5.36,
+      "endpoint": "hit",
+      "groups": 56,
+      "left": "jepa",
+      "left_only": 2,
+      "left_success": 23,
+      "neither": 28,
+      "paired_house_signflip_p": 0.5,
+      "per_house": [
+        {
+          "diff_hits": 0,
+          "house": 1,
+          "n": 4
+        },
+        {
+          "diff_hits": 0,
+          "house": 2,
+          "n": 7
+        },
+        {
+          "diff_hits": -1,
+          "house": 3,
+          "n": 9
+        },
+        {
+          "diff_hits": 0,
+          "house": 4,
+          "n": 6
+        },
+        {
+          "diff_hits": -2,
+          "house": 5,
+          "n": 30
+        }
+      ],
+      "right": "old",
+      "right_only": 5,
+      "right_success": 26,
+      "whole_house_bootstrap_95pp": [
+        -8.05,
+        0.0
+      ],
+      "within_start_exact_p_under_independence": 0.4531
+    },
+    {
+      "both": 4,
+      "difference_pp": 19.64,
+      "endpoint": "strict",
+      "groups": 56,
+      "left": "jepa",
+      "left_only": 12,
+      "left_success": 16,
+      "neither": 39,
+      "paired_house_signflip_p": 0.0625,
+      "per_house": [
+        {
+          "diff_hits": 1,
+          "house": 1,
+          "n": 4
+        },
+        {
+          "diff_hits": 2,
+          "house": 2,
+          "n": 7
+        },
+        {
+          "diff_hits": 1,
+          "house": 3,
+          "n": 9
+        },
+        {
+          "diff_hits": 2,
+          "house": 4,
+          "n": 6
+        },
+        {
+          "diff_hits": 5,
+          "house": 5,
+          "n": 30
+        }
+      ],
+      "right": "shortest",
+      "right_only": 1,
+      "right_success": 5,
+      "whole_house_bootstrap_95pp": [
+        15.62,
+        30.0
+      ],
+      "within_start_exact_p_under_independence": 0.0034
+    },
+    {
+      "both": 13,
+      "difference_pp": 12.5,
+      "endpoint": "hit",
+      "groups": 56,
+      "left": "jepa",
+      "left_only": 10,
+      "left_success": 23,
+      "neither": 30,
+      "paired_house_signflip_p": 0.0625,
+      "per_house": [
+        {
+          "diff_hits": 1,
+          "house": 1,
+          "n": 4
+        },
+        {
+          "diff_hits": 2,
+          "house": 2,
+          "n": 7
+        },
+        {
+          "diff_hits": 1,
+          "house": 3,
+          "n": 9
+        },
+        {
+          "diff_hits": 2,
+          "house": 4,
+          "n": 6
+        },
+        {
+          "diff_hits": 1,
+          "house": 5,
+          "n": 30
+        }
+      ],
+      "right": "shortest",
+      "right_only": 3,
+      "right_success": 16,
+      "whole_house_bootstrap_95pp": [
+        5.66,
+        30.0
+      ],
+      "within_start_exact_p_under_independence": 0.0923
+    }
+  ],
+  "hm_history_totals": {
+    "direct": {
+      "completed": 36,
+      "hit": 26,
+      "motion_disposition": {
+        "bumped": 7,
+        "completed": 36,
+        "no_candidate": 5,
+        "withheld": 8
+      },
+      "motions": 192,
+      "strict": 14
+    },
+    "jepa": {
+      "completed": 37,
+      "hit": 23,
+      "motion_disposition": {
+        "bumped": 6,
+        "completed": 37,
+        "no_candidate": 5,
+        "withheld": 8
+      },
+      "motions": 195,
+      "strict": 16
+    },
+    "old": {
+      "completed": 35,
+      "hit": 26,
+      "motion_disposition": {
+        "bumped": 10,
+        "completed": 35,
+        "no_candidate": 5,
+        "withheld": 6
+      },
+      "motions": 216,
+      "strict": 16
+    },
+    "shortest": {
+      "completed": 36,
+      "hit": 16,
+      "motion_disposition": {
+        "bumped": 7,
+        "completed": 36,
+        "no_candidate": 5,
+        "withheld": 8
+      },
+      "motions": 87,
+      "strict": 5
+    }
+  },
+  "hm_shared_approach_actions": 488,
+  "hm_starts": 56,
+  "hssd": {
+    "both": 41,
+    "difference_pp": 5.13,
+    "endpoint": "strict",
+    "groups": 156,
+    "left": "jepa",
+    "left_only": 17,
+    "left_success": 58,
+    "neither": 89,
+    "paired_house_signflip_p": 0.5,
+    "per_house": [
+      {
+        "diff_hits": -4,
+        "house": 1,
+        "n": 48
+      },
+      {
+        "diff_hits": 7,
+        "house": 2,
+        "n": 56
+      },
+      {
+        "diff_hits": 5,
+        "house": 3,
+        "n": 52
+      }
+    ],
+    "right": "direct",
+    "right_only": 9,
+    "right_success": 50,
+    "whole_house_bootstrap_95pp": [
+      -4.23,
+      11.91
+    ],
+    "within_start_exact_p_under_independence": 0.1686
+  },
+  "rooms": {
+    "common_original_previous_four": {
+      "original": {
+        "episodes": 4,
+        "exact_sr_95": [
+          0.0,
+          0.6024
+        ],
+        "found": 5,
+        "official_fp": 5,
+        "official_fp_per_report_95": [
+          0.1871,
+          0.8129
+        ],
+        "quota_capped": 5,
+        "repeat_official_fp": 1,
+        "repeats": 2,
+        "reports": 10,
+        "required": 11,
+        "sr": 0,
+        "steps": 789
+      },
+      "previous": {
+        "episodes": 4,
+        "exact_sr_95": [
+          0.0063,
+          0.8059
+        ],
+        "found": 8,
+        "official_fp": 1,
+        "official_fp_per_report_95": [
+          0.0028,
+          0.4825
+        ],
+        "quota_capped": 7,
+        "repeat_official_fp": 0,
+        "repeats": 2,
+        "reports": 9,
+        "required": 11,
+        "sr": 1,
+        "steps": 805
+      }
+    },
+    "common_three_arms_two": {
+      "current": {
+        "decisions": 25,
+        "episodes": 2,
+        "exact_sr_95": [
+          0.0,
+          0.8419
+        ],
+        "found": 1,
+        "jepa_actions": 0,
+        "offered_decisions": 13,
+        "official_fp": 2,
+        "official_fp_per_report_95": [
+          0.0943,
+          0.9916
+        ],
+        "opening_activations": 0,
+        "quota_capped": 1,
+        "repeat_official_fp": 0,
+        "repeats": 0,
+        "reports": 3,
+        "required": 5,
+        "review_requests": 0,
+        "sr": 0,
+        "steps": 441,
+        "zero_review_per_report_95": [
+          0.0,
+          0.7076
+        ]
+      },
+      "original": {
+        "episodes": 2,
+        "exact_sr_95": [
+          0.0,
+          0.8419
+        ],
+        "found": 3,
+        "official_fp": 2,
+        "official_fp_per_report_95": [
+          0.0527,
+          0.8534
+        ],
+        "quota_capped": 3,
+        "repeat_official_fp": 1,
+        "repeats": 1,
+        "reports": 5,
+        "required": 5,
+        "sr": 0,
+        "steps": 364
+      },
+      "previous": {
+        "episodes": 2,
+        "exact_sr_95": [
+          0.0,
+          0.8419
+        ],
+        "found": 3,
+        "official_fp": 1,
+        "official_fp_per_report_95": [
+          0.0051,
+          0.7164
+        ],
+        "quota_capped": 3,
+        "repeat_official_fp": 0,
+        "repeats": 1,
+        "reports": 5,
+        "required": 5,
+        "sr": 0,
+        "steps": 358
+      }
+    }
+  },
+  "source_condition": "All original candidates in each controlled test are shared annotated initial boxes; two fixed whole-room runs have no review actions."
+}

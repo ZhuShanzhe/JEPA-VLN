@@ -1,0 +1,96 @@
+{
+  "MatchedTurnAgent": {
+    "new_clock": {
+      "requests": 2,
+      "official_report_actions": 1,
+      "review_actions": 1,
+      "warnings": 0,
+      "crops": 0,
+      "final_ledger": 1,
+      "final_could_finish": false
+    },
+    "new_mirror": {
+      "requests": 1,
+      "official_report_actions": 1,
+      "review_actions": 0,
+      "warnings": 1,
+      "crops": 1,
+      "final_ledger": 1,
+      "final_could_finish": false
+    },
+    "previous_mirror": {
+      "requests": 3,
+      "official_report_actions": 2,
+      "review_actions": 1,
+      "warnings": 0,
+      "crops": 0,
+      "final_ledger": 2,
+      "final_could_finish": false
+    },
+    "original_clock": {
+      "requests": 2,
+      "official_report_actions": 1,
+      "review_actions": 1,
+      "warnings": 1,
+      "crops": 1,
+      "final_ledger": 1,
+      "final_could_finish": false
+    },
+    "previous_painting": {
+      "requests": 1,
+      "official_report_actions": 1,
+      "review_actions": 0,
+      "warnings": 0,
+      "crops": 0,
+      "final_ledger": 1,
+      "final_could_finish": false
+    }
+  },
+  "SharedClaimAgent": {
+    "new_clock": {
+      "requests": 2,
+      "official_report_actions": 1,
+      "review_actions": 1,
+      "warnings": 0,
+      "crops": 0,
+      "final_ledger": 1,
+      "final_could_finish": false
+    },
+    "new_mirror": {
+      "requests": 1,
+      "official_report_actions": 1,
+      "review_actions": 0,
+      "warnings": 1,
+      "crops": 1,
+      "final_ledger": 1,
+      "final_could_finish": false
+    },
+    "previous_mirror": {
+      "requests": 3,
+      "official_report_actions": 2,
+      "review_actions": 1,
+      "warnings": 0,
+      "crops": 0,
+      "final_ledger": 2,
+      "final_could_finish": false
+    },
+    "original_clock": {
+      "requests": 2,
+      "official_report_actions": 1,
+      "review_actions": 1,
+      "warnings": 1,
+      "crops": 1,
+      "final_ledger": 1,
+      "final_could_finish": false
+    },
+    "previous_painting": {
+      "requests": 1,
+      "official_report_actions": 1,
+      "review_actions": 0,
+      "warnings": 0,
+      "crops": 0,
+      "final_ledger": 1,
+      "final_could_finish": false
+    }
+  }
+}

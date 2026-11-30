@@ -1,0 +1,18 @@
+{
+  "arms": {
+    "direct": {
+      "action": null,
+      "reason": "no_admitted_observation_pose"
+    },
+    "jepa": {
+      "action": null,
+      "reason": "no_admitted_observation_pose"
+    }
+  },
+  "current_sha": "08e12c6376f5b14a77375c2fd4ae39ca3773cf814435f8a6c2b331b40012be1c",
+  "motion_budget": 6,
+  "outcome": "action availability only",
+  "paid_calls": 0,
+  "registered_pair": 1,
+  "source_sha": "e08d1f10f3b165bb50c50207d6fc49ed6f0795109c411a5e89b4da5c319545ab"
+}
