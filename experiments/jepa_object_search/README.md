@@ -1,5 +1,9 @@
 # 多实例寻物中的前沿选择
 
+[四例剩余缺口与灯具截断诊断](most_remaining_20261130/README.md) · [镜子观察位与可见性](most_resume_analysis_20261130/README.md)
+
+[断点续接](most_resume_20261130/README.md) · [补看与回正](most_resume_align_20261130/README.md) · [真实运动与平移对照](most_resume_check_20261130/README.md) · [原地转向图像核验](most_resume_yaw_20261130/README.md)
+
 [MOST-Nav 四例整屋配对结果与问题记录](most_live_comparison/README.md)
 
 [位置与朝向联合去重对照](revisit_pose_20261129/README.md)

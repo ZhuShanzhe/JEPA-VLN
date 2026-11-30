@@ -1,0 +1,20 @@
+{
+  "repeated_start_branches": 6,
+  "independent_starts": 1,
+  "physically_reached_120_deg": 6,
+  "accepted_yaw_pairs": 24,
+  "max_displacement_m": 0.0,
+  "max_prefix_error_m": 0.0,
+  "translation_control": {
+    "v1": {
+      "trials": 2,
+      "forward_quarter_m": 0,
+      "reached_supplied_endpoint": 0
+    },
+    "v2": {
+      "trials": 2,
+      "forward_quarter_m": 2,
+      "reached_supplied_endpoint": 2
+    }
+  }
+}

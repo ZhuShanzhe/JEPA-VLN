@@ -1,0 +1,14 @@
+{
+  "true_turns": {
+    "tested": 60,
+    "accepted": 58
+  },
+  "wrong_sign": {
+    "tested": 60,
+    "accepted": 0
+  },
+  "actual_forward": {
+    "tested": 60,
+    "accepted": 0
+  }
+}

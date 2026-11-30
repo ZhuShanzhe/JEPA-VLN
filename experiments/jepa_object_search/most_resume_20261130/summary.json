@@ -1,0 +1,26 @@
+{
+  "recovery_checks": {
+    "same_step_capture_resumes": true,
+    "bounded_reacquisition_releases": true,
+    "physical_collision_discards": true,
+    "loop_closure_releases": true,
+    "relocated_instance_releases": true,
+    "unobserved_actions_not_fabricated": true,
+    "deadline_releases": true,
+    "native_arrival_and_report_priority": true,
+    "native_task_agent_unchanged": true
+  },
+  "missing_frame_fixture": {
+    "rank_calls": 1,
+    "capture_attempts": 1
+  },
+  "frozen_model": {
+    "initial_candidates": 1161,
+    "confirmed": 1
+  },
+  "paired_input_control": {
+    "intermediate_physical_actions_replayed": false,
+    "paid_calls": 0,
+    "candidate_count": 11
+  }
+}

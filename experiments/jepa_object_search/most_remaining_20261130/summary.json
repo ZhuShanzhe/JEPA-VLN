@@ -1,0 +1,70 @@
+{
+  "cases": [
+    {
+      "task": "时钟",
+      "state": "accepted",
+      "steps": 95,
+      "quota": 2,
+      "approaches": 1,
+      "reached_unreported": 0,
+      "accepted_missing_quota": 1,
+      "failed_native_grid_steps": 0,
+      "local_stale_steps": 0,
+      "same_step_stale_and_grid_failure": 0
+    },
+    {
+      "task": "彩色风景画",
+      "state": "accepted",
+      "steps": 300,
+      "quota": 3,
+      "approaches": 1,
+      "reached_unreported": 0,
+      "accepted_missing_quota": 2,
+      "failed_native_grid_steps": 0,
+      "local_stale_steps": 0,
+      "same_step_stale_and_grid_failure": 0
+    },
+    {
+      "task": "镜子",
+      "state": "accepted",
+      "steps": 263,
+      "quota": 3,
+      "approaches": 2,
+      "reached_unreported": 0,
+      "accepted_missing_quota": 1,
+      "failed_native_grid_steps": 0,
+      "local_stale_steps": 0,
+      "same_step_stale_and_grid_failure": 0
+    },
+    {
+      "task": "白门",
+      "state": "accepted",
+      "steps": 147,
+      "quota": 3,
+      "approaches": 4,
+      "reached_unreported": 0,
+      "accepted_missing_quota": 0,
+      "failed_native_grid_steps": 0,
+      "local_stale_steps": 0,
+      "same_step_stale_and_grid_failure": 0
+    },
+    {
+      "task": "灯",
+      "state": "stopped_prefix",
+      "steps": 264,
+      "quota": 5,
+      "approaches": 2,
+      "reached_unreported": 0,
+      "accepted_missing_quota": null,
+      "failed_native_grid_steps": 55,
+      "local_stale_steps": 32,
+      "same_step_stale_and_grid_failure": 32
+    }
+  ],
+  "lamp_connectivity": {
+    "available_targets": 9,
+    "required": 5,
+    "target_has_viewpoint_on_start_island": 8,
+    "targets_with_all_viewpoints_on_different_island": 1
+  }
+}

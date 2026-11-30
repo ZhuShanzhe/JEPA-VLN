@@ -1,0 +1,11 @@
+{
+  "total_distinct_yaws": 12,
+  "max_translation_m": 0.0,
+  "targets": 4,
+  "within_report_range": 1,
+  "missed_within_report_range": 0,
+  "distinct_visible_over_sweep": 1,
+  "missed_visible_over_sweep": 0,
+  "peak_apparent_displacement_m": 0.9163,
+  "visual_turns_verified": 4
+}

@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+set -e
+here=$(cd "$(dirname "$0")" && pwd)
+cd "$here/.."
+source ops/hm3d_val_env.sh
+cd "$BENCH_DIR"
+export LIBGL_ALWAYS_SOFTWARE=1 MAGNUM_LOG=quiet HABITAT_SIM_LOG=quiet OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+exec "$MOST_EVAL_PYTHON" -Bu "$here/mirror_views.py" "$@"
