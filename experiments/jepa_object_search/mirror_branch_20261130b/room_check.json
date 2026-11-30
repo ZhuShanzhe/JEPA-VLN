@@ -1,0 +1,42 @@
+{
+  "historical": {
+    "poses": 263,
+    "floor_identified": 251,
+    "poses_in_missing_mirror_room": 0,
+    "distinct_floor_regions": 2,
+    "max_missing_mirror_pixels_over_12_yaws": [
+      0,
+      0
+    ]
+  },
+  "125": {
+    "poses": 14,
+    "floor_identified": 14,
+    "poses_in_missing_mirror_room": 0,
+    "distinct_floor_regions": 1,
+    "max_missing_mirror_pixels_over_12_yaws": [
+      0,
+      0
+    ]
+  },
+  "150": {
+    "poses": 9,
+    "floor_identified": 9,
+    "poses_in_missing_mirror_room": 0,
+    "distinct_floor_regions": 1,
+    "max_missing_mirror_pixels_over_12_yaws": [
+      0,
+      0
+    ]
+  },
+  "262": {
+    "poses": 8,
+    "floor_identified": 8,
+    "poses_in_missing_mirror_room": 0,
+    "distinct_floor_regions": 1,
+    "max_missing_mirror_pixels_over_12_yaws": [
+      0,
+      0
+    ]
+  }
+}

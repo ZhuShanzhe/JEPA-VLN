@@ -1,0 +1,71 @@
+{
+  "door_1": {
+    "count": 57,
+    "first": 2,
+    "last": 245,
+    "max_pixels": 130,
+    "high_level_steps_when_present": []
+  },
+  "door_103": {
+    "count": 3,
+    "first": 142,
+    "last": 146,
+    "max_pixels": 130,
+    "high_level_steps_when_present": []
+  },
+  "door_512": {
+    "count": 0,
+    "first": null,
+    "last": null,
+    "max_pixels": 130,
+    "high_level_steps_when_present": []
+  },
+  "floor_1": {
+    "count": 50,
+    "first": 38,
+    "last": 262,
+    "max_pixels": 233,
+    "high_level_steps_when_present": [
+      261
+    ]
+  },
+  "floor_103": {
+    "count": 2,
+    "first": 143,
+    "last": 146,
+    "max_pixels": 233,
+    "high_level_steps_when_present": []
+  },
+  "floor_512": {
+    "count": 0,
+    "first": null,
+    "last": null,
+    "max_pixels": 233,
+    "high_level_steps_when_present": []
+  },
+  "contents_1": {
+    "count": 65,
+    "first": 2,
+    "last": 262,
+    "max_pixels": 1592,
+    "high_level_steps_when_present": [
+      261
+    ]
+  },
+  "contents_103": {
+    "count": 31,
+    "first": 38,
+    "last": 262,
+    "max_pixels": 1592,
+    "high_level_steps_when_present": [
+      261
+    ]
+  },
+  "contents_512": {
+    "count": 3,
+    "first": 143,
+    "last": 184,
+    "max_pixels": 1592,
+    "high_level_steps_when_present": []
+  }
+}

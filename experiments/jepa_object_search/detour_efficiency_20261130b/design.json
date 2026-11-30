@@ -1,0 +1,12 @@
+{
+  "protocol": "Frozen native HSSD local counterfactual paths only. No training, new outcomes or threshold selection.",
+  "comparison": ["detour", "direct", "shortest_move", "previous", "shortest_all"],
+  "eligible": "All routes at most 28 actions. Same known-free centerline gate as the frozen primary evaluation.",
+  "shortlists": [1, 3, 5, 10],
+  "useful_track": "Route physically completed and specified target instance reached at least 369 semantic pixels on the way or at the terminal view.",
+  "useful_explore": "Route physically completed and a translated viewpoint revealed at least 12 previously unseen surface voxels.",
+  "censored_cost": "For an early-stop diagnostic only, charge physical actions up to first chosen event or actual executed length if there was no event. Official strong outcome requires traversing the entire selected route.",
+  "latent_ablation": "Same weights, candidate features and admission. Replace the predicted future bottleneck by its within-admitted-set mean, or permute it across admitted candidates 32 times with fixed seed 301199. Counterfactual perturbations are diagnostic only.",
+  "tie_rule": "Descending score, then original frozen candidate order. Pairwise AUC ties count half. No reward-ordered ties.",
+  "cluster_unit": "Three held-out HSSD house families; report raw paired observations and house results. Never treat the 3,621 routes as independent trials."
+}

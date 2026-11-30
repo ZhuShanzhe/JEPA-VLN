@@ -1,0 +1,62 @@
+{
+  "spacing_m": 0.3,
+  "local_spacing_m": 0.15,
+  "sampled_base_positions": 1651,
+  "coarse_base_positions": 464,
+  "positions_seeing_any": 1254,
+  "positions_seeing_at_least_103": 1116,
+  "nearest_sampled_visible_pose": {
+    "1": {
+      "historical": {
+        "start": 2.421,
+        "minimum": 1.72,
+        "first_min_index": 148,
+        "end": 7.494
+      },
+      "125": {
+        "start": 3.359,
+        "minimum": 3.206,
+        "first_min_index": 7,
+        "end": 3.53
+      },
+      "150": {
+        "start": 2.173,
+        "minimum": 1.587,
+        "first_min_index": 8,
+        "end": 1.587
+      },
+      "262": {
+        "start": 7.494,
+        "minimum": 7.494,
+        "first_min_index": 0,
+        "end": 7.496
+      }
+    },
+    "103": {
+      "historical": {
+        "start": 4.196,
+        "minimum": 3.494,
+        "first_min_index": 148,
+        "end": 9.269
+      },
+      "125": {
+        "start": 5.133,
+        "minimum": 4.981,
+        "first_min_index": 7,
+        "end": 5.305
+      },
+      "150": {
+        "start": 3.947,
+        "minimum": 3.362,
+        "first_min_index": 8,
+        "end": 3.362
+      },
+      "262": {
+        "start": 9.269,
+        "minimum": 9.269,
+        "first_min_index": 0,
+        "end": 9.27
+      }
+    }
+  }
+}

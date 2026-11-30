@@ -1,0 +1,71 @@
+{
+  "bindings": {
+    "NativeContinuedSearchAgent": {
+      "native_method_bindings": [
+        "_tool_propose_candidates",
+        "_register_picked_candidates",
+        "_tool_commit_candidates",
+        "_report_found",
+        "_build_decider_input",
+        "_decider_should_finish",
+        "_should_finish",
+        "_allon_finish_trigger",
+        "_feed_frame",
+        "act"
+      ],
+      "explicit_finish_all_counts": true,
+      "limited_exploration_before_quota": true,
+      "ledger_import": false
+    },
+    "ContinuedSearchAgent": {
+      "native_method_bindings": [
+        "_tool_propose_candidates",
+        "_register_picked_candidates",
+        "_tool_commit_candidates",
+        "_report_found",
+        "_build_decider_input",
+        "_decider_should_finish",
+        "_should_finish",
+        "_allon_finish_trigger",
+        "_feed_frame",
+        "act"
+      ],
+      "explicit_finish_all_counts": true,
+      "limited_exploration_before_quota": true,
+      "ledger_import": false
+    }
+  },
+  "groups": {
+    "native_development": {
+      "active": 9,
+      "new_opportunity": 4,
+      "official_fp": 5,
+      "no_new_opportunity": 6,
+      "episodes": 5,
+      "reports": 10,
+      "native_count_finish_checks": 15,
+      "near": 1
+    },
+    "native_holdout": {
+      "active": 193,
+      "new_opportunity": 91,
+      "official_fp": 93,
+      "episodes": 113,
+      "reports": 200,
+      "native_count_finish_checks": 313,
+      "no_new_opportunity": 109,
+      "near": 7
+    },
+    "adapted_development": {
+      "active": 9,
+      "no_new_opportunity": 3,
+      "official_fp": 1,
+      "new_opportunity": 6,
+      "episodes": 4,
+      "reports": 9,
+      "native_count_finish_checks": 13
+    }
+  },
+  "native_agent_module_sha256": "e6f413bbd0231aa268dae5479c01f75da6ff1bf1cebb79905154b5854c6c3bd7",
+  "original_instance_store_sha256": "70477e9fdedc229c8e80acb8ae5f4c7c0d7bd511d37f6b099903db754a43c416"
+}

@@ -1,0 +1,482 @@
+{
+  "track/first/detour/1": {
+    "kept": 51,
+    "reached_with_event": 32,
+    "reached_no_event": 8,
+    "stopped_with_event": 5,
+    "stopped_no_event": 6,
+    "groups_seeing_event": 37,
+    "missed_event_routes": 356,
+    "discarded_no_event_routes": 620
+  },
+  "track/first/detour/3": {
+    "kept": 153,
+    "reached_with_event": 89,
+    "reached_no_event": 38,
+    "stopped_with_event": 12,
+    "stopped_no_event": 14,
+    "groups_seeing_event": 42,
+    "missed_event_routes": 292,
+    "discarded_no_event_routes": 582
+  },
+  "track/first/detour/5": {
+    "kept": 255,
+    "reached_with_event": 143,
+    "reached_no_event": 74,
+    "stopped_with_event": 15,
+    "stopped_no_event": 23,
+    "groups_seeing_event": 44,
+    "missed_event_routes": 235,
+    "discarded_no_event_routes": 537
+  },
+  "track/first/detour/10": {
+    "kept": 505,
+    "reached_with_event": 227,
+    "reached_no_event": 203,
+    "stopped_with_event": 29,
+    "stopped_no_event": 46,
+    "groups_seeing_event": 44,
+    "missed_event_routes": 137,
+    "discarded_no_event_routes": 385
+  },
+  "track/first/direct/1": {
+    "kept": 51,
+    "reached_with_event": 34,
+    "reached_no_event": 7,
+    "stopped_with_event": 4,
+    "stopped_no_event": 6,
+    "groups_seeing_event": 38,
+    "missed_event_routes": 355,
+    "discarded_no_event_routes": 621
+  },
+  "track/first/direct/3": {
+    "kept": 153,
+    "reached_with_event": 87,
+    "reached_no_event": 41,
+    "stopped_with_event": 11,
+    "stopped_no_event": 14,
+    "groups_seeing_event": 43,
+    "missed_event_routes": 295,
+    "discarded_no_event_routes": 579
+  },
+  "track/first/direct/5": {
+    "kept": 255,
+    "reached_with_event": 138,
+    "reached_no_event": 82,
+    "stopped_with_event": 13,
+    "stopped_no_event": 22,
+    "groups_seeing_event": 43,
+    "missed_event_routes": 242,
+    "discarded_no_event_routes": 530
+  },
+  "track/first/direct/10": {
+    "kept": 505,
+    "reached_with_event": 218,
+    "reached_no_event": 219,
+    "stopped_with_event": 27,
+    "stopped_no_event": 41,
+    "groups_seeing_event": 44,
+    "missed_event_routes": 148,
+    "discarded_no_event_routes": 374
+  },
+  "track/first/previous/1": {
+    "kept": 51,
+    "reached_with_event": 32,
+    "reached_no_event": 11,
+    "stopped_with_event": 2,
+    "stopped_no_event": 6,
+    "groups_seeing_event": 34,
+    "missed_event_routes": 359,
+    "discarded_no_event_routes": 617
+  },
+  "track/first/previous/3": {
+    "kept": 153,
+    "reached_with_event": 84,
+    "reached_no_event": 40,
+    "stopped_with_event": 14,
+    "stopped_no_event": 15,
+    "groups_seeing_event": 41,
+    "missed_event_routes": 295,
+    "discarded_no_event_routes": 579
+  },
+  "track/first/previous/5": {
+    "kept": 255,
+    "reached_with_event": 131,
+    "reached_no_event": 75,
+    "stopped_with_event": 21,
+    "stopped_no_event": 28,
+    "groups_seeing_event": 43,
+    "missed_event_routes": 241,
+    "discarded_no_event_routes": 531
+  },
+  "track/first/previous/10": {
+    "kept": 505,
+    "reached_with_event": 213,
+    "reached_no_event": 191,
+    "stopped_with_event": 36,
+    "stopped_no_event": 65,
+    "groups_seeing_event": 44,
+    "missed_event_routes": 144,
+    "discarded_no_event_routes": 378
+  },
+  "track/first/shortest_move/1": {
+    "kept": 51,
+    "reached_with_event": 8,
+    "reached_no_event": 31,
+    "stopped_with_event": 0,
+    "stopped_no_event": 12,
+    "groups_seeing_event": 8,
+    "missed_event_routes": 385,
+    "discarded_no_event_routes": 591
+  },
+  "track/first/shortest_move/3": {
+    "kept": 153,
+    "reached_with_event": 31,
+    "reached_no_event": 89,
+    "stopped_with_event": 4,
+    "stopped_no_event": 29,
+    "groups_seeing_event": 24,
+    "missed_event_routes": 358,
+    "discarded_no_event_routes": 516
+  },
+  "track/first/shortest_move/5": {
+    "kept": 255,
+    "reached_with_event": 52,
+    "reached_no_event": 139,
+    "stopped_with_event": 10,
+    "stopped_no_event": 54,
+    "groups_seeing_event": 32,
+    "missed_event_routes": 331,
+    "discarded_no_event_routes": 441
+  },
+  "track/first/shortest_move/10": {
+    "kept": 505,
+    "reached_with_event": 142,
+    "reached_no_event": 244,
+    "stopped_with_event": 31,
+    "stopped_no_event": 88,
+    "groups_seeing_event": 43,
+    "missed_event_routes": 220,
+    "discarded_no_event_routes": 302
+  },
+  "track/clear/detour/1": {
+    "kept": 51,
+    "reached_with_event": 16,
+    "reached_no_event": 24,
+    "stopped_with_event": 2,
+    "stopped_no_event": 9,
+    "groups_seeing_event": 18,
+    "missed_event_routes": 89,
+    "discarded_no_event_routes": 887
+  },
+  "track/clear/detour/3": {
+    "kept": 153,
+    "reached_with_event": 41,
+    "reached_no_event": 86,
+    "stopped_with_event": 4,
+    "stopped_no_event": 22,
+    "groups_seeing_event": 23,
+    "missed_event_routes": 62,
+    "discarded_no_event_routes": 812
+  },
+  "track/clear/detour/5": {
+    "kept": 255,
+    "reached_with_event": 60,
+    "reached_no_event": 157,
+    "stopped_with_event": 5,
+    "stopped_no_event": 33,
+    "groups_seeing_event": 24,
+    "missed_event_routes": 42,
+    "discarded_no_event_routes": 730
+  },
+  "track/clear/detour/10": {
+    "kept": 505,
+    "reached_with_event": 78,
+    "reached_no_event": 352,
+    "stopped_with_event": 9,
+    "stopped_no_event": 66,
+    "groups_seeing_event": 25,
+    "missed_event_routes": 20,
+    "discarded_no_event_routes": 502
+  },
+  "track/clear/direct/1": {
+    "kept": 51,
+    "reached_with_event": 17,
+    "reached_no_event": 24,
+    "stopped_with_event": 1,
+    "stopped_no_event": 9,
+    "groups_seeing_event": 18,
+    "missed_event_routes": 89,
+    "discarded_no_event_routes": 887
+  },
+  "track/clear/direct/3": {
+    "kept": 153,
+    "reached_with_event": 38,
+    "reached_no_event": 90,
+    "stopped_with_event": 3,
+    "stopped_no_event": 22,
+    "groups_seeing_event": 22,
+    "missed_event_routes": 66,
+    "discarded_no_event_routes": 808
+  },
+  "track/clear/direct/5": {
+    "kept": 255,
+    "reached_with_event": 55,
+    "reached_no_event": 165,
+    "stopped_with_event": 4,
+    "stopped_no_event": 31,
+    "groups_seeing_event": 23,
+    "missed_event_routes": 48,
+    "discarded_no_event_routes": 724
+  },
+  "track/clear/direct/10": {
+    "kept": 505,
+    "reached_with_event": 70,
+    "reached_no_event": 367,
+    "stopped_with_event": 9,
+    "stopped_no_event": 59,
+    "groups_seeing_event": 25,
+    "missed_event_routes": 28,
+    "discarded_no_event_routes": 494
+  },
+  "track/clear/previous/1": {
+    "kept": 51,
+    "reached_with_event": 10,
+    "reached_no_event": 33,
+    "stopped_with_event": 0,
+    "stopped_no_event": 8,
+    "groups_seeing_event": 10,
+    "missed_event_routes": 97,
+    "discarded_no_event_routes": 879
+  },
+  "track/clear/previous/3": {
+    "kept": 153,
+    "reached_with_event": 27,
+    "reached_no_event": 97,
+    "stopped_with_event": 4,
+    "stopped_no_event": 25,
+    "groups_seeing_event": 21,
+    "missed_event_routes": 76,
+    "discarded_no_event_routes": 798
+  },
+  "track/clear/previous/5": {
+    "kept": 255,
+    "reached_with_event": 42,
+    "reached_no_event": 164,
+    "stopped_with_event": 5,
+    "stopped_no_event": 44,
+    "groups_seeing_event": 23,
+    "missed_event_routes": 60,
+    "discarded_no_event_routes": 712
+  },
+  "track/clear/previous/10": {
+    "kept": 505,
+    "reached_with_event": 67,
+    "reached_no_event": 337,
+    "stopped_with_event": 10,
+    "stopped_no_event": 91,
+    "groups_seeing_event": 25,
+    "missed_event_routes": 30,
+    "discarded_no_event_routes": 492
+  },
+  "track/clear/shortest_move/1": {
+    "kept": 51,
+    "reached_with_event": 1,
+    "reached_no_event": 38,
+    "stopped_with_event": 0,
+    "stopped_no_event": 12,
+    "groups_seeing_event": 1,
+    "missed_event_routes": 106,
+    "discarded_no_event_routes": 870
+  },
+  "track/clear/shortest_move/3": {
+    "kept": 153,
+    "reached_with_event": 5,
+    "reached_no_event": 115,
+    "stopped_with_event": 0,
+    "stopped_no_event": 33,
+    "groups_seeing_event": 5,
+    "missed_event_routes": 102,
+    "discarded_no_event_routes": 772
+  },
+  "track/clear/shortest_move/5": {
+    "kept": 255,
+    "reached_with_event": 13,
+    "reached_no_event": 178,
+    "stopped_with_event": 1,
+    "stopped_no_event": 63,
+    "groups_seeing_event": 7,
+    "missed_event_routes": 93,
+    "discarded_no_event_routes": 679
+  },
+  "track/clear/shortest_move/10": {
+    "kept": 505,
+    "reached_with_event": 41,
+    "reached_no_event": 345,
+    "stopped_with_event": 7,
+    "stopped_no_event": 112,
+    "groups_seeing_event": 19,
+    "missed_event_routes": 59,
+    "discarded_no_event_routes": 463
+  },
+  "explore/novel/detour/1": {
+    "kept": 51,
+    "reached_with_event": 29,
+    "reached_no_event": 12,
+    "stopped_with_event": 1,
+    "stopped_no_event": 9,
+    "groups_seeing_event": 30,
+    "missed_event_routes": 217,
+    "discarded_no_event_routes": 759
+  },
+  "explore/novel/detour/3": {
+    "kept": 153,
+    "reached_with_event": 69,
+    "reached_no_event": 56,
+    "stopped_with_event": 7,
+    "stopped_no_event": 21,
+    "groups_seeing_event": 34,
+    "missed_event_routes": 171,
+    "discarded_no_event_routes": 703
+  },
+  "explore/novel/detour/5": {
+    "kept": 255,
+    "reached_with_event": 100,
+    "reached_no_event": 111,
+    "stopped_with_event": 9,
+    "stopped_no_event": 35,
+    "groups_seeing_event": 35,
+    "missed_event_routes": 138,
+    "discarded_no_event_routes": 634
+  },
+  "explore/novel/detour/10": {
+    "kept": 505,
+    "reached_with_event": 161,
+    "reached_no_event": 260,
+    "stopped_with_event": 11,
+    "stopped_no_event": 73,
+    "groups_seeing_event": 37,
+    "missed_event_routes": 75,
+    "discarded_no_event_routes": 447
+  },
+  "explore/novel/direct/1": {
+    "kept": 51,
+    "reached_with_event": 30,
+    "reached_no_event": 10,
+    "stopped_with_event": 2,
+    "stopped_no_event": 9,
+    "groups_seeing_event": 32,
+    "missed_event_routes": 215,
+    "discarded_no_event_routes": 761
+  },
+  "explore/novel/direct/3": {
+    "kept": 153,
+    "reached_with_event": 71,
+    "reached_no_event": 54,
+    "stopped_with_event": 5,
+    "stopped_no_event": 23,
+    "groups_seeing_event": 34,
+    "missed_event_routes": 171,
+    "discarded_no_event_routes": 703
+  },
+  "explore/novel/direct/5": {
+    "kept": 255,
+    "reached_with_event": 98,
+    "reached_no_event": 113,
+    "stopped_with_event": 8,
+    "stopped_no_event": 36,
+    "groups_seeing_event": 35,
+    "missed_event_routes": 141,
+    "discarded_no_event_routes": 631
+  },
+  "explore/novel/direct/10": {
+    "kept": 505,
+    "reached_with_event": 153,
+    "reached_no_event": 267,
+    "stopped_with_event": 11,
+    "stopped_no_event": 74,
+    "groups_seeing_event": 37,
+    "missed_event_routes": 83,
+    "discarded_no_event_routes": 439
+  },
+  "explore/novel/previous/1": {
+    "kept": 51,
+    "reached_with_event": 0,
+    "reached_no_event": 51,
+    "stopped_with_event": 0,
+    "stopped_no_event": 0,
+    "groups_seeing_event": 0,
+    "missed_event_routes": 247,
+    "discarded_no_event_routes": 729
+  },
+  "explore/novel/previous/3": {
+    "kept": 153,
+    "reached_with_event": 0,
+    "reached_no_event": 153,
+    "stopped_with_event": 0,
+    "stopped_no_event": 0,
+    "groups_seeing_event": 0,
+    "missed_event_routes": 247,
+    "discarded_no_event_routes": 627
+  },
+  "explore/novel/previous/5": {
+    "kept": 255,
+    "reached_with_event": 11,
+    "reached_no_event": 229,
+    "stopped_with_event": 1,
+    "stopped_no_event": 14,
+    "groups_seeing_event": 10,
+    "missed_event_routes": 235,
+    "discarded_no_event_routes": 537
+  },
+  "explore/novel/previous/10": {
+    "kept": 505,
+    "reached_with_event": 62,
+    "reached_no_event": 375,
+    "stopped_with_event": 1,
+    "stopped_no_event": 67,
+    "groups_seeing_event": 23,
+    "missed_event_routes": 184,
+    "discarded_no_event_routes": 338
+  },
+  "explore/novel/shortest_move/1": {
+    "kept": 51,
+    "reached_with_event": 5,
+    "reached_no_event": 34,
+    "stopped_with_event": 0,
+    "stopped_no_event": 12,
+    "groups_seeing_event": 5,
+    "missed_event_routes": 242,
+    "discarded_no_event_routes": 734
+  },
+  "explore/novel/shortest_move/3": {
+    "kept": 153,
+    "reached_with_event": 19,
+    "reached_no_event": 101,
+    "stopped_with_event": 0,
+    "stopped_no_event": 33,
+    "groups_seeing_event": 12,
+    "missed_event_routes": 228,
+    "discarded_no_event_routes": 646
+  },
+  "explore/novel/shortest_move/5": {
+    "kept": 255,
+    "reached_with_event": 41,
+    "reached_no_event": 150,
+    "stopped_with_event": 2,
+    "stopped_no_event": 62,
+    "groups_seeing_event": 22,
+    "missed_event_routes": 204,
+    "discarded_no_event_routes": 568
+  },
+  "explore/novel/shortest_move/10": {
+    "kept": 505,
+    "reached_with_event": 105,
+    "reached_no_event": 281,
+    "stopped_with_event": 10,
+    "stopped_no_event": 109,
+    "groups_seeing_event": 34,
+    "missed_event_routes": 132,
+    "discarded_no_event_routes": 390
+  }
+}

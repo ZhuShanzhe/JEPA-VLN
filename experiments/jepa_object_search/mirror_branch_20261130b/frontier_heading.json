@@ -1,0 +1,186 @@
+{
+  "37": {
+    "selectable": 3,
+    "state_pose_frame_lag_steps": 8,
+    "yaw_registration_error_deg": 31.7,
+    "position_registration_error_m": 0.75,
+    "archived_map_calls": 2,
+    "extracted": 3,
+    "map_calls_consistent_bearings": true,
+    "frontier_distance_angle_to_door_deg_native": [
+      8.1,
+      19.0,
+      19.7
+    ],
+    "frontier_distance_angle_to_door_deg_yaw_reanchored": [
+      12.7,
+      23.6,
+      51.4
+    ],
+    "frontier_distance_angle_to_shortest_visible_path_deg_native": [
+      9.5,
+      18.3,
+      20.4
+    ],
+    "frontier_distance_angle_to_shortest_visible_path_deg_yaw_reanchored": [
+      11.3,
+      22.2,
+      50.0
+    ]
+  },
+  "70": {
+    "selectable": 3,
+    "state_pose_frame_lag_steps": 13,
+    "yaw_registration_error_deg": 16.8,
+    "position_registration_error_m": 0.66,
+    "archived_map_calls": 1,
+    "extracted": 3,
+    "map_calls_consistent_bearings": true,
+    "frontier_distance_angle_to_door_deg_native": [
+      80.0,
+      137.1,
+      177.7
+    ],
+    "frontier_distance_angle_to_door_deg_yaw_reanchored": [
+      63.2,
+      153.9,
+      165.5
+    ],
+    "frontier_distance_angle_to_shortest_visible_path_deg_native": [
+      89.5,
+      127.6,
+      168.2
+    ],
+    "frontier_distance_angle_to_shortest_visible_path_deg_yaw_reanchored": [
+      72.7,
+      144.4,
+      175.0
+    ]
+  },
+  "71": {
+    "selectable": 3,
+    "state_pose_frame_lag_steps": 14,
+    "yaw_registration_error_deg": 16.8,
+    "position_registration_error_m": 0.66,
+    "archived_map_calls": 1,
+    "extracted": 3,
+    "map_calls_consistent_bearings": true,
+    "frontier_distance_angle_to_door_deg_native": [
+      80.0,
+      137.1,
+      177.7
+    ],
+    "frontier_distance_angle_to_door_deg_yaw_reanchored": [
+      63.2,
+      153.9,
+      165.5
+    ],
+    "frontier_distance_angle_to_shortest_visible_path_deg_native": [
+      89.5,
+      127.6,
+      168.2
+    ],
+    "frontier_distance_angle_to_shortest_visible_path_deg_yaw_reanchored": [
+      72.7,
+      144.4,
+      175.0
+    ]
+  },
+  "72": {
+    "selectable": 2,
+    "state_pose_frame_lag_steps": 15,
+    "yaw_registration_error_deg": 16.8,
+    "position_registration_error_m": 0.66,
+    "archived_map_calls": 3,
+    "extracted": 2,
+    "map_calls_consistent_bearings": true,
+    "frontier_distance_angle_to_door_deg_native": [
+      80.0,
+      137.1
+    ],
+    "frontier_distance_angle_to_door_deg_yaw_reanchored": [
+      63.2,
+      153.9
+    ],
+    "frontier_distance_angle_to_shortest_visible_path_deg_native": [
+      89.5,
+      127.6
+    ],
+    "frontier_distance_angle_to_shortest_visible_path_deg_yaw_reanchored": [
+      72.7,
+      144.4
+    ]
+  },
+  "89": {
+    "selectable": 3,
+    "state_pose_frame_lag_steps": 23,
+    "yaw_registration_error_deg": 17.6,
+    "position_registration_error_m": 0.27,
+    "archived_map_calls": 4,
+    "extracted": 3,
+    "map_calls_consistent_bearings": true,
+    "frontier_distance_angle_to_door_deg_native": [
+      34.0,
+      61.6,
+      122.5
+    ],
+    "frontier_distance_angle_to_door_deg_yaw_reanchored": [
+      51.6,
+      79.2,
+      140.1
+    ],
+    "frontier_distance_angle_to_shortest_visible_path_deg_native": [
+      21.4,
+      49.0,
+      109.9
+    ],
+    "frontier_distance_angle_to_shortest_visible_path_deg_yaw_reanchored": [
+      39.0,
+      66.6,
+      127.5
+    ]
+  },
+  "112": {
+    "selectable": 1,
+    "state_pose_frame_lag_steps": 7,
+    "yaw_registration_error_deg": 2.4,
+    "position_registration_error_m": 0.54,
+    "archived_map_calls": 3,
+    "extracted": 1,
+    "map_calls_consistent_bearings": true,
+    "frontier_distance_angle_to_door_deg_native": [
+      36.9
+    ],
+    "frontier_distance_angle_to_door_deg_yaw_reanchored": [
+      39.3
+    ],
+    "frontier_distance_angle_to_shortest_visible_path_deg_native": [
+      47.4
+    ],
+    "frontier_distance_angle_to_shortest_visible_path_deg_yaw_reanchored": [
+      49.8
+    ]
+  },
+  "150": {
+    "selectable": 1,
+    "state_pose_frame_lag_steps": 10,
+    "yaw_registration_error_deg": 31.1,
+    "position_registration_error_m": 0.79,
+    "archived_map_calls": 3,
+    "extracted": 1,
+    "map_calls_consistent_bearings": true,
+    "frontier_distance_angle_to_door_deg_native": [
+      168.3
+    ],
+    "frontier_distance_angle_to_door_deg_yaw_reanchored": [
+      137.2
+    ],
+    "frontier_distance_angle_to_shortest_visible_path_deg_native": [
+      70.2
+    ],
+    "frontier_distance_angle_to_shortest_visible_path_deg_yaw_reanchored": [
+      39.2
+    ],
+    "max_door_projection_vs_mask_centroid_image_width_142_146": 0.012
+  }
+}

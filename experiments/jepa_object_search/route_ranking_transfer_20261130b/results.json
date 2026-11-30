@@ -1,0 +1,202 @@
+{
+  "full_library": {
+    "jepa": {
+      "origins": 84,
+      "options": 1092,
+      "useful": 97,
+      "solvable": 47,
+      "top1": 22,
+      "top3": 34,
+      "success_kept": 50,
+      "useless_cut": 793,
+      "valid_cut": 47,
+      "blocked_first": 33,
+      "unproductive_arrival": 29,
+      "actions": 605,
+      "tie_mean_top1": 22.0,
+      "tie_mean_actions": 605.0,
+      "tie_mean_top3": 34.0,
+      "pairs": 988,
+      "pairs_credit": 740.0,
+      "same_cost_pairs": 162,
+      "same_cost_pairs_credit": 131.0,
+      "hits_per_100_actions": 3.636,
+      "pairs_accuracy": 0.749,
+      "same_cost_pairs_accuracy": 0.8086
+    },
+    "direct": {
+      "origins": 84,
+      "options": 1092,
+      "useful": 97,
+      "solvable": 47,
+      "top1": 27,
+      "top3": 35,
+      "success_kept": 51,
+      "useless_cut": 794,
+      "valid_cut": 46,
+      "blocked_first": 31,
+      "unproductive_arrival": 26,
+      "actions": 617,
+      "tie_mean_top1": 27.0,
+      "tie_mean_actions": 617.0,
+      "tie_mean_top3": 35.0,
+      "pairs": 988,
+      "pairs_credit": 774.0,
+      "same_cost_pairs": 162,
+      "same_cost_pairs_credit": 131.0,
+      "hits_per_100_actions": 4.376,
+      "pairs_accuracy": 0.7834,
+      "same_cost_pairs_accuracy": 0.8086
+    },
+    "shortest": {
+      "origins": 84,
+      "options": 1092,
+      "useful": 97,
+      "solvable": 47,
+      "top1": 11,
+      "top3": 19,
+      "success_kept": 20,
+      "useless_cut": 763,
+      "valid_cut": 77,
+      "blocked_first": 62,
+      "unproductive_arrival": 11,
+      "actions": 414,
+      "tie_mean_top1": 9.0,
+      "tie_mean_actions": 396.0,
+      "tie_mean_top3": 21.2,
+      "pairs": 988,
+      "pairs_credit": 490.0,
+      "same_cost_pairs": 162,
+      "same_cost_pairs_credit": 81.0,
+      "hits_per_100_actions": 2.657,
+      "pairs_accuracy": 0.496,
+      "same_cost_pairs_accuracy": 0.5
+    },
+    "paired_jepa_minus": {
+      "direct": {
+        "gains": 1,
+        "losses": 6,
+        "by_house": [
+          -1,
+          0,
+          -1,
+          0,
+          -1,
+          -2
+        ]
+      },
+      "shortest": {
+        "gains": 16,
+        "losses": 5,
+        "by_house": [
+          5,
+          2,
+          2,
+          -1,
+          1,
+          2
+        ]
+      }
+    }
+  },
+  "observed_prefix": {
+    "jepa": {
+      "origins": 32,
+      "options": 69,
+      "useful": 25,
+      "solvable": 20,
+      "top1": 13,
+      "top3": 20,
+      "success_kept": 24,
+      "useless_cut": 6,
+      "valid_cut": 1,
+      "blocked_first": 1,
+      "unproductive_arrival": 18,
+      "actions": 240,
+      "tie_mean_top1": 13.0,
+      "tie_mean_actions": 240.0,
+      "tie_mean_top3": 20.0,
+      "pairs": 20,
+      "pairs_credit": 8.0,
+      "same_cost_pairs": 6,
+      "same_cost_pairs_credit": 2.0,
+      "hits_per_100_actions": 5.417,
+      "pairs_accuracy": 0.4,
+      "same_cost_pairs_accuracy": 0.3333
+    },
+    "direct": {
+      "origins": 32,
+      "options": 69,
+      "useful": 25,
+      "solvable": 20,
+      "top1": 14,
+      "top3": 20,
+      "success_kept": 24,
+      "useless_cut": 6,
+      "valid_cut": 1,
+      "blocked_first": 1,
+      "unproductive_arrival": 17,
+      "actions": 241,
+      "tie_mean_top1": 14.0,
+      "tie_mean_actions": 241.0,
+      "tie_mean_top3": 20.0,
+      "pairs": 20,
+      "pairs_credit": 9.0,
+      "same_cost_pairs": 6,
+      "same_cost_pairs_credit": 2.0,
+      "hits_per_100_actions": 5.809,
+      "pairs_accuracy": 0.45,
+      "same_cost_pairs_accuracy": 0.3333
+    },
+    "shortest": {
+      "origins": 32,
+      "options": 69,
+      "useful": 25,
+      "solvable": 20,
+      "top1": 16,
+      "top3": 19,
+      "success_kept": 23,
+      "useless_cut": 5,
+      "valid_cut": 2,
+      "blocked_first": 0,
+      "unproductive_arrival": 16,
+      "actions": 229,
+      "tie_mean_top1": 15.0,
+      "tie_mean_actions": 227.0,
+      "tie_mean_top3": 19.666666666666668,
+      "pairs": 20,
+      "pairs_credit": 12.0,
+      "same_cost_pairs": 6,
+      "same_cost_pairs_credit": 3.0,
+      "hits_per_100_actions": 6.987,
+      "pairs_accuracy": 0.6,
+      "same_cost_pairs_accuracy": 0.5
+    },
+    "paired_jepa_minus": {
+      "direct": {
+        "gains": 0,
+        "losses": 1,
+        "by_house": [
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0
+        ]
+      },
+      "shortest": {
+        "gains": 1,
+        "losses": 4,
+        "by_house": [
+          1,
+          0,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      }
+    }
+  }
+}

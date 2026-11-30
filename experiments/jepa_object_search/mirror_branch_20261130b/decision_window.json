@@ -1,0 +1,12 @@
+{
+  "first_step": 142,
+  "last_step": 150,
+  "observations": 9,
+  "high_level_decisions": 1,
+  "observations_with_door_any": 5,
+  "observations_with_floor_any": 5,
+  "door_peak_pixels": 130,
+  "room_floor_peak_pixels": 233,
+  "high_level_while_door_at_least_103": 0,
+  "nearest_sample_with_103_pixels_m": 3.494
+}

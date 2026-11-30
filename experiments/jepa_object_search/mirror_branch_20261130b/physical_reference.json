@@ -1,0 +1,41 @@
+{
+  "start": 148,
+  "source": "official missed-target viewpoints; offline geometry diagnostic",
+  "remaining_actions_at_start": 152,
+  "starting_geodesic": 4.718,
+  "follower_actions": 24,
+  "panorama_check_extra_turns": 12,
+  "first_inside_target_room": null,
+  "first_visible": 15,
+  "first_103px": 24,
+  "first_at_official_viewpoint_tolerance": 24,
+  "first_103px_and_within_same_instance_tolerance": 24,
+  "nearest_distance": 0.064,
+  "peak_unreported_mirror_pixels": 764,
+  "fwd": 19,
+  "left": 1,
+  "right": 4,
+  "report_sent": false,
+  "matched_elapsed_actions": [
+    {
+      "elapsed": 0,
+      "reference_distance": 4.718,
+      "historical_distance": 4.718
+    },
+    {
+      "elapsed": 8,
+      "reference_distance": 3.468,
+      "historical_distance": 5.169
+    },
+    {
+      "elapsed": 16,
+      "reference_distance": 1.496,
+      "historical_distance": 5.546
+    },
+    {
+      "elapsed": 24,
+      "reference_distance": 0.064,
+      "historical_distance": 6.886
+    }
+  ]
+}
