@@ -1,0 +1,182 @@
+{
+  "clock": {
+    "native": {
+      "required": 2,
+      "distinct": 1,
+      "complete": false,
+      "steps": 90,
+      "report_events": 2,
+      "official_false_positive": 1,
+      "official_repeat_report": 1
+    },
+    "previous": {
+      "required": 2,
+      "distinct": 1,
+      "complete": false,
+      "steps": 95,
+      "report_events": 2,
+      "official_false_positive": 1,
+      "official_repeat_report": 0
+    },
+    "current": {
+      "required": 2,
+      "distinct": 1,
+      "complete": false,
+      "steps": 141,
+      "report_events": 2,
+      "official_false_positive": 1,
+      "official_repeat_report": 0
+    },
+    "native_to_current_instances": {
+      "retained": 1,
+      "new": 0,
+      "lost": 0
+    },
+    "previous_to_current_instances": {
+      "retained": 1,
+      "new": 0,
+      "lost": 0
+    },
+    "native_to_current_actions": {
+      "first_different_action": 48,
+      "steps_previous": 90,
+      "steps_current": 141,
+      "old_half_meter_cells": 11,
+      "current_half_meter_cells": 23,
+      "gained_cells": 13,
+      "lost_cells": 1,
+      "pending_report": {
+        "first": null,
+        "events": 0
+      },
+      "remembered_opening_activated": {
+        "first": null,
+        "events": 0
+      },
+      "view_hook": {
+        "first": null,
+        "events": 0
+      },
+      "view_hook_emitted": {
+        "first": null,
+        "events": 0
+      }
+    },
+    "previous_to_current_actions": {
+      "first_different_action": 48,
+      "steps_previous": 95,
+      "steps_current": 141,
+      "old_half_meter_cells": 12,
+      "current_half_meter_cells": 23,
+      "gained_cells": 14,
+      "lost_cells": 3,
+      "pending_report": {
+        "first": null,
+        "events": 0
+      },
+      "remembered_opening_activated": {
+        "first": null,
+        "events": 0
+      },
+      "view_hook": {
+        "first": null,
+        "events": 0
+      },
+      "view_hook_emitted": {
+        "first": null,
+        "events": 0
+      }
+    },
+    "current_decision_steps_offering_openings": 7
+  },
+  "mirror": {
+    "native": {
+      "required": 3,
+      "distinct": 2,
+      "complete": false,
+      "steps": 274,
+      "report_events": 3,
+      "official_false_positive": 1,
+      "official_repeat_report": 0
+    },
+    "previous": {
+      "required": 3,
+      "distinct": 2,
+      "complete": false,
+      "steps": 263,
+      "report_events": 3,
+      "official_false_positive": 0,
+      "official_repeat_report": 0
+    },
+    "current": {
+      "required": 3,
+      "distinct": 0,
+      "complete": false,
+      "steps": 300,
+      "report_events": 1,
+      "official_false_positive": 1,
+      "official_repeat_report": 0
+    },
+    "native_to_current_instances": {
+      "retained": 0,
+      "new": 0,
+      "lost": 2
+    },
+    "previous_to_current_instances": {
+      "retained": 0,
+      "new": 0,
+      "lost": 2
+    },
+    "native_to_current_actions": {
+      "first_different_action": 12,
+      "steps_previous": 274,
+      "steps_current": 300,
+      "old_half_meter_cells": 32,
+      "current_half_meter_cells": 37,
+      "gained_cells": 22,
+      "lost_cells": 17,
+      "pending_report": {
+        "first": null,
+        "events": 0
+      },
+      "remembered_opening_activated": {
+        "first": null,
+        "events": 0
+      },
+      "view_hook": {
+        "first": null,
+        "events": 0
+      },
+      "view_hook_emitted": {
+        "first": null,
+        "events": 0
+      }
+    },
+    "previous_to_current_actions": {
+      "first_different_action": 12,
+      "steps_previous": 263,
+      "steps_current": 300,
+      "old_half_meter_cells": 31,
+      "current_half_meter_cells": 37,
+      "gained_cells": 23,
+      "lost_cells": 17,
+      "pending_report": {
+        "first": null,
+        "events": 0
+      },
+      "remembered_opening_activated": {
+        "first": null,
+        "events": 0
+      },
+      "view_hook": {
+        "first": null,
+        "events": 0
+      },
+      "view_hook_emitted": {
+        "first": null,
+        "events": 0
+      }
+    },
+    "current_decision_steps_offering_openings": 6
+  }
+}
