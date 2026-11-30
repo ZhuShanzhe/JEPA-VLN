@@ -1,0 +1,44 @@
+{
+  "125": {
+    "archived_selectable": 0,
+    "rebuilt_reachable_frontiers": 2,
+    "all_rebuilt_frontier_endpoints_on_cooldown": true,
+    "definite_suspect_ledger_injected": false,
+    "true_quota_control_finishes": true,
+    "actual_actions": 13,
+    "forward": 6,
+    "path_length_m": 1.5,
+    "displacement_m": 1.472,
+    "new_half_metre_base_cells": 1,
+    "max_distance_to_previous_track_m": 0.393,
+    "max_missed_target_pixels": 0
+  },
+  "150": {
+    "archived_selectable": 1,
+    "rebuilt_reachable_frontiers": 1,
+    "all_rebuilt_frontier_endpoints_on_cooldown": true,
+    "definite_suspect_ledger_injected": false,
+    "true_quota_control_finishes": true,
+    "actual_actions": 8,
+    "forward": 3,
+    "path_length_m": 0.713,
+    "displacement_m": 0.691,
+    "new_half_metre_base_cells": 0,
+    "max_distance_to_previous_track_m": 0.137,
+    "max_missed_target_pixels": 0
+  },
+  "262": {
+    "archived_selectable": 3,
+    "rebuilt_reachable_frontiers": 3,
+    "all_rebuilt_frontier_endpoints_on_cooldown": false,
+    "definite_suspect_ledger_injected": true,
+    "true_quota_control_finishes": true,
+    "actual_actions": 7,
+    "forward": 1,
+    "path_length_m": 0.1,
+    "displacement_m": 0.1,
+    "new_half_metre_base_cells": 0,
+    "max_distance_to_previous_track_m": 0.1,
+    "max_missed_target_pixels": 0
+  }
+}

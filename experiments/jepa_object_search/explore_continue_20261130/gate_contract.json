@@ -1,0 +1,10 @@
+{
+  "confirmed_quota_finishes": true,
+  "indeterminate_ledger_cannot_delay_met_quota": true,
+  "unsatisfied_quota_does_not_require_pending_claim": true,
+  "native_report_and_instance_steering_preserved": true,
+  "window_renews_with_real_moves_and_net_inspection_or_diverse_keyframes": true,
+  "renewal_refused_for_static_or_stalled_coverage": true,
+  "tried_sites_survive_renewal": true,
+  "final_action_reserved_at_300": true
+}

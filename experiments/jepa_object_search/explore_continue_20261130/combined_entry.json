@@ -1,0 +1,34 @@
+[
+  {
+    "task": "clock",
+    "claims": 2,
+    "quota": 2,
+    "online_flagged": 0,
+    "native_count_finish": true,
+    "combined_count_finish": true
+  },
+  {
+    "task": "painting",
+    "claims": 1,
+    "quota": 3,
+    "online_flagged": 0,
+    "native_count_finish": false,
+    "combined_count_finish": false
+  },
+  {
+    "task": "mirror",
+    "claims": 3,
+    "quota": 3,
+    "online_flagged": 0,
+    "native_count_finish": true,
+    "combined_count_finish": true
+  },
+  {
+    "task": "door",
+    "claims": 3,
+    "quota": 3,
+    "online_flagged": 0,
+    "native_count_finish": true,
+    "combined_count_finish": true
+  }
+]

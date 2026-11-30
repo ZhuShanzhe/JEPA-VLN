@@ -1,0 +1,33 @@
+{
+  "shared_groups": 51,
+  "verified_raw_candidate_rows": 3621,
+  "verified_same_candidate_budget_and_order": true,
+  "train_test_house_family_overlap": 0,
+  "pure_turn_novel_labels": 0,
+  "legacy_24_feature_mode": {
+    "track": 16,
+    "explore": 24
+  },
+  "known_free_errors": {
+    "track_groups": 51,
+    "explore_groups": 51,
+    "track_no_eligible_success": 28,
+    "explore_no_eligible_success": 15,
+    "explore_wrong_pick_collision": 3,
+    "track_wrong_pick_no_evidence": 3,
+    "explore_wrong_pick_no_evidence": 4,
+    "track_wrong_pick_collision": 4
+  },
+  "recounted": {
+    "track/detour": 16,
+    "track/direct": 17,
+    "track/previous": 10,
+    "track/shortest": 0,
+    "track/shortest_move": 1,
+    "explore/detour": 29,
+    "explore/direct": 30,
+    "explore/previous": 0,
+    "explore/shortest": 0,
+    "explore/shortest_move": 5
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "track_8": {
+    "groups": 51,
+    "achievable": 4,
+    "direct": 3,
+    "detour": 3,
+    "previous": 2
+  },
+  "track_16": {
+    "groups": 51,
+    "achievable": 22,
+    "direct": 15,
+    "detour": 15,
+    "previous": 9
+  },
+  "track_24": {
+    "groups": 51,
+    "achievable": 23,
+    "direct": 17,
+    "detour": 16,
+    "previous": 10
+  },
+  "track_28": {
+    "groups": 51,
+    "achievable": 23,
+    "direct": 17,
+    "detour": 16,
+    "previous": 10
+  },
+  "explore_8": {
+    "groups": 51,
+    "achievable": 22,
+    "direct": 14,
+    "detour": 14,
+    "previous": 0
+  },
+  "explore_16": {
+    "groups": 51,
+    "achievable": 35,
+    "direct": 27,
+    "detour": 26,
+    "previous": 0
+  },
+  "explore_24": {
+    "groups": 51,
+    "achievable": 36,
+    "direct": 30,
+    "detour": 29,
+    "previous": 0
+  },
+  "explore_28": {
+    "groups": 51,
+    "achievable": 36,
+    "direct": 30,
+    "detour": 29,
+    "previous": 0
+  }
+}

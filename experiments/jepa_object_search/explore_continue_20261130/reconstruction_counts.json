@@ -1,0 +1,23 @@
+{
+  "125": {
+    "loaded_keyframes": 118,
+    "mapped_frames": 118,
+    "captioned_keyframes": 45,
+    "steps_since_pose_anchor": 0,
+    "uninspected_area_m2": 3.08
+  },
+  "150": {
+    "loaded_keyframes": 141,
+    "mapped_frames": 141,
+    "captioned_keyframes": 48,
+    "steps_since_pose_anchor": 0,
+    "uninspected_area_m2": 2.5
+  },
+  "261": {
+    "loaded_keyframes": 247,
+    "mapped_frames": 247,
+    "captioned_keyframes": 72,
+    "steps_since_pose_anchor": 0,
+    "uninspected_area_m2": 2.27
+  }
+}

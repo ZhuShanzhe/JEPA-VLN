@@ -1,0 +1,2206 @@
+{
+  "houses": 3,
+  "groups": 51,
+  "routes": 3621,
+  "origin_action_cap": 28,
+  "no_target_any_yaw": 41,
+  "normalized_future_embedding_mse": {
+    "detour": 1.0956402514495103,
+    "direct": 5.141002519457948
+  },
+  "metrics": {
+    "all/track/all/detour": {
+      "groups": 51,
+      "achieved": 16,
+      "route_reached": 35,
+      "first": 34,
+      "clear": 20,
+      "new_region": 24,
+      "bent": 41,
+      "proposed_actions": 673,
+      "executed_actions": 560,
+      "oracle_achievable": 25
+    },
+    "all/track/all/direct": {
+      "groups": 51,
+      "achieved": 16,
+      "route_reached": 36,
+      "first": 35,
+      "clear": 18,
+      "new_region": 23,
+      "bent": 40,
+      "proposed_actions": 656,
+      "executed_actions": 554,
+      "oracle_achievable": 25
+    },
+    "all/track/all/previous": {
+      "groups": 51,
+      "achieved": 9,
+      "route_reached": 37,
+      "first": 31,
+      "clear": 10,
+      "new_region": 15,
+      "bent": 34,
+      "proposed_actions": 561,
+      "executed_actions": 455,
+      "oracle_achievable": 25
+    },
+    "all/track/all/shortest": {
+      "groups": 51,
+      "achieved": 0,
+      "route_reached": 51,
+      "first": 1,
+      "clear": 0,
+      "new_region": 0,
+      "bent": 0,
+      "proposed_actions": 51,
+      "executed_actions": 51,
+      "oracle_achievable": 25
+    },
+    "all/track/all/shortest_move": {
+      "groups": 51,
+      "achieved": 0,
+      "route_reached": 21,
+      "first": 5,
+      "clear": 0,
+      "new_region": 2,
+      "bent": 0,
+      "proposed_actions": 153,
+      "executed_actions": 112,
+      "oracle_achievable": 25
+    },
+    "all/track/possible/detour": {
+      "groups": 25,
+      "achieved": 16,
+      "route_reached": 17,
+      "first": 20,
+      "clear": 19,
+      "new_region": 12,
+      "bent": 23,
+      "proposed_actions": 361,
+      "executed_actions": 299,
+      "oracle_achievable": 25
+    },
+    "all/track/possible/direct": {
+      "groups": 25,
+      "achieved": 16,
+      "route_reached": 19,
+      "first": 21,
+      "clear": 18,
+      "new_region": 13,
+      "bent": 23,
+      "proposed_actions": 354,
+      "executed_actions": 306,
+      "oracle_achievable": 25
+    },
+    "all/track/possible/previous": {
+      "groups": 25,
+      "achieved": 9,
+      "route_reached": 20,
+      "first": 16,
+      "clear": 10,
+      "new_region": 10,
+      "bent": 16,
+      "proposed_actions": 267,
+      "executed_actions": 224,
+      "oracle_achievable": 25
+    },
+    "all/track/possible/shortest": {
+      "groups": 25,
+      "achieved": 0,
+      "route_reached": 25,
+      "first": 0,
+      "clear": 0,
+      "new_region": 0,
+      "bent": 0,
+      "proposed_actions": 25,
+      "executed_actions": 25,
+      "oracle_achievable": 25
+    },
+    "all/track/possible/shortest_move": {
+      "groups": 25,
+      "achieved": 0,
+      "route_reached": 7,
+      "first": 2,
+      "clear": 0,
+      "new_region": 0,
+      "bent": 0,
+      "proposed_actions": 75,
+      "executed_actions": 51,
+      "oracle_achievable": 25
+    },
+    "all/track/only_bends_achieve_goal/detour": {
+      "groups": 21,
+      "achieved": 14,
+      "route_reached": 14,
+      "first": 17,
+      "clear": 17,
+      "new_region": 10,
+      "bent": 21,
+      "proposed_actions": 321,
+      "executed_actions": 268,
+      "oracle_achievable": 21
+    },
+    "all/track/only_bends_achieve_goal/direct": {
+      "groups": 21,
+      "achieved": 14,
+      "route_reached": 16,
+      "first": 18,
+      "clear": 16,
+      "new_region": 11,
+      "bent": 21,
+      "proposed_actions": 314,
+      "executed_actions": 275,
+      "oracle_achievable": 21
+    },
+    "all/track/only_bends_achieve_goal/previous": {
+      "groups": 21,
+      "achieved": 8,
+      "route_reached": 16,
+      "first": 13,
+      "clear": 9,
+      "new_region": 9,
+      "bent": 15,
+      "proposed_actions": 242,
+      "executed_actions": 199,
+      "oracle_achievable": 21
+    },
+    "all/track/only_bends_achieve_goal/shortest": {
+      "groups": 21,
+      "achieved": 0,
+      "route_reached": 21,
+      "first": 0,
+      "clear": 0,
+      "new_region": 0,
+      "bent": 0,
+      "proposed_actions": 21,
+      "executed_actions": 21,
+      "oracle_achievable": 21
+    },
+    "all/track/only_bends_achieve_goal/shortest_move": {
+      "groups": 21,
+      "achieved": 0,
+      "route_reached": 4,
+      "first": 1,
+      "clear": 0,
+      "new_region": 0,
+      "bent": 0,
+      "proposed_actions": 63,
+      "executed_actions": 39,
+      "oracle_achievable": 21
+    },
+    "all/track/house_2/detour": {
+      "groups": 15,
+      "achieved": 3,
+      "route_reached": 8,
+      "first": 10,
+      "clear": 4,
+      "new_region": 8,
+      "bent": 11,
+      "proposed_actions": 194,
+      "executed_actions": 162,
+      "oracle_achievable": 4
+    },
+    "all/track/house_2/direct": {
+      "groups": 15,
+      "achieved": 2,
+      "route_reached": 7,
+      "first": 10,
+      "clear": 3,
+      "new_region": 7,
+      "bent": 11,
+      "proposed_actions": 191,
+      "executed_actions": 153,
+      "oracle_achievable": 4
+    },
+    "all/track/house_2/previous": {
+      "groups": 15,
+      "achieved": 0,
+      "route_reached": 11,
+      "first": 9,
+      "clear": 0,
+      "new_region": 2,
+      "bent": 7,
+      "proposed_actions": 142,
+      "executed_actions": 112,
+      "oracle_achievable": 4
+    },
+    "all/track/house_2/shortest": {
+      "groups": 15,
+      "achieved": 0,
+      "route_reached": 15,
+      "first": 1,
+      "clear": 0,
+      "new_region": 0,
+      "bent": 0,
+      "proposed_actions": 15,
+      "executed_actions": 15,
+      "oracle_achievable": 4
+    },
+    "all/track/house_2/shortest_move": {
+      "groups": 15,
+      "achieved": 0,
+      "route_reached": 7,
+      "first": 4,
+      "clear": 0,
+      "new_region": 2,
+      "bent": 0,
+      "proposed_actions": 45,
+      "executed_actions": 36,
+      "oracle_achievable": 4
+    },
+    "all/explore/all/detour": {
+      "groups": 51,
+      "achieved": 29,
+      "route_reached": 37,
+      "first": 37,
+      "clear": 18,
+      "new_region": 32,
+      "bent": 39,
+      "proposed_actions": 713,
+      "executed_actions": 633,
+      "oracle_achievable": 41
+    },
+    "all/explore/all/direct": {
+      "groups": 51,
+      "achieved": 31,
+      "route_reached": 38,
+      "first": 37,
+      "clear": 21,
+      "new_region": 32,
+      "bent": 34,
+      "proposed_actions": 677,
+      "executed_actions": 600,
+      "oracle_achievable": 41
+    },
+    "all/explore/all/previous": {
+      "groups": 51,
+      "achieved": 0,
+      "route_reached": 51,
+      "first": 3,
+      "clear": 0,
+      "new_region": 0,
+      "bent": 0,
+      "proposed_actions": 51,
+      "executed_actions": 51,
+      "oracle_achievable": 41
+    },
+    "all/explore/all/shortest": {
+      "groups": 51,
+      "achieved": 0,
+      "route_reached": 51,
+      "first": 1,
+      "clear": 0,
+      "new_region": 0,
+      "bent": 0,
+      "proposed_actions": 51,
+      "executed_actions": 51,
+      "oracle_achievable": 41
+    },
+    "all/explore/all/shortest_move": {
+      "groups": 51,
+      "achieved": 2,
+      "route_reached": 21,
+      "first": 5,
+      "clear": 0,
+      "new_region": 2,
+      "bent": 0,
+      "proposed_actions": 153,
+      "executed_actions": 112,
+      "oracle_achievable": 41
+    },
+    "all/explore/possible/detour": {
+      "groups": 41,
+      "achieved": 29,
+      "route_reached": 32,
+      "first": 29,
+      "clear": 14,
+      "new_region": 31,
+      "bent": 32,
+      "proposed_actions": 580,
+      "executed_actions": 517,
+      "oracle_achievable": 41
+    },
+    "all/explore/possible/direct": {
+      "groups": 41,
+      "achieved": 31,
+      "route_reached": 34,
+      "first": 29,
+      "clear": 16,
+      "new_region": 31,
+      "bent": 28,
+      "proposed_actions": 547,
+      "executed_actions": 499,
+      "oracle_achievable": 41
+    },
+    "all/explore/possible/previous": {
+      "groups": 41,
+      "achieved": 0,
+      "route_reached": 41,
+      "first": 3,
+      "clear": 0,
+      "new_region": 0,
+      "bent": 0,
+      "proposed_actions": 41,
+      "executed_actions": 41,
+      "oracle_achievable": 41
+    },
+    "all/explore/possible/shortest": {
+      "groups": 41,
+      "achieved": 0,
+      "route_reached": 41,
+      "first": 1,
+      "clear": 0,
+      "new_region": 0,
+      "bent": 0,
+      "proposed_actions": 41,
+      "executed_actions": 41,
+      "oracle_achievable": 41
+    },
+    "all/explore/possible/shortest_move": {
+      "groups": 41,
+      "achieved": 2,
+      "route_reached": 16,
+      "first": 5,
+      "clear": 0,
+      "new_region": 2,
+      "bent": 0,
+      "proposed_actions": 123,
+      "executed_actions": 86,
+      "oracle_achievable": 41
+    },
+    "all/explore/house_2/detour": {
+      "groups": 15,
+      "achieved": 9,
+      "route_reached": 10,
+      "first": 11,
+      "clear": 1,
+      "new_region": 10,
+      "bent": 8,
+      "proposed_actions": 178,
+      "executed_actions": 158,
+      "oracle_achievable": 13
+    },
+    "all/explore/house_2/direct": {
+      "groups": 15,
+      "achieved": 11,
+      "route_reached": 12,
+      "first": 12,
+      "clear": 2,
+      "new_region": 11,
+      "bent": 7,
+      "proposed_actions": 178,
+      "executed_actions": 165,
+      "oracle_achievable": 13
+    },
+    "all/explore/house_2/previous": {
+      "groups": 15,
+      "achieved": 0,
+      "route_reached": 15,
+      "first": 2,
+      "clear": 0,
+      "new_region": 0,
+      "bent": 0,
+      "proposed_actions": 15,
+      "executed_actions": 15,
+      "oracle_achievable": 13
+    },
+    "all/explore/house_2/shortest": {
+      "groups": 15,
+      "achieved": 0,
+      "route_reached": 15,
+      "first": 1,
+      "clear": 0,
+      "new_region": 0,
+      "bent": 0,
+      "proposed_actions": 15,
+      "executed_actions": 15,
+      "oracle_achievable": 13
+    },
+    "all/explore/house_2/shortest_move": {
+      "groups": 15,
+      "achieved": 2,
+      "route_reached": 7,
+      "first": 4,
+      "clear": 0,
+      "new_region": 2,
+      "bent": 0,
+      "proposed_actions": 45,
+      "executed_actions": 36,
+      "oracle_achievable": 13
+    },
+    "known_free/track/all/detour": {
+      "groups": 51,
+      "achieved": 16,
+      "route_reached": 40,
+      "first": 37,
+      "clear": 18,
+      "new_region": 23,
+      "bent": 38,
+      "proposed_actions": 621,
+      "executed_actions": 552,
+      "oracle_achievable": 23
+    },
+    "known_free/track/all/direct": {
+      "groups": 51,
+      "achieved": 17,
+      "route_reached": 41,
+      "first": 38,
+      "clear": 18,
+      "new_region": 23,
+      "bent": 37,
+      "proposed_actions": 609,
+      "executed_actions": 556,
+      "oracle_achievable": 23
+    },
+    "known_free/track/all/previous": {
+      "groups": 51,
+      "achieved": 10,
+      "route_reached": 43,
+      "first": 34,
+      "clear": 10,
+      "new_region": 15,
+      "bent": 31,
+      "proposed_actions": 516,
+      "executed_actions": 451,
+      "oracle_achievable": 23
+    },
+    "known_free/track/all/shortest": {
+      "groups": 51,
+      "achieved": 0,
+      "route_reached": 51,
+      "first": 1,
+      "clear": 0,
+      "new_region": 0,
+      "bent": 0,
+      "proposed_actions": 51,
+      "executed_actions": 51,
+      "oracle_achievable": 23
+    },
+    "known_free/track/all/shortest_move": {
+      "groups": 51,
+      "achieved": 1,
+      "route_reached": 39,
+      "first": 8,
+      "clear": 1,
+      "new_region": 5,
+      "bent": 0,
+      "proposed_actions": 179,
+      "executed_actions": 165,
+      "oracle_achievable": 23
+    },
+    "known_free/track/possible/detour": {
+      "groups": 23,
+      "achieved": 16,
+      "route_reached": 19,
+      "first": 20,
+      "clear": 17,
+      "new_region": 12,
+      "bent": 20,
+      "proposed_actions": 300,
+      "executed_actions": 259,
+      "oracle_achievable": 23
+    },
+    "known_free/track/possible/direct": {
+      "groups": 23,
+      "achieved": 17,
+      "route_reached": 20,
+      "first": 21,
+      "clear": 18,
+      "new_region": 13,
+      "bent": 20,
+      "proposed_actions": 301,
+      "executed_actions": 273,
+      "oracle_achievable": 23
+    },
+    "known_free/track/possible/previous": {
+      "groups": 23,
+      "achieved": 10,
+      "route_reached": 21,
+      "first": 16,
+      "clear": 10,
+      "new_region": 10,
+      "bent": 15,
+      "proposed_actions": 230,
+      "executed_actions": 202,
+      "oracle_achievable": 23
+    },
+    "known_free/track/possible/shortest": {
+      "groups": 23,
+      "achieved": 0,
+      "route_reached": 23,
+      "first": 0,
+      "clear": 0,
+      "new_region": 0,
+      "bent": 0,
+      "proposed_actions": 23,
+      "executed_actions": 23,
+      "oracle_achievable": 23
+    },
+    "known_free/track/possible/shortest_move": {
+      "groups": 23,
+      "achieved": 1,
+      "route_reached": 16,
+      "first": 4,
+      "clear": 1,
+      "new_region": 3,
+      "bent": 0,
+      "proposed_actions": 84,
+      "executed_actions": 73,
+      "oracle_achievable": 23
+    },
+    "known_free/track/only_bends_achieve_goal/detour": {
+      "groups": 19,
+      "achieved": 14,
+      "route_reached": 16,
+      "first": 17,
+      "clear": 15,
+      "new_region": 10,
+      "bent": 18,
+      "proposed_actions": 260,
+      "executed_actions": 228,
+      "oracle_achievable": 19
+    },
+    "known_free/track/only_bends_achieve_goal/direct": {
+      "groups": 19,
+      "achieved": 15,
+      "route_reached": 17,
+      "first": 18,
+      "clear": 16,
+      "new_region": 11,
+      "bent": 18,
+      "proposed_actions": 261,
+      "executed_actions": 242,
+      "oracle_achievable": 19
+    },
+    "known_free/track/only_bends_achieve_goal/previous": {
+      "groups": 19,
+      "achieved": 9,
+      "route_reached": 17,
+      "first": 13,
+      "clear": 9,
+      "new_region": 9,
+      "bent": 14,
+      "proposed_actions": 205,
+      "executed_actions": 177,
+      "oracle_achievable": 19
+    },
+    "known_free/track/only_bends_achieve_goal/shortest": {
+      "groups": 19,
+      "achieved": 0,
+      "route_reached": 19,
+      "first": 0,
+      "clear": 0,
+      "new_region": 0,
+      "bent": 0,
+      "proposed_actions": 19,
+      "executed_actions": 19,
+      "oracle_achievable": 19
+    },
+    "known_free/track/only_bends_achieve_goal/shortest_move": {
+      "groups": 19,
+      "achieved": 0,
+      "route_reached": 12,
+      "first": 2,
+      "clear": 0,
+      "new_region": 3,
+      "bent": 0,
+      "proposed_actions": 71,
+      "executed_actions": 60,
+      "oracle_achievable": 19
+    },
+    "known_free/track/house_2/detour": {
+      "groups": 15,
+      "achieved": 3,
+      "route_reached": 10,
+      "first": 12,
+      "clear": 3,
+      "new_region": 8,
+      "bent": 9,
+      "proposed_actions": 175,
+      "executed_actions": 154,
+      "oracle_achievable": 3
+    },
+    "known_free/track/house_2/direct": {
+      "groups": 15,
+      "achieved": 3,
+      "route_reached": 10,
+      "first": 12,
+      "clear": 3,
+      "new_region": 8,
+      "bent": 9,
+      "proposed_actions": 175,
+      "executed_actions": 154,
+      "oracle_achievable": 3
+    },
+    "known_free/track/house_2/previous": {
+      "groups": 15,
+      "achieved": 0,
+      "route_reached": 11,
+      "first": 10,
+      "clear": 0,
+      "new_region": 2,
+      "bent": 6,
+      "proposed_actions": 128,
+      "executed_actions": 99,
+      "oracle_achievable": 3
+    },
+    "known_free/track/house_2/shortest": {
+      "groups": 15,
+      "achieved": 0,
+      "route_reached": 15,
+      "first": 1,
+      "clear": 0,
+      "new_region": 0,
+      "bent": 0,
+      "proposed_actions": 15,
+      "executed_actions": 15,
+      "oracle_achievable": 3
+    },
+    "known_free/track/house_2/shortest_move": {
+      "groups": 15,
+      "achieved": 0,
+      "route_reached": 11,
+      "first": 5,
+      "clear": 0,
+      "new_region": 2,
+      "bent": 0,
+      "proposed_actions": 49,
+      "executed_actions": 44,
+      "oracle_achievable": 3
+    },
+    "known_free/explore/all/detour": {
+      "groups": 51,
+      "achieved": 29,
+      "route_reached": 41,
+      "first": 39,
+      "clear": 20,
+      "new_region": 30,
+      "bent": 39,
+      "proposed_actions": 672,
+      "executed_actions": 622,
+      "oracle_achievable": 36
+    },
+    "known_free/explore/all/direct": {
+      "groups": 51,
+      "achieved": 30,
+      "route_reached": 40,
+      "first": 38,
+      "clear": 21,
+      "new_region": 32,
+      "bent": 36,
+      "proposed_actions": 662,
+      "executed_actions": 601,
+      "oracle_achievable": 36
+    },
+    "known_free/explore/all/previous": {
+      "groups": 51,
+      "achieved": 0,
+      "route_reached": 51,
+      "first": 3,
+      "clear": 0,
+      "new_region": 0,
+      "bent": 0,
+      "proposed_actions": 51,
+      "executed_actions": 51,
+      "oracle_achievable": 36
+    },
+    "known_free/explore/all/shortest": {
+      "groups": 51,
+      "achieved": 0,
+      "route_reached": 51,
+      "first": 1,
+      "clear": 0,
+      "new_region": 0,
+      "bent": 0,
+      "proposed_actions": 51,
+      "executed_actions": 51,
+      "oracle_achievable": 36
+    },
+    "known_free/explore/all/shortest_move": {
+      "groups": 51,
+      "achieved": 5,
+      "route_reached": 39,
+      "first": 8,
+      "clear": 1,
+      "new_region": 5,
+      "bent": 0,
+      "proposed_actions": 179,
+      "executed_actions": 165,
+      "oracle_achievable": 36
+    },
+    "known_free/explore/possible/detour": {
+      "groups": 36,
+      "achieved": 29,
+      "route_reached": 33,
+      "first": 29,
+      "clear": 15,
+      "new_region": 29,
+      "bent": 29,
+      "proposed_actions": 488,
+      "executed_actions": 465,
+      "oracle_achievable": 36
+    },
+    "known_free/explore/possible/direct": {
+      "groups": 36,
+      "achieved": 30,
+      "route_reached": 33,
+      "first": 28,
+      "clear": 15,
+      "new_region": 31,
+      "bent": 26,
+      "proposed_actions": 476,
+      "executed_actions": 451,
+      "oracle_achievable": 36
+    },
+    "known_free/explore/possible/previous": {
+      "groups": 36,
+      "achieved": 0,
+      "route_reached": 36,
+      "first": 3,
+      "clear": 0,
+      "new_region": 0,
+      "bent": 0,
+      "proposed_actions": 36,
+      "executed_actions": 36,
+      "oracle_achievable": 36
+    },
+    "known_free/explore/possible/shortest": {
+      "groups": 36,
+      "achieved": 0,
+      "route_reached": 36,
+      "first": 1,
+      "clear": 0,
+      "new_region": 0,
+      "bent": 0,
+      "proposed_actions": 36,
+      "executed_actions": 36,
+      "oracle_achievable": 36
+    },
+    "known_free/explore/possible/shortest_move": {
+      "groups": 36,
+      "achieved": 5,
+      "route_reached": 29,
+      "first": 7,
+      "clear": 0,
+      "new_region": 5,
+      "bent": 0,
+      "proposed_actions": 132,
+      "executed_actions": 121,
+      "oracle_achievable": 36
+    },
+    "known_free/explore/house_2/detour": {
+      "groups": 15,
+      "achieved": 10,
+      "route_reached": 11,
+      "first": 12,
+      "clear": 2,
+      "new_region": 10,
+      "bent": 10,
+      "proposed_actions": 183,
+      "executed_actions": 163,
+      "oracle_achievable": 12
+    },
+    "known_free/explore/house_2/direct": {
+      "groups": 15,
+      "achieved": 11,
+      "route_reached": 12,
+      "first": 12,
+      "clear": 2,
+      "new_region": 11,
+      "bent": 8,
+      "proposed_actions": 180,
+      "executed_actions": 167,
+      "oracle_achievable": 12
+    },
+    "known_free/explore/house_2/previous": {
+      "groups": 15,
+      "achieved": 0,
+      "route_reached": 15,
+      "first": 2,
+      "clear": 0,
+      "new_region": 0,
+      "bent": 0,
+      "proposed_actions": 15,
+      "executed_actions": 15,
+      "oracle_achievable": 12
+    },
+    "known_free/explore/house_2/shortest": {
+      "groups": 15,
+      "achieved": 0,
+      "route_reached": 15,
+      "first": 1,
+      "clear": 0,
+      "new_region": 0,
+      "bent": 0,
+      "proposed_actions": 15,
+      "executed_actions": 15,
+      "oracle_achievable": 12
+    },
+    "known_free/explore/house_2/shortest_move": {
+      "groups": 15,
+      "achieved": 2,
+      "route_reached": 11,
+      "first": 5,
+      "clear": 0,
+      "new_region": 2,
+      "bent": 0,
+      "proposed_actions": 49,
+      "executed_actions": 44,
+      "oracle_achievable": 12
+    },
+    "all/track/all_yaws_zero/detour": {
+      "groups": 41,
+      "achieved": 14,
+      "route_reached": 30,
+      "first": 27,
+      "clear": 18,
+      "new_region": 19,
+      "bent": 34,
+      "proposed_actions": 554,
+      "executed_actions": 469,
+      "oracle_achievable": 23
+    },
+    "all/track/all_yaws_zero/direct": {
+      "groups": 41,
+      "achieved": 14,
+      "route_reached": 31,
+      "first": 28,
+      "clear": 16,
+      "new_region": 18,
+      "bent": 33,
+      "proposed_actions": 537,
+      "executed_actions": 463,
+      "oracle_achievable": 23
+    },
+    "all/track/all_yaws_zero/previous": {
+      "groups": 41,
+      "achieved": 9,
+      "route_reached": 31,
+      "first": 24,
+      "clear": 10,
+      "new_region": 14,
+      "bent": 29,
+      "proposed_actions": 468,
+      "executed_actions": 392,
+      "oracle_achievable": 23
+    },
+    "all/track/all_yaws_zero/shortest": {
+      "groups": 41,
+      "achieved": 0,
+      "route_reached": 41,
+      "first": 0,
+      "clear": 0,
+      "new_region": 0,
+      "bent": 0,
+      "proposed_actions": 41,
+      "executed_actions": 41,
+      "oracle_achievable": 23
+    },
+    "all/track/all_yaws_zero/shortest_move": {
+      "groups": 41,
+      "achieved": 0,
+      "route_reached": 14,
+      "first": 0,
+      "clear": 0,
+      "new_region": 0,
+      "bent": 0,
+      "proposed_actions": 123,
+      "executed_actions": 87,
+      "oracle_achievable": 23
+    },
+    "all/explore/all_yaws_zero/detour": {
+      "groups": 41,
+      "achieved": 24,
+      "route_reached": 31,
+      "first": 28,
+      "clear": 17,
+      "new_region": 26,
+      "bent": 33,
+      "proposed_actions": 590,
+      "executed_actions": 526,
+      "oracle_achievable": 32
+    },
+    "all/explore/all_yaws_zero/direct": {
+      "groups": 41,
+      "achieved": 23,
+      "route_reached": 30,
+      "first": 27,
+      "clear": 19,
+      "new_region": 24,
+      "bent": 29,
+      "proposed_actions": 558,
+      "executed_actions": 490,
+      "oracle_achievable": 32
+    },
+    "all/explore/all_yaws_zero/previous": {
+      "groups": 41,
+      "achieved": 0,
+      "route_reached": 41,
+      "first": 0,
+      "clear": 0,
+      "new_region": 0,
+      "bent": 0,
+      "proposed_actions": 41,
+      "executed_actions": 41,
+      "oracle_achievable": 32
+    },
+    "all/explore/all_yaws_zero/shortest": {
+      "groups": 41,
+      "achieved": 0,
+      "route_reached": 41,
+      "first": 0,
+      "clear": 0,
+      "new_region": 0,
+      "bent": 0,
+      "proposed_actions": 41,
+      "executed_actions": 41,
+      "oracle_achievable": 32
+    },
+    "all/explore/all_yaws_zero/shortest_move": {
+      "groups": 41,
+      "achieved": 0,
+      "route_reached": 14,
+      "first": 0,
+      "clear": 0,
+      "new_region": 0,
+      "bent": 0,
+      "proposed_actions": 123,
+      "executed_actions": 87,
+      "oracle_achievable": 32
+    },
+    "known_free/track/all_yaws_zero/detour": {
+      "groups": 41,
+      "achieved": 14,
+      "route_reached": 34,
+      "first": 28,
+      "clear": 16,
+      "new_region": 18,
+      "bent": 33,
+      "proposed_actions": 510,
+      "executed_actions": 458,
+      "oracle_achievable": 21
+    },
+    "known_free/track/all_yaws_zero/direct": {
+      "groups": 41,
+      "achieved": 15,
+      "route_reached": 35,
+      "first": 29,
+      "clear": 16,
+      "new_region": 18,
+      "bent": 32,
+      "proposed_actions": 498,
+      "executed_actions": 462,
+      "oracle_achievable": 21
+    },
+    "known_free/track/all_yaws_zero/previous": {
+      "groups": 41,
+      "achieved": 10,
+      "route_reached": 36,
+      "first": 26,
+      "clear": 10,
+      "new_region": 14,
+      "bent": 26,
+      "proposed_actions": 424,
+      "executed_actions": 384,
+      "oracle_achievable": 21
+    },
+    "known_free/track/all_yaws_zero/shortest": {
+      "groups": 41,
+      "achieved": 0,
+      "route_reached": 41,
+      "first": 0,
+      "clear": 0,
+      "new_region": 0,
+      "bent": 0,
+      "proposed_actions": 41,
+      "executed_actions": 41,
+      "oracle_achievable": 21
+    },
+    "known_free/track/all_yaws_zero/shortest_move": {
+      "groups": 41,
+      "achieved": 1,
+      "route_reached": 31,
+      "first": 3,
+      "clear": 1,
+      "new_region": 3,
+      "bent": 0,
+      "proposed_actions": 148,
+      "executed_actions": 137,
+      "oracle_achievable": 21
+    },
+    "known_free/explore/all_yaws_zero/detour": {
+      "groups": 41,
+      "achieved": 23,
+      "route_reached": 34,
+      "first": 29,
+      "clear": 18,
+      "new_region": 24,
+      "bent": 32,
+      "proposed_actions": 546,
+      "executed_actions": 512,
+      "oracle_achievable": 27
+    },
+    "known_free/explore/all_yaws_zero/direct": {
+      "groups": 41,
+      "achieved": 23,
+      "route_reached": 33,
+      "first": 28,
+      "clear": 19,
+      "new_region": 24,
+      "bent": 30,
+      "proposed_actions": 533,
+      "executed_actions": 490,
+      "oracle_achievable": 27
+    },
+    "known_free/explore/all_yaws_zero/previous": {
+      "groups": 41,
+      "achieved": 0,
+      "route_reached": 41,
+      "first": 0,
+      "clear": 0,
+      "new_region": 0,
+      "bent": 0,
+      "proposed_actions": 41,
+      "executed_actions": 41,
+      "oracle_achievable": 27
+    },
+    "known_free/explore/all_yaws_zero/shortest": {
+      "groups": 41,
+      "achieved": 0,
+      "route_reached": 41,
+      "first": 0,
+      "clear": 0,
+      "new_region": 0,
+      "bent": 0,
+      "proposed_actions": 41,
+      "executed_actions": 41,
+      "oracle_achievable": 27
+    },
+    "known_free/explore/all_yaws_zero/shortest_move": {
+      "groups": 41,
+      "achieved": 3,
+      "route_reached": 31,
+      "first": 3,
+      "clear": 1,
+      "new_region": 3,
+      "bent": 0,
+      "proposed_actions": 148,
+      "executed_actions": 137,
+      "oracle_achievable": 27
+    },
+    "known_free/explore/only_bends_achieve_goal/detour": {
+      "groups": 10,
+      "achieved": 6,
+      "route_reached": 8,
+      "first": 8,
+      "clear": 5,
+      "new_region": 6,
+      "bent": 10,
+      "proposed_actions": 146,
+      "executed_actions": 130,
+      "oracle_achievable": 10
+    },
+    "known_free/explore/only_bends_achieve_goal/direct": {
+      "groups": 10,
+      "achieved": 6,
+      "route_reached": 7,
+      "first": 8,
+      "clear": 5,
+      "new_region": 7,
+      "bent": 10,
+      "proposed_actions": 144,
+      "executed_actions": 119,
+      "oracle_achievable": 10
+    },
+    "known_free/explore/only_bends_achieve_goal/previous": {
+      "groups": 10,
+      "achieved": 0,
+      "route_reached": 10,
+      "first": 1,
+      "clear": 0,
+      "new_region": 0,
+      "bent": 0,
+      "proposed_actions": 10,
+      "executed_actions": 10,
+      "oracle_achievable": 10
+    },
+    "known_free/explore/only_bends_achieve_goal/shortest": {
+      "groups": 10,
+      "achieved": 0,
+      "route_reached": 10,
+      "first": 0,
+      "clear": 0,
+      "new_region": 0,
+      "bent": 0,
+      "proposed_actions": 10,
+      "executed_actions": 10,
+      "oracle_achievable": 10
+    },
+    "known_free/explore/only_bends_achieve_goal/shortest_move": {
+      "groups": 10,
+      "achieved": 0,
+      "route_reached": 8,
+      "first": 1,
+      "clear": 0,
+      "new_region": 0,
+      "bent": 0,
+      "proposed_actions": 36,
+      "executed_actions": 32,
+      "oracle_achievable": 10
+    },
+    "all/explore/only_bends_achieve_goal/detour": {
+      "groups": 10,
+      "achieved": 7,
+      "route_reached": 7,
+      "first": 8,
+      "clear": 5,
+      "new_region": 7,
+      "bent": 10,
+      "proposed_actions": 161,
+      "executed_actions": 136,
+      "oracle_achievable": 10
+    },
+    "all/explore/only_bends_achieve_goal/direct": {
+      "groups": 10,
+      "achieved": 6,
+      "route_reached": 7,
+      "first": 8,
+      "clear": 6,
+      "new_region": 6,
+      "bent": 9,
+      "proposed_actions": 143,
+      "executed_actions": 126,
+      "oracle_achievable": 10
+    },
+    "all/explore/only_bends_achieve_goal/previous": {
+      "groups": 10,
+      "achieved": 0,
+      "route_reached": 10,
+      "first": 0,
+      "clear": 0,
+      "new_region": 0,
+      "bent": 0,
+      "proposed_actions": 10,
+      "executed_actions": 10,
+      "oracle_achievable": 10
+    },
+    "all/explore/only_bends_achieve_goal/shortest": {
+      "groups": 10,
+      "achieved": 0,
+      "route_reached": 10,
+      "first": 0,
+      "clear": 0,
+      "new_region": 0,
+      "bent": 0,
+      "proposed_actions": 10,
+      "executed_actions": 10,
+      "oracle_achievable": 10
+    },
+    "all/explore/only_bends_achieve_goal/shortest_move": {
+      "groups": 10,
+      "achieved": 0,
+      "route_reached": 4,
+      "first": 0,
+      "clear": 0,
+      "new_region": 0,
+      "bent": 0,
+      "proposed_actions": 30,
+      "executed_actions": 20,
+      "oracle_achievable": 10
+    },
+    "all/track/house_1/detour": {
+      "groups": 18,
+      "achieved": 7,
+      "route_reached": 12,
+      "first": 11,
+      "clear": 8,
+      "new_region": 7,
+      "bent": 15,
+      "proposed_actions": 241,
+      "executed_actions": 182,
+      "oracle_achievable": 13
+    },
+    "all/track/house_1/direct": {
+      "groups": 18,
+      "achieved": 8,
+      "route_reached": 14,
+      "first": 12,
+      "clear": 8,
+      "new_region": 8,
+      "bent": 15,
+      "proposed_actions": 234,
+      "executed_actions": 191,
+      "oracle_achievable": 13
+    },
+    "all/track/house_1/previous": {
+      "groups": 18,
+      "achieved": 6,
+      "route_reached": 13,
+      "first": 11,
+      "clear": 6,
+      "new_region": 7,
+      "bent": 13,
+      "proposed_actions": 211,
+      "executed_actions": 161,
+      "oracle_achievable": 13
+    },
+    "all/track/house_1/shortest": {
+      "groups": 18,
+      "achieved": 0,
+      "route_reached": 18,
+      "first": 0,
+      "clear": 0,
+      "new_region": 0,
+      "bent": 0,
+      "proposed_actions": 18,
+      "executed_actions": 18,
+      "oracle_achievable": 13
+    },
+    "all/track/house_1/shortest_move": {
+      "groups": 18,
+      "achieved": 0,
+      "route_reached": 5,
+      "first": 1,
+      "clear": 0,
+      "new_region": 0,
+      "bent": 0,
+      "proposed_actions": 54,
+      "executed_actions": 34,
+      "oracle_achievable": 13
+    },
+    "all/explore/house_1/detour": {
+      "groups": 18,
+      "achieved": 10,
+      "route_reached": 13,
+      "first": 13,
+      "clear": 10,
+      "new_region": 10,
+      "bent": 17,
+      "proposed_actions": 279,
+      "executed_actions": 241,
+      "oracle_achievable": 14
+    },
+    "all/explore/house_1/direct": {
+      "groups": 18,
+      "achieved": 10,
+      "route_reached": 13,
+      "first": 13,
+      "clear": 11,
+      "new_region": 10,
+      "bent": 14,
+      "proposed_actions": 250,
+      "executed_actions": 217,
+      "oracle_achievable": 14
+    },
+    "all/explore/house_1/previous": {
+      "groups": 18,
+      "achieved": 0,
+      "route_reached": 18,
+      "first": 1,
+      "clear": 0,
+      "new_region": 0,
+      "bent": 0,
+      "proposed_actions": 18,
+      "executed_actions": 18,
+      "oracle_achievable": 14
+    },
+    "all/explore/house_1/shortest": {
+      "groups": 18,
+      "achieved": 0,
+      "route_reached": 18,
+      "first": 0,
+      "clear": 0,
+      "new_region": 0,
+      "bent": 0,
+      "proposed_actions": 18,
+      "executed_actions": 18,
+      "oracle_achievable": 14
+    },
+    "all/explore/house_1/shortest_move": {
+      "groups": 18,
+      "achieved": 0,
+      "route_reached": 5,
+      "first": 1,
+      "clear": 0,
+      "new_region": 0,
+      "bent": 0,
+      "proposed_actions": 54,
+      "executed_actions": 34,
+      "oracle_achievable": 14
+    },
+    "known_free/track/house_1/detour": {
+      "groups": 18,
+      "achieved": 8,
+      "route_reached": 15,
+      "first": 13,
+      "clear": 8,
+      "new_region": 8,
+      "bent": 14,
+      "proposed_actions": 217,
+      "executed_actions": 191,
+      "oracle_achievable": 13
+    },
+    "known_free/track/house_1/direct": {
+      "groups": 18,
+      "achieved": 9,
+      "route_reached": 16,
+      "first": 14,
+      "clear": 9,
+      "new_region": 9,
+      "bent": 14,
+      "proposed_actions": 214,
+      "executed_actions": 203,
+      "oracle_achievable": 13
+    },
+    "known_free/track/house_1/previous": {
+      "groups": 18,
+      "achieved": 7,
+      "route_reached": 17,
+      "first": 12,
+      "clear": 7,
+      "new_region": 7,
+      "bent": 11,
+      "proposed_actions": 185,
+      "executed_actions": 170,
+      "oracle_achievable": 13
+    },
+    "known_free/track/house_1/shortest": {
+      "groups": 18,
+      "achieved": 0,
+      "route_reached": 18,
+      "first": 0,
+      "clear": 0,
+      "new_region": 0,
+      "bent": 0,
+      "proposed_actions": 18,
+      "executed_actions": 18,
+      "oracle_achievable": 13
+    },
+    "known_free/track/house_1/shortest_move": {
+      "groups": 18,
+      "achieved": 1,
+      "route_reached": 14,
+      "first": 2,
+      "clear": 1,
+      "new_region": 1,
+      "bent": 0,
+      "proposed_actions": 64,
+      "executed_actions": 58,
+      "oracle_achievable": 13
+    },
+    "known_free/explore/house_1/detour": {
+      "groups": 18,
+      "achieved": 10,
+      "route_reached": 16,
+      "first": 15,
+      "clear": 12,
+      "new_region": 10,
+      "bent": 15,
+      "proposed_actions": 240,
+      "executed_actions": 232,
+      "oracle_achievable": 13
+    },
+    "known_free/explore/house_1/direct": {
+      "groups": 18,
+      "achieved": 10,
+      "route_reached": 15,
+      "first": 15,
+      "clear": 12,
+      "new_region": 11,
+      "bent": 15,
+      "proposed_actions": 238,
+      "executed_actions": 221,
+      "oracle_achievable": 13
+    },
+    "known_free/explore/house_1/previous": {
+      "groups": 18,
+      "achieved": 0,
+      "route_reached": 18,
+      "first": 1,
+      "clear": 0,
+      "new_region": 0,
+      "bent": 0,
+      "proposed_actions": 18,
+      "executed_actions": 18,
+      "oracle_achievable": 13
+    },
+    "known_free/explore/house_1/shortest": {
+      "groups": 18,
+      "achieved": 0,
+      "route_reached": 18,
+      "first": 0,
+      "clear": 0,
+      "new_region": 0,
+      "bent": 0,
+      "proposed_actions": 18,
+      "executed_actions": 18,
+      "oracle_achievable": 13
+    },
+    "known_free/explore/house_1/shortest_move": {
+      "groups": 18,
+      "achieved": 1,
+      "route_reached": 14,
+      "first": 2,
+      "clear": 1,
+      "new_region": 1,
+      "bent": 0,
+      "proposed_actions": 64,
+      "executed_actions": 58,
+      "oracle_achievable": 13
+    },
+    "all/track/house_3/detour": {
+      "groups": 18,
+      "achieved": 6,
+      "route_reached": 15,
+      "first": 13,
+      "clear": 8,
+      "new_region": 9,
+      "bent": 15,
+      "proposed_actions": 238,
+      "executed_actions": 216,
+      "oracle_achievable": 8
+    },
+    "all/track/house_3/direct": {
+      "groups": 18,
+      "achieved": 6,
+      "route_reached": 15,
+      "first": 13,
+      "clear": 7,
+      "new_region": 8,
+      "bent": 14,
+      "proposed_actions": 231,
+      "executed_actions": 210,
+      "oracle_achievable": 8
+    },
+    "all/track/house_3/previous": {
+      "groups": 18,
+      "achieved": 3,
+      "route_reached": 13,
+      "first": 11,
+      "clear": 4,
+      "new_region": 6,
+      "bent": 14,
+      "proposed_actions": 208,
+      "executed_actions": 182,
+      "oracle_achievable": 8
+    },
+    "all/track/house_3/shortest": {
+      "groups": 18,
+      "achieved": 0,
+      "route_reached": 18,
+      "first": 0,
+      "clear": 0,
+      "new_region": 0,
+      "bent": 0,
+      "proposed_actions": 18,
+      "executed_actions": 18,
+      "oracle_achievable": 8
+    },
+    "all/track/house_3/shortest_move": {
+      "groups": 18,
+      "achieved": 0,
+      "route_reached": 9,
+      "first": 0,
+      "clear": 0,
+      "new_region": 0,
+      "bent": 0,
+      "proposed_actions": 54,
+      "executed_actions": 42,
+      "oracle_achievable": 8
+    },
+    "all/explore/house_3/detour": {
+      "groups": 18,
+      "achieved": 10,
+      "route_reached": 14,
+      "first": 13,
+      "clear": 7,
+      "new_region": 12,
+      "bent": 14,
+      "proposed_actions": 256,
+      "executed_actions": 234,
+      "oracle_achievable": 14
+    },
+    "all/explore/house_3/direct": {
+      "groups": 18,
+      "achieved": 10,
+      "route_reached": 13,
+      "first": 12,
+      "clear": 8,
+      "new_region": 11,
+      "bent": 13,
+      "proposed_actions": 249,
+      "executed_actions": 218,
+      "oracle_achievable": 14
+    },
+    "all/explore/house_3/previous": {
+      "groups": 18,
+      "achieved": 0,
+      "route_reached": 18,
+      "first": 0,
+      "clear": 0,
+      "new_region": 0,
+      "bent": 0,
+      "proposed_actions": 18,
+      "executed_actions": 18,
+      "oracle_achievable": 14
+    },
+    "all/explore/house_3/shortest": {
+      "groups": 18,
+      "achieved": 0,
+      "route_reached": 18,
+      "first": 0,
+      "clear": 0,
+      "new_region": 0,
+      "bent": 0,
+      "proposed_actions": 18,
+      "executed_actions": 18,
+      "oracle_achievable": 14
+    },
+    "all/explore/house_3/shortest_move": {
+      "groups": 18,
+      "achieved": 0,
+      "route_reached": 9,
+      "first": 0,
+      "clear": 0,
+      "new_region": 0,
+      "bent": 0,
+      "proposed_actions": 54,
+      "executed_actions": 42,
+      "oracle_achievable": 14
+    },
+    "known_free/track/house_3/detour": {
+      "groups": 18,
+      "achieved": 5,
+      "route_reached": 15,
+      "first": 12,
+      "clear": 7,
+      "new_region": 7,
+      "bent": 15,
+      "proposed_actions": 229,
+      "executed_actions": 207,
+      "oracle_achievable": 7
+    },
+    "known_free/track/house_3/direct": {
+      "groups": 18,
+      "achieved": 5,
+      "route_reached": 15,
+      "first": 12,
+      "clear": 6,
+      "new_region": 6,
+      "bent": 14,
+      "proposed_actions": 220,
+      "executed_actions": 199,
+      "oracle_achievable": 7
+    },
+    "known_free/track/house_3/previous": {
+      "groups": 18,
+      "achieved": 3,
+      "route_reached": 15,
+      "first": 12,
+      "clear": 3,
+      "new_region": 6,
+      "bent": 14,
+      "proposed_actions": 203,
+      "executed_actions": 182,
+      "oracle_achievable": 7
+    },
+    "known_free/track/house_3/shortest": {
+      "groups": 18,
+      "achieved": 0,
+      "route_reached": 18,
+      "first": 0,
+      "clear": 0,
+      "new_region": 0,
+      "bent": 0,
+      "proposed_actions": 18,
+      "executed_actions": 18,
+      "oracle_achievable": 7
+    },
+    "known_free/track/house_3/shortest_move": {
+      "groups": 18,
+      "achieved": 0,
+      "route_reached": 14,
+      "first": 1,
+      "clear": 0,
+      "new_region": 2,
+      "bent": 0,
+      "proposed_actions": 66,
+      "executed_actions": 63,
+      "oracle_achievable": 7
+    },
+    "known_free/explore/house_3/detour": {
+      "groups": 18,
+      "achieved": 9,
+      "route_reached": 14,
+      "first": 12,
+      "clear": 6,
+      "new_region": 10,
+      "bent": 14,
+      "proposed_actions": 249,
+      "executed_actions": 227,
+      "oracle_achievable": 11
+    },
+    "known_free/explore/house_3/direct": {
+      "groups": 18,
+      "achieved": 9,
+      "route_reached": 13,
+      "first": 11,
+      "clear": 7,
+      "new_region": 10,
+      "bent": 13,
+      "proposed_actions": 244,
+      "executed_actions": 213,
+      "oracle_achievable": 11
+    },
+    "known_free/explore/house_3/previous": {
+      "groups": 18,
+      "achieved": 0,
+      "route_reached": 18,
+      "first": 0,
+      "clear": 0,
+      "new_region": 0,
+      "bent": 0,
+      "proposed_actions": 18,
+      "executed_actions": 18,
+      "oracle_achievable": 11
+    },
+    "known_free/explore/house_3/shortest": {
+      "groups": 18,
+      "achieved": 0,
+      "route_reached": 18,
+      "first": 0,
+      "clear": 0,
+      "new_region": 0,
+      "bent": 0,
+      "proposed_actions": 18,
+      "executed_actions": 18,
+      "oracle_achievable": 11
+    },
+    "known_free/explore/house_3/shortest_move": {
+      "groups": 18,
+      "achieved": 2,
+      "route_reached": 14,
+      "first": 1,
+      "clear": 0,
+      "new_region": 2,
+      "bent": 0,
+      "proposed_actions": 66,
+      "executed_actions": 63,
+      "oracle_achievable": 11
+    }
+  },
+  "paired": {
+    "all/track/all/vs_direct": {
+      "both": 15,
+      "neither": 34,
+      "gained": 1,
+      "lost": 1
+    },
+    "all/track/all/vs_previous": {
+      "gained": 8,
+      "neither": 34,
+      "both": 8,
+      "lost": 1
+    },
+    "all/track/all/vs_shortest": {
+      "gained": 16,
+      "neither": 35
+    },
+    "all/track/all/vs_shortest_move": {
+      "gained": 16,
+      "neither": 35
+    },
+    "all/track/possible/vs_direct": {
+      "both": 15,
+      "neither": 8,
+      "gained": 1,
+      "lost": 1
+    },
+    "all/track/possible/vs_previous": {
+      "gained": 8,
+      "neither": 8,
+      "both": 8,
+      "lost": 1
+    },
+    "all/track/possible/vs_shortest": {
+      "gained": 16,
+      "neither": 9
+    },
+    "all/track/possible/vs_shortest_move": {
+      "gained": 16,
+      "neither": 9
+    },
+    "all/track/only_bends_achieve_goal/vs_direct": {
+      "both": 13,
+      "neither": 6,
+      "gained": 1,
+      "lost": 1
+    },
+    "all/track/only_bends_achieve_goal/vs_previous": {
+      "gained": 7,
+      "neither": 6,
+      "both": 7,
+      "lost": 1
+    },
+    "all/track/only_bends_achieve_goal/vs_shortest": {
+      "gained": 14,
+      "neither": 7
+    },
+    "all/track/only_bends_achieve_goal/vs_shortest_move": {
+      "gained": 14,
+      "neither": 7
+    },
+    "all/track/house_2/vs_direct": {
+      "both": 2,
+      "neither": 12,
+      "gained": 1
+    },
+    "all/track/house_2/vs_previous": {
+      "gained": 3,
+      "neither": 12
+    },
+    "all/track/house_2/vs_shortest": {
+      "gained": 3,
+      "neither": 12
+    },
+    "all/track/house_2/vs_shortest_move": {
+      "gained": 3,
+      "neither": 12
+    },
+    "all/explore/all/vs_direct": {
+      "lost": 3,
+      "neither": 19,
+      "both": 28,
+      "gained": 1
+    },
+    "all/explore/all/vs_previous": {
+      "neither": 22,
+      "gained": 29
+    },
+    "all/explore/all/vs_shortest": {
+      "neither": 22,
+      "gained": 29
+    },
+    "all/explore/all/vs_shortest_move": {
+      "neither": 21,
+      "gained": 28,
+      "both": 1,
+      "lost": 1
+    },
+    "all/explore/possible/vs_direct": {
+      "lost": 3,
+      "neither": 9,
+      "both": 28,
+      "gained": 1
+    },
+    "all/explore/possible/vs_previous": {
+      "neither": 12,
+      "gained": 29
+    },
+    "all/explore/possible/vs_shortest": {
+      "neither": 12,
+      "gained": 29
+    },
+    "all/explore/possible/vs_shortest_move": {
+      "neither": 11,
+      "gained": 28,
+      "both": 1,
+      "lost": 1
+    },
+    "all/explore/house_2/vs_direct": {
+      "lost": 2,
+      "neither": 4,
+      "both": 9
+    },
+    "all/explore/house_2/vs_previous": {
+      "neither": 6,
+      "gained": 9
+    },
+    "all/explore/house_2/vs_shortest": {
+      "neither": 6,
+      "gained": 9
+    },
+    "all/explore/house_2/vs_shortest_move": {
+      "neither": 5,
+      "gained": 8,
+      "both": 1,
+      "lost": 1
+    },
+    "known_free/track/all/vs_direct": {
+      "both": 16,
+      "neither": 34,
+      "lost": 1
+    },
+    "known_free/track/all/vs_previous": {
+      "gained": 6,
+      "neither": 35,
+      "both": 10
+    },
+    "known_free/track/all/vs_shortest": {
+      "gained": 16,
+      "neither": 35
+    },
+    "known_free/track/all/vs_shortest_move": {
+      "gained": 16,
+      "neither": 34,
+      "lost": 1
+    },
+    "known_free/track/possible/vs_direct": {
+      "both": 16,
+      "neither": 6,
+      "lost": 1
+    },
+    "known_free/track/possible/vs_previous": {
+      "gained": 6,
+      "neither": 7,
+      "both": 10
+    },
+    "known_free/track/possible/vs_shortest": {
+      "gained": 16,
+      "neither": 7
+    },
+    "known_free/track/possible/vs_shortest_move": {
+      "gained": 16,
+      "neither": 6,
+      "lost": 1
+    },
+    "known_free/track/only_bends_achieve_goal/vs_direct": {
+      "both": 14,
+      "neither": 4,
+      "lost": 1
+    },
+    "known_free/track/only_bends_achieve_goal/vs_previous": {
+      "gained": 5,
+      "neither": 5,
+      "both": 9
+    },
+    "known_free/track/only_bends_achieve_goal/vs_shortest": {
+      "gained": 14,
+      "neither": 5
+    },
+    "known_free/track/only_bends_achieve_goal/vs_shortest_move": {
+      "gained": 14,
+      "neither": 5
+    },
+    "known_free/track/house_2/vs_direct": {
+      "both": 3,
+      "neither": 12
+    },
+    "known_free/track/house_2/vs_previous": {
+      "gained": 3,
+      "neither": 12
+    },
+    "known_free/track/house_2/vs_shortest": {
+      "gained": 3,
+      "neither": 12
+    },
+    "known_free/track/house_2/vs_shortest_move": {
+      "gained": 3,
+      "neither": 12
+    },
+    "known_free/explore/all/vs_direct": {
+      "both": 29,
+      "neither": 21,
+      "lost": 1
+    },
+    "known_free/explore/all/vs_previous": {
+      "gained": 29,
+      "neither": 22
+    },
+    "known_free/explore/all/vs_shortest": {
+      "gained": 29,
+      "neither": 22
+    },
+    "known_free/explore/all/vs_shortest_move": {
+      "gained": 25,
+      "neither": 21,
+      "both": 4,
+      "lost": 1
+    },
+    "known_free/explore/possible/vs_direct": {
+      "both": 29,
+      "neither": 6,
+      "lost": 1
+    },
+    "known_free/explore/possible/vs_previous": {
+      "gained": 29,
+      "neither": 7
+    },
+    "known_free/explore/possible/vs_shortest": {
+      "gained": 29,
+      "neither": 7
+    },
+    "known_free/explore/possible/vs_shortest_move": {
+      "gained": 25,
+      "both": 4,
+      "neither": 6,
+      "lost": 1
+    },
+    "known_free/explore/house_2/vs_direct": {
+      "both": 10,
+      "neither": 4,
+      "lost": 1
+    },
+    "known_free/explore/house_2/vs_previous": {
+      "gained": 10,
+      "neither": 5
+    },
+    "known_free/explore/house_2/vs_shortest": {
+      "gained": 10,
+      "neither": 5
+    },
+    "known_free/explore/house_2/vs_shortest_move": {
+      "gained": 9,
+      "neither": 4,
+      "both": 1,
+      "lost": 1
+    },
+    "all/track/all_yaws_zero/vs_direct": {
+      "neither": 26,
+      "gained": 1,
+      "both": 13,
+      "lost": 1
+    },
+    "all/track/all_yaws_zero/vs_previous": {
+      "neither": 26,
+      "gained": 6,
+      "both": 8,
+      "lost": 1
+    },
+    "all/track/all_yaws_zero/vs_shortest": {
+      "neither": 27,
+      "gained": 14
+    },
+    "all/track/all_yaws_zero/vs_shortest_move": {
+      "neither": 27,
+      "gained": 14
+    },
+    "all/explore/all_yaws_zero/vs_direct": {
+      "neither": 17,
+      "both": 23,
+      "gained": 1
+    },
+    "all/explore/all_yaws_zero/vs_previous": {
+      "neither": 17,
+      "gained": 24
+    },
+    "all/explore/all_yaws_zero/vs_shortest": {
+      "neither": 17,
+      "gained": 24
+    },
+    "all/explore/all_yaws_zero/vs_shortest_move": {
+      "neither": 17,
+      "gained": 24
+    },
+    "known_free/track/all_yaws_zero/vs_direct": {
+      "neither": 26,
+      "both": 14,
+      "lost": 1
+    },
+    "known_free/track/all_yaws_zero/vs_previous": {
+      "neither": 27,
+      "gained": 4,
+      "both": 10
+    },
+    "known_free/track/all_yaws_zero/vs_shortest": {
+      "neither": 27,
+      "gained": 14
+    },
+    "known_free/track/all_yaws_zero/vs_shortest_move": {
+      "neither": 26,
+      "gained": 14,
+      "lost": 1
+    },
+    "known_free/explore/all_yaws_zero/vs_direct": {
+      "neither": 18,
+      "both": 23
+    },
+    "known_free/explore/all_yaws_zero/vs_previous": {
+      "neither": 18,
+      "gained": 23
+    },
+    "known_free/explore/all_yaws_zero/vs_shortest": {
+      "neither": 18,
+      "gained": 23
+    },
+    "known_free/explore/all_yaws_zero/vs_shortest_move": {
+      "neither": 18,
+      "gained": 20,
+      "both": 3
+    },
+    "known_free/explore/only_bends_achieve_goal/vs_direct": {
+      "both": 6,
+      "neither": 4
+    },
+    "known_free/explore/only_bends_achieve_goal/vs_previous": {
+      "gained": 6,
+      "neither": 4
+    },
+    "known_free/explore/only_bends_achieve_goal/vs_shortest": {
+      "gained": 6,
+      "neither": 4
+    },
+    "known_free/explore/only_bends_achieve_goal/vs_shortest_move": {
+      "gained": 6,
+      "neither": 4
+    },
+    "all/explore/only_bends_achieve_goal/vs_direct": {
+      "neither": 3,
+      "both": 6,
+      "gained": 1
+    },
+    "all/explore/only_bends_achieve_goal/vs_previous": {
+      "neither": 3,
+      "gained": 7
+    },
+    "all/explore/only_bends_achieve_goal/vs_shortest": {
+      "neither": 3,
+      "gained": 7
+    },
+    "all/explore/only_bends_achieve_goal/vs_shortest_move": {
+      "neither": 3,
+      "gained": 7
+    },
+    "all/track/house_1/vs_direct": {
+      "neither": 10,
+      "both": 7,
+      "lost": 1
+    },
+    "all/track/house_1/vs_previous": {
+      "neither": 10,
+      "gained": 2,
+      "both": 5,
+      "lost": 1
+    },
+    "all/track/house_1/vs_shortest": {
+      "neither": 11,
+      "gained": 7
+    },
+    "all/track/house_1/vs_shortest_move": {
+      "neither": 11,
+      "gained": 7
+    },
+    "all/explore/house_1/vs_direct": {
+      "neither": 7,
+      "both": 9,
+      "gained": 1,
+      "lost": 1
+    },
+    "all/explore/house_1/vs_previous": {
+      "neither": 8,
+      "gained": 10
+    },
+    "all/explore/house_1/vs_shortest": {
+      "neither": 8,
+      "gained": 10
+    },
+    "all/explore/house_1/vs_shortest_move": {
+      "neither": 8,
+      "gained": 10
+    },
+    "known_free/track/house_1/vs_direct": {
+      "neither": 9,
+      "both": 8,
+      "lost": 1
+    },
+    "known_free/track/house_1/vs_previous": {
+      "neither": 10,
+      "gained": 1,
+      "both": 7
+    },
+    "known_free/track/house_1/vs_shortest": {
+      "neither": 10,
+      "gained": 8
+    },
+    "known_free/track/house_1/vs_shortest_move": {
+      "neither": 9,
+      "gained": 8,
+      "lost": 1
+    },
+    "known_free/explore/house_1/vs_direct": {
+      "neither": 8,
+      "both": 10
+    },
+    "known_free/explore/house_1/vs_previous": {
+      "neither": 8,
+      "gained": 10
+    },
+    "known_free/explore/house_1/vs_shortest": {
+      "neither": 8,
+      "gained": 10
+    },
+    "known_free/explore/house_1/vs_shortest_move": {
+      "neither": 8,
+      "gained": 9,
+      "both": 1
+    },
+    "all/track/house_3/vs_direct": {
+      "neither": 12,
+      "both": 6
+    },
+    "all/track/house_3/vs_previous": {
+      "neither": 12,
+      "both": 3,
+      "gained": 3
+    },
+    "all/track/house_3/vs_shortest": {
+      "neither": 12,
+      "gained": 6
+    },
+    "all/track/house_3/vs_shortest_move": {
+      "neither": 12,
+      "gained": 6
+    },
+    "all/explore/house_3/vs_direct": {
+      "both": 10,
+      "neither": 8
+    },
+    "all/explore/house_3/vs_previous": {
+      "gained": 10,
+      "neither": 8
+    },
+    "all/explore/house_3/vs_shortest": {
+      "gained": 10,
+      "neither": 8
+    },
+    "all/explore/house_3/vs_shortest_move": {
+      "gained": 10,
+      "neither": 8
+    },
+    "known_free/track/house_3/vs_direct": {
+      "neither": 13,
+      "both": 5
+    },
+    "known_free/track/house_3/vs_previous": {
+      "neither": 13,
+      "both": 3,
+      "gained": 2
+    },
+    "known_free/track/house_3/vs_shortest": {
+      "neither": 13,
+      "gained": 5
+    },
+    "known_free/track/house_3/vs_shortest_move": {
+      "neither": 13,
+      "gained": 5
+    },
+    "known_free/explore/house_3/vs_direct": {
+      "both": 9,
+      "neither": 9
+    },
+    "known_free/explore/house_3/vs_previous": {
+      "gained": 9,
+      "neither": 9
+    },
+    "known_free/explore/house_3/vs_shortest": {
+      "gained": 9,
+      "neither": 9
+    },
+    "known_free/explore/house_3/vs_shortest_move": {
+      "gained": 7,
+      "neither": 9,
+      "both": 2
+    }
+  }
+}

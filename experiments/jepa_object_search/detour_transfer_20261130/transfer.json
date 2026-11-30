@@ -1,0 +1,86 @@
+{
+  "all_proposals": {
+    "old": {
+      "origins": 84,
+      "reached": 28,
+      "visible_new": 9,
+      "selected_bend": 78,
+      "mean_new_fraction": 0.0223,
+      "mean_actions": 8.595
+    },
+    "jepa": {
+      "origins": 84,
+      "reached": 51,
+      "visible_new": 22,
+      "selected_bend": 27,
+      "mean_new_fraction": 0.0774,
+      "mean_actions": 7.202
+    },
+    "direct": {
+      "origins": 84,
+      "reached": 53,
+      "visible_new": 27,
+      "selected_bend": 23,
+      "mean_new_fraction": 0.0852,
+      "mean_actions": 7.345
+    },
+    "shortest": {
+      "origins": 84,
+      "reached": 22,
+      "visible_new": 11,
+      "selected_bend": 0,
+      "mean_new_fraction": 0.0202,
+      "mean_actions": 4.929
+    },
+    "jepa_vs_old": {
+      "gained": 14,
+      "lost": 1
+    },
+    "jepa_vs_direct": {
+      "gained": 1,
+      "lost": 6
+    }
+  },
+  "observed_first_segment": {
+    "old": {
+      "origins": 32,
+      "reached": 31,
+      "visible_new": 14,
+      "selected_bend": 15,
+      "mean_new_fraction": 0.0987,
+      "mean_actions": 7.531
+    },
+    "jepa": {
+      "origins": 32,
+      "reached": 31,
+      "visible_new": 13,
+      "selected_bend": 13,
+      "mean_new_fraction": 0.1042,
+      "mean_actions": 7.5
+    },
+    "direct": {
+      "origins": 32,
+      "reached": 31,
+      "visible_new": 14,
+      "selected_bend": 14,
+      "mean_new_fraction": 0.1058,
+      "mean_actions": 7.531
+    },
+    "shortest": {
+      "origins": 32,
+      "reached": 32,
+      "visible_new": 16,
+      "selected_bend": 3,
+      "mean_new_fraction": 0.0963,
+      "mean_actions": 7.156
+    },
+    "jepa_vs_old": {
+      "gained": 0,
+      "lost": 1
+    },
+    "jepa_vs_direct": {
+      "gained": 0,
+      "lost": 1
+    }
+  }
+}

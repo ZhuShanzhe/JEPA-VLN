@@ -1,0 +1,35 @@
+{
+  "125": {
+    "raw": 7,
+    "merged": 4,
+    "too_near": 0,
+    "unreachable": 0,
+    "reachable": 4,
+    "cooldown": 4,
+    "selectable": 0,
+    "uninspected_area_m2": 2.35,
+    "recently_attempted_among_selectable": 0
+  },
+  "150": {
+    "raw": 3,
+    "merged": 2,
+    "too_near": 0,
+    "unreachable": 0,
+    "reachable": 2,
+    "cooldown": 1,
+    "selectable": 1,
+    "uninspected_area_m2": 1.53,
+    "recently_attempted_among_selectable": 1
+  },
+  "261": {
+    "raw": 5,
+    "merged": 4,
+    "too_near": 0,
+    "unreachable": 0,
+    "reachable": 4,
+    "cooldown": 1,
+    "selectable": 3,
+    "uninspected_area_m2": 6.28,
+    "recently_attempted_among_selectable": 0
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "native_panel": {
+    "totals": {
+      "episodes": 5,
+      "reports": 10,
+      "was_new": 4,
+      "source_rgb": 8,
+      "snapshot": 10
+    },
+    "reasons": {
+      "clipped_narrow_single_source_class_doubt": {
+        "flagged": 1,
+        "was_new": 1,
+        "was_fp": 0
+      }
+    },
+    "batches": 1
+  },
+  "adapted_panel": {
+    "totals": {
+      "episodes": 4,
+      "reports": 9,
+      "was_new": 6,
+      "source_rgb": 8,
+      "snapshot": 9
+    },
+    "reasons": {
+      "clipped_narrow_single_source_class_doubt": {
+        "flagged": 1,
+        "was_new": 0,
+        "was_fp": 1
+      },
+      "previous_site_changed_heading_with_ambiguous_source": {
+        "flagged": 1,
+        "was_new": 0,
+        "was_fp": 0
+      }
+    },
+    "batches": 1
+  },
+  "other_policy_archive": {
+    "totals": {
+      "episodes": 69,
+      "reports": 141,
+      "was_new": 47,
+      "source_rgb": 131,
+      "snapshot": 138
+    },
+    "reasons": {
+      "clipped_narrow_single_source_class_doubt": {
+        "flagged": 3,
+        "was_new": 0,
+        "was_fp": 3
+      }
+    },
+    "batches": 21
+  },
+  "unique_archived_results": 78
+}

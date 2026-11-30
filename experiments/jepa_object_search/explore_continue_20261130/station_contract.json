@@ -1,0 +1,4 @@
+{
+  "both_entries_use_station_only_quota": true,
+  "true_reports_with_semantic_conflict_retaining_quota": 2
+}

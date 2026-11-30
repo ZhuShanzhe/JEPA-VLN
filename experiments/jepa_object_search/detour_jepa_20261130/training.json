@@ -1,0 +1,33 @@
+{
+  "training_houses": 12,
+  "training_groups": 257,
+  "routes_per_group": 71,
+  "training_routes": 18247,
+  "no_rendered_target_in_start_panorama": 206,
+  "budget": 28,
+  "epoch_count": 38,
+  "seed": 301197,
+  "train_supervision": {
+    "traversed_to_end": 4945,
+    "first_ten_px": 3935,
+    "clear369px": 960,
+    "novel_surface": 3029,
+    "blocked": 13302,
+    "reachable_no_target": 3057,
+    "bent_reachable_without_new_surface": 1119,
+    "bent_reachable_with_new_surface": 1308,
+    "target_outside_panorama_bent_reaches_clear": 410
+  },
+  "arms": {
+    "detour": {
+      "first_loss": 3.6486822583458642,
+      "last_loss": 1.4558168216185137,
+      "checkpoint_sha256": "66f25b97ba5b9730d26c44437a7742c8f32a2db1250b9affec38f36224067632"
+    },
+    "direct": {
+      "first_loss": 3.1461996165188877,
+      "last_loss": 1.1369745352051475,
+      "checkpoint_sha256": "2365fdeefddba60514d91084c0f5ec1e88581b2b4610a3f3ab46d4bba7e140d1"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "old": {
+    "origins": 84,
+    "arrived": 0,
+    "arrived_new": 0,
+    "charged": 210,
+    "reasons": {
+      "replan_without_clear_prefix": 84
+    }
+  },
+  "jepa": {
+    "origins": 84,
+    "arrived": 0,
+    "arrived_new": 0,
+    "charged": 173,
+    "reasons": {
+      "replan_without_clear_prefix": 84
+    }
+  },
+  "direct": {
+    "origins": 84,
+    "arrived": 0,
+    "arrived_new": 0,
+    "charged": 170,
+    "reasons": {
+      "replan_without_clear_prefix": 84
+    }
+  },
+  "shortest": {
+    "origins": 84,
+    "arrived": 0,
+    "arrived_new": 0,
+    "charged": 143,
+    "reasons": {
+      "replan_without_clear_prefix": 84
+    }
+  }
+}

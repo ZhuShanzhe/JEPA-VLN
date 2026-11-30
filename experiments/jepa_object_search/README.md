@@ -1,5 +1,9 @@
 # 多实例寻物中的前沿选择
 
+[HSSD 绕行头训练及留出结果](detour_jepa_20261130/README.md) · [HM3D 跨域路线检验](detour_transfer_20261130/README.md) · [继续探索的执行与限制](explore_continue_20261130/README.md) · [上报证据与重复实例检查](report_evidence_20261130/README.md)
+
+新 JEPA 绕行头作为可选组件。113 个留出回合的上报复核支持将原地重复列为复查候选，语义分歧直接拦截会损失正确上报。续搜的局部运动测试中仍未看到第三面镜子。
+
 [探索路径、遮挡与视角覆盖](explore_camera_audit_20261130/README.md) · [时钟与镜子选路](clock_mirror_choice_20261130/README.md) · [画作可见性](painting_visibility_20261130/README.md) · [可选相机覆盖控制](explore_camera_20261130/README.md)
 
 [四例剩余缺口与灯具截断诊断](most_remaining_20261130/README.md) · [镜子观察位与可见性](most_resume_analysis_20261130/README.md)

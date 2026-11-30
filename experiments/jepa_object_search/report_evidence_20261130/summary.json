@@ -1,0 +1,97 @@
+{
+  "native_panel": {
+    "totals": {
+      "episodes": 5,
+      "with_reports": 4,
+      "original_unique": 5,
+      "reports": 10,
+      "reports_with_source_rgb": 8,
+      "reports_with_complete_vision": 8,
+      "reports_with_semantics": 8
+    },
+    "reasons": {
+      "clear_or_unknown": {
+        "reports": 10,
+        "new_instance_opportunities": 4,
+        "no_new_opportunities": 6,
+        "evaluator_fp_events": 5
+      }
+    },
+    "censor_only_at_original_sites": {
+      "all_signals_unique_lost": 0,
+      "all_signals_quota_lost": 0,
+      "duplicate_only_unique_lost": 0,
+      "duplicate_only_quota_lost": 0,
+      "station_only_unique_lost": 0,
+      "station_only_quota_lost": 0
+    }
+  },
+  "adapted_panel": {
+    "totals": {
+      "episodes": 4,
+      "with_reports": 4,
+      "original_unique": 8,
+      "reports": 9,
+      "reports_with_source_rgb": 8,
+      "reports_with_complete_vision": 8,
+      "reports_with_semantics": 8
+    },
+    "reasons": {
+      "clear_or_unknown": {
+        "reports": 9,
+        "new_instance_opportunities": 6,
+        "no_new_opportunities": 3,
+        "evaluator_fp_events": 1
+      }
+    },
+    "censor_only_at_original_sites": {
+      "all_signals_unique_lost": 0,
+      "all_signals_quota_lost": 0,
+      "duplicate_only_unique_lost": 0,
+      "duplicate_only_quota_lost": 0,
+      "station_only_unique_lost": 0,
+      "station_only_quota_lost": 0
+    }
+  },
+  "native_holdout": {
+    "totals": {
+      "episodes": 113,
+      "with_reports": 89,
+      "original_unique": 192,
+      "reports": 200,
+      "reports_with_source_rgb": 178,
+      "reports_with_complete_vision": 178,
+      "reports_with_semantics": 163
+    },
+    "reasons": {
+      "clear_or_unknown": {
+        "reports": 187,
+        "new_instance_opportunities": 89,
+        "no_new_opportunities": 98,
+        "evaluator_fp_events": 83
+      },
+      "unchanged_report_site": {
+        "reports": 7,
+        "new_instance_opportunities": 0,
+        "no_new_opportunities": 7,
+        "evaluator_fp_events": 6
+      },
+      "source_crop_class_conflict": {
+        "reports": 6,
+        "new_instance_opportunities": 2,
+        "no_new_opportunities": 4,
+        "evaluator_fp_events": 4
+      }
+    },
+    "censor_only_at_original_sites": {
+      "all_signals_unique_lost": 0,
+      "all_signals_quota_lost": 0,
+      "duplicate_only_unique_lost": 0,
+      "duplicate_only_quota_lost": 0,
+      "station_only_unique_lost": 0,
+      "station_only_quota_lost": 0
+    }
+  },
+  "scanned_receipts": 122,
+  "excluded_other_protocol_or_mode": 0
+}

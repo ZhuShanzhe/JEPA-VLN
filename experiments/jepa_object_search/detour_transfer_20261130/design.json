@@ -1,0 +1,13 @@
+{
+  "rooms": 6,
+  "origins_per_room": 14,
+  "candidates_per_origin": 13,
+  "scene_selection": "sha256 order, seed transfer-no-cue-v1, excluding historical five MOST tasks",
+  "source_condition": "First 14 seeded navigable origins with median current central depth between 0.45 and 2.8 metres; no future views used for selection.",
+  "camera": "192-square RGB + aligned simulator metric depth, 90 degree horizontal FOV, level at 1.31m. This is a cross-domain local experiment, not the native MOST RGB-only benchmark.",
+  "primary_metric": "Selected route reaches its endpoint and at least 5% of sampled terminal surfaces were physically occluded from the source panoramic depth. The diagnostic panorama is not provided to the actor.",
+  "secondary": "Endpoint reached; mean disoccluded fraction with zero for an unfinished route; pairs gained and lost relative to previous JEPA; mean actually charged actions.",
+  "budget": "Each plan up to 12 primitives, same 13 candidates at each origin for all scorers. Each physical collision ends the branch.",
+  "maps": "Current observed map only. Compare all as proposal diagnostic and separately the same candidates with a measured free initial prefix and no measured obstacle along the full centreline. No eligible candidate is counted separately.",
+  "enable_condition": "Do not substitute the new model by default if more previous task opportunities are lost than gained, or if increased novelty is achieved with worse safe arrival. Report separate in-domain and cross-domain results. No threshold tuning on these rooms."
+}

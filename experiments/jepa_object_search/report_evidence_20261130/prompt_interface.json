@@ -1,0 +1,10 @@
+{
+  "original_claims_sent": 1,
+  "quota_after_weak_signal": {
+    "confirmed": 1,
+    "pending": 0
+  },
+  "native_prompt_contains_advisory": true,
+  "separate_next_decisions_prompted": 1,
+  "lifetime_cap_in_actions": 32
+}

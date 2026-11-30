@@ -1,0 +1,31 @@
+{
+  "native": {
+    "NativeStationEvidenceAgent": {
+      "replays": 5,
+      "emissions": 10,
+      "report_actions": 10,
+      "requests_for_independent_evidence": 0
+    },
+    "NativeIndependentReviewAgent": {
+      "replays": 5,
+      "emissions": 10,
+      "report_actions": 10,
+      "requests_for_independent_evidence": 1
+    }
+  },
+  "adapted": {
+    "NativeStationEvidenceAgent": {
+      "replays": 4,
+      "emissions": 9,
+      "report_actions": 9,
+      "requests_for_independent_evidence": 0
+    },
+    "NativeIndependentReviewAgent": {
+      "replays": 4,
+      "emissions": 9,
+      "report_actions": 9,
+      "requests_for_independent_evidence": 2
+    }
+  },
+  "one_turn_bounded": true
+}

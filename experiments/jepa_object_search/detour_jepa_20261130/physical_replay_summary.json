@@ -1,0 +1,14 @@
+{
+  "groups": 51,
+  "fresh_simulators": 3,
+  "routes": 3621,
+  "exact": {
+    "reach": 3621,
+    "first": 3621,
+    "clear": 3621,
+    "new_region": 3621,
+    "cost": 3621,
+    "peak_pixels_exact": 3621,
+    "surface_gain_exact": 3621
+  }
+}
