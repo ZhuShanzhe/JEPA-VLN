@@ -1,0 +1,21 @@
+{
+  "by_arm": {
+    "native": {
+      "cases": 4,
+      "requests": 10,
+      "official_report": 9,
+      "review": 1
+    },
+    "adapted": {
+      "cases": 4,
+      "requests": 9,
+      "official_report": 7,
+      "review": 2
+    }
+  },
+  "clock_charged_review_actions": 6,
+  "exploration_resumed_after_cap": true,
+  "attested_geometry_hook_calls": 6,
+  "original_ledger_after_six_unresolved_views": 0,
+  "paid_calls": 0
+}

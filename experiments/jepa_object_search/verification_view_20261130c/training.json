@@ -1,0 +1,139 @@
+{
+  "seed": 60419,
+  "epochs": 48,
+  "train_houses": 12,
+  "train_starts": 243,
+  "train_branches": 19197,
+  "observations_with_both_teachers": 3548,
+  "success_targets": [
+    4395,
+    1573,
+    1980,
+    1109
+  ],
+  "per_house": [
+    [
+      19,
+      1501
+    ],
+    [
+      22,
+      1738
+    ],
+    [
+      21,
+      1659
+    ],
+    [
+      22,
+      1738
+    ],
+    [
+      23,
+      1817
+    ],
+    [
+      18,
+      1422
+    ],
+    [
+      19,
+      1501
+    ],
+    [
+      21,
+      1659
+    ],
+    [
+      21,
+      1659
+    ],
+    [
+      16,
+      1264
+    ],
+    [
+      23,
+      1817
+    ],
+    [
+      18,
+      1422
+    ]
+  ],
+  "thresholds": {
+    "clear_pixels": 369,
+    "image_width": 192,
+    "image_height": 192,
+    "near_optical_depth_m": 2,
+    "initial_min_pixels": 38,
+    "initial_max_pixels": 368,
+    "max_actions": 24
+  },
+  "training_data_sha256": [
+    "a423e0a8efdbbecf82f006b074133560d2020fc544842ac72e4471a0023de1c4",
+    "97019699ab5f6e2491cbf3abc6348cf58f56cab048406eb212287874a41741db",
+    "2450dba460d13bdbf4f2814a632e1f178c82e2ee56464890ddabc9365a18bcfc",
+    "b344ae53b4e197fb1e5c3e9aee503f740fec01f0e2da2267c05a2880e54cade0",
+    "0488dd8770c65d2a972bab0ab6aff5c6b2a347c783ee08acb088975f6a54e169",
+    "3e5d4bded83450fd307c70df3cfc5d074f9b56a1fba536f06984e625acba9e58",
+    "e11bceace1cadcc2e1a6527db8b0f6426e5a798f14fe361c45858a79fc69e6c5",
+    "126f4185a085c3fa51d9f2530a7f134861d3fbfdd30c93c37832eff07b97f16b",
+    "aafbdf937071ac4460ed45d658cee3247cc212435929300d7cd43a1a50c31320",
+    "8d34fc91915e4fb04b6337474fe1ea04d5f338985d10a960e4ac398425ce0f2e",
+    "11347677c31c65d570ad7d7672de4b0352cd1da3bf0ce81995bd12c979b68c01",
+    "6829c7e24332b6899d4bc0146feb4eea1a2a9160016d29bd6a1a5656be49ffaf"
+  ],
+  "arms": {
+    "verification": {
+      "sha256": "1225271c0c78b3ee9ea0ac1880fdda846e184ee0ba36c1c2eb24d67c9b630b5c",
+      "training_losses": [
+        [
+          1.0251,
+          0.35792,
+          0.41243
+        ],
+        [
+          0.24884,
+          0.03082,
+          0.32902
+        ],
+        [
+          0.16805,
+          0.01482,
+          0.30392
+        ],
+        [
+          0.13923,
+          0.00991,
+          0.29016
+        ]
+      ]
+    },
+    "direct": {
+      "sha256": "c15935a1533bb19dd4dffbeeefdefd30c58e00c7e96cbe9304f67215b09cffc4",
+      "training_losses": [
+        [
+          1.0096,
+          0.34662,
+          0.43063
+        ],
+        [
+          0.23052,
+          0.02807,
+          0.70165
+        ],
+        [
+          0.15848,
+          0.0139,
+          0.76019
+        ],
+        [
+          0.11941,
+          0.00793,
+          0.77706
+        ]
+      ]
+    }
+  }
+}

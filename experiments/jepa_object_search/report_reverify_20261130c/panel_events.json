@@ -1,0 +1,14 @@
+{
+  "native_panel": {
+    "allowed_new": 4,
+    "held_official_fp": 1,
+    "allowed_official_fp": 4,
+    "allowed_no_new": 1
+  },
+  "adapted_panel": {
+    "held_official_fp": 1,
+    "allowed_new": 6,
+    "held_no_new": 1,
+    "allowed_no_new": 1
+  }
+}

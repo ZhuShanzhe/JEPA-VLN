@@ -1,5 +1,9 @@
 # 多实例寻物中的前沿选择
 
+[上报前复核](report_reverify_20261130c/README.md) · [门洞记忆与探索](opening_memory_20261130c/README.md) · [HSSD 复看视角训练](verification_view_20261130c/README.md) · [HM3D 复看位迁移及执行](verify_pose_transfer_20261130c/README.md)
+
+本轮新增可选的上报复核、门洞记忆和复看视角策略。原版 MOST-Nav 上报和结束流程保留独立入口。HSSD 的复看位训练、HM3D 中的动作执行和历史上报重放各有独立指标。
+
 [HSSD 候选排序与单位动作收益](detour_efficiency_20261130b/README.md) · [HM3D 候选排序迁移](route_ranking_transfer_20261130b/README.md) · [镜子分叉与可见区域](mirror_branch_20261130b/README.md) · [原版 MOST-Nav 上报与结束接口](report_rollback_20261130/README.md)
 
 当前入口使用原生 MOST-Nav 的实例登记、上报、配额和结束判定，已通过兼容入口核对。新绕行头仍作为可选评分器。

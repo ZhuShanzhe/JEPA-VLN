@@ -1,0 +1,18 @@
+{
+  "packets": 7,
+  "movement_suggestions": 4,
+  "no_action": 3,
+  "report_actions": 0,
+  "repeated_calls_stable": true,
+  "pose_source": "controlled Habitat sensor packets",
+  "class_layers": [
+    "OpeningAndVerificationAgent",
+    "OpeningMemoryMixin",
+    "VerificationViewMixin",
+    "ReverifiedSearchAgent",
+    "ReportReverifyMixin",
+    "ContinuedSearchAgent",
+    "SubquotaExploreMixin",
+    "ContinueSearchMixin"
+  ]
+}

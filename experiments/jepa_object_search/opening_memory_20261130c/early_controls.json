@@ -1,0 +1,15 @@
+{
+  "sampled_cases": 4,
+  "nonempty_cases": 4,
+  "frames": 60,
+  "frames_with_door_annotation": 48,
+  "accepted_rgb_boxes": 58,
+  "boxes_matching_door_mask": 44,
+  "frames_with_matched_box": 30,
+  "no_annotated_door_with_memory_box": 7,
+  "other_three_cases": {
+    "frames": 45,
+    "frames_with_door_annotation": 35,
+    "no_annotated_door_with_memory_box": 5
+  }
+}

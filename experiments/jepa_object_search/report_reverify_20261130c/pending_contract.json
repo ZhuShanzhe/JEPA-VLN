@@ -1,0 +1,13 @@
+{
+  "controlled_detector_release_actions": [
+    2,
+    2,
+    3,
+    6
+  ],
+  "emitted_official_claims": 1,
+  "unavailable_kept_pending": true,
+  "translation_discarded_previous_bearing": true,
+  "changed_box_same_keyframe_did_not_reopen": true,
+  "paid_calls": 0
+}

@@ -1,0 +1,9 @@
+{
+  "repeated_build_same_ids": true,
+  "all_new_ids_in_frontier_actions_and_branches": true,
+  "repeated_same_camera_only": 0,
+  "options_after_ttl": 0,
+  "options_after_reset": 0,
+  "one_step_left": 0,
+  "uniform_image_rejected": true
+}

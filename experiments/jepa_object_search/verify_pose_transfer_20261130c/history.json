@@ -1,0 +1,82 @@
+{
+  "jepa": {
+    "starts": 56,
+    "completed": 37,
+    "actions": 195,
+    "any_joint_observation": 23,
+    "any_joint_369": 16,
+    "withheld": 8,
+    "bumped": 6,
+    "no_candidate": 5
+  },
+  "direct": {
+    "starts": 56,
+    "completed": 36,
+    "actions": 192,
+    "any_joint_observation": 26,
+    "any_joint_369": 14,
+    "withheld": 8,
+    "bumped": 7,
+    "no_candidate": 5
+  },
+  "shortest": {
+    "starts": 56,
+    "completed": 36,
+    "actions": 87,
+    "any_joint_observation": 16,
+    "any_joint_369": 5,
+    "withheld": 8,
+    "bumped": 7,
+    "no_candidate": 5
+  },
+  "old": {
+    "starts": 56,
+    "completed": 35,
+    "actions": 216,
+    "any_joint_observation": 26,
+    "any_joint_369": 16,
+    "withheld": 6,
+    "bumped": 10,
+    "no_candidate": 5
+  },
+  "foot_jepa": {
+    "starts": 56,
+    "completed": 37,
+    "actions": 195,
+    "any_joint_observation": 23,
+    "any_joint_369": 16,
+    "withheld": 8,
+    "bumped": 6,
+    "no_candidate": 5
+  },
+  "foot_direct": {
+    "starts": 56,
+    "completed": 36,
+    "actions": 192,
+    "any_joint_observation": 26,
+    "any_joint_369": 14,
+    "withheld": 8,
+    "bumped": 7,
+    "no_candidate": 5
+  },
+  "foot_shortest": {
+    "starts": 56,
+    "completed": 36,
+    "actions": 87,
+    "any_joint_observation": 16,
+    "any_joint_369": 5,
+    "withheld": 8,
+    "bumped": 7,
+    "no_candidate": 5
+  },
+  "foot_old": {
+    "starts": 56,
+    "completed": 35,
+    "actions": 216,
+    "any_joint_observation": 26,
+    "any_joint_369": 16,
+    "withheld": 6,
+    "bumped": 10,
+    "no_candidate": 5
+  }
+}

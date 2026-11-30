@@ -1,0 +1,10 @@
+{
+  "observation_sites": 4,
+  "total_views": 48,
+  "confirmed_sites": 1,
+  "unconfirmed_sites": 3,
+  "confirmed_at_or_before_six_turns": 0,
+  "first_confirmation_turns": [
+    11
+  ]
+}

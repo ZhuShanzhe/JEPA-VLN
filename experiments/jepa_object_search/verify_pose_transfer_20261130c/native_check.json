@@ -1,0 +1,9 @@
+{
+  "real_pair": {
+    "reason": "no_admitted_observation_pose"
+  },
+  "budget_zero": {
+    "reason": "no_admitted_observation_pose"
+  },
+  "paid_calls": 0
+}

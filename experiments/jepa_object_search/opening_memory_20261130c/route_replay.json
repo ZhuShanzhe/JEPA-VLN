@@ -1,0 +1,34 @@
+{
+  "archived_native_rows": 1,
+  "reconstructed_native_rows": 1,
+  "additional_rows": 2,
+  "memory_keys": 12,
+  "semantics_to_policy": false,
+  "candidate_replays": [
+    {
+      "actions": 12,
+      "motion_m": 0.25,
+      "stop": "arrived",
+      "peak_missing_mirror_pixels": 0,
+      "visible_distance_before": 3.947,
+      "visible_distance_after": 3.697,
+      "visible_distance_native_at_equal_actions": 4.104,
+      "report_view_distance_before": 5.169,
+      "report_view_distance_after": 4.919,
+      "report_view_distance_native_at_equal_actions": 5.338
+    },
+    {
+      "actions": 9,
+      "motion_m": 0.463,
+      "stop": "arrived",
+      "peak_missing_mirror_pixels": 0,
+      "visible_distance_before": 3.947,
+      "visible_distance_after": 3.484,
+      "visible_distance_native_at_equal_actions": 3.606,
+      "report_view_distance_before": 5.169,
+      "report_view_distance_after": 4.708,
+      "report_view_distance_native_at_equal_actions": 4.835
+    }
+  ],
+  "new_high_level_call": false
+}

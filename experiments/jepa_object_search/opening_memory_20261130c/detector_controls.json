@@ -1,0 +1,20 @@
+{
+  "sampled_cases": 4,
+  "nonempty_cases": 3,
+  "frames": 43,
+  "frames_with_door_annotation": 39,
+  "accepted_rgb_boxes": 26,
+  "boxes_matching_door_mask": 16,
+  "frames_with_matched_box": 14,
+  "no_annotated_door_with_memory_box": 4,
+  "target_opening_attested_window": {
+    "measurements": 4,
+    "at_least_90_percent_visible_door_covered": 2,
+    "zero_visible_door_covered": 2
+  },
+  "other_three_cases": {
+    "frames": 28,
+    "frames_with_door_annotation": 28,
+    "no_annotated_door_with_memory_box": 0
+  }
+}

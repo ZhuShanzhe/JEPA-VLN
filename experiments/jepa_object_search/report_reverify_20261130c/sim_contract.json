@@ -1,0 +1,43 @@
+{
+  "paid_calls": 0,
+  "scope": "Live simulator RGB/physical actions after replaying archived prefix. Native report-site memories and upper decisions restored.",
+  "native_clock": {
+    "report_count": 1,
+    "pending": false,
+    "initial_position_error_m": 0.0,
+    "displacement_during_review_m": 0.0,
+    "rgb_shape": [
+      1280,
+      1280,
+      3
+    ],
+    "physical_review_actions": 0,
+    "prior_report_count": 0
+  },
+  "adapted_clock": {
+    "report_count": 0,
+    "pending": true,
+    "initial_position_error_m": 0.0,
+    "displacement_during_review_m": 0.0,
+    "rgb_shape": [
+      1280,
+      1280,
+      3
+    ],
+    "physical_review_actions": 6,
+    "prior_report_count": 0
+  },
+  "adapted_mirror": {
+    "report_count": 2,
+    "pending": true,
+    "initial_position_error_m": 0.0,
+    "displacement_during_review_m": 0.0,
+    "rgb_shape": [
+      1280,
+      1280,
+      3
+    ],
+    "physical_review_actions": 6,
+    "prior_report_count": 2
+  }
+}

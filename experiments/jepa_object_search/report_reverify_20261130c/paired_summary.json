@@ -1,0 +1,146 @@
+{
+  "native_panel": {
+    "totals": {
+      "episodes": 5,
+      "reported_opportunities": 10,
+      "current_rgb": 10,
+      "supported_single_category": 5,
+      "missing_or_unavailable": 0,
+      "credited_new_opportunities": 4,
+      "official_fp": 5
+    },
+    "methods": {
+      "visual_only": {
+        "unique_lost_if_never_reconfirmed": 0,
+        "quota_completions_lost_if_never_reconfirmed": 0
+      },
+      "shadow": {
+        "held": 1,
+        "originally_new": 0,
+        "originally_no_new": 1,
+        "originally_official_fp": 1,
+        "unique_lost_if_never_reconfirmed": 0,
+        "quota_completions_lost_if_never_reconfirmed": 0
+      },
+      "sequential": {
+        "held": 1,
+        "originally_new": 0,
+        "originally_no_new": 1,
+        "originally_official_fp": 1,
+        "unique_lost_if_never_reconfirmed": 0,
+        "quota_completions_lost_if_never_reconfirmed": 0
+      }
+    }
+  },
+  "native_113_reused": {
+    "totals": {
+      "episodes": 113,
+      "reported_opportunities": 200,
+      "current_rgb": 200,
+      "supported_single_category": 94,
+      "missing_or_unavailable": 1,
+      "credited_new_opportunities": 91,
+      "official_fp": 93
+    },
+    "methods": {
+      "visual_only": {
+        "unique_lost_if_never_reconfirmed": 0,
+        "quota_completions_lost_if_never_reconfirmed": 0,
+        "held": 1,
+        "originally_new": 0,
+        "originally_no_new": 1,
+        "originally_official_fp": 1
+      },
+      "shadow": {
+        "unique_lost_if_never_reconfirmed": 0,
+        "quota_completions_lost_if_never_reconfirmed": 0,
+        "held": 11,
+        "originally_new": 0,
+        "originally_no_new": 11,
+        "originally_official_fp": 8
+      },
+      "sequential": {
+        "unique_lost_if_never_reconfirmed": 0,
+        "quota_completions_lost_if_never_reconfirmed": 0,
+        "held": 10,
+        "originally_new": 0,
+        "originally_no_new": 10,
+        "originally_official_fp": 7
+      }
+    }
+  },
+  "adapted_panel": {
+    "totals": {
+      "episodes": 4,
+      "reported_opportunities": 9,
+      "current_rgb": 9,
+      "supported_single_category": 5,
+      "missing_or_unavailable": 0,
+      "credited_new_opportunities": 6,
+      "official_fp": 1
+    },
+    "methods": {
+      "visual_only": {
+        "held": 1,
+        "originally_new": 0,
+        "originally_no_new": 1,
+        "originally_official_fp": 1,
+        "unique_lost_if_never_reconfirmed": 0,
+        "quota_completions_lost_if_never_reconfirmed": 0
+      },
+      "shadow": {
+        "held": 2,
+        "originally_new": 0,
+        "originally_no_new": 2,
+        "originally_official_fp": 1,
+        "unique_lost_if_never_reconfirmed": 0,
+        "quota_completions_lost_if_never_reconfirmed": 0
+      },
+      "sequential": {
+        "held": 2,
+        "originally_new": 0,
+        "originally_no_new": 2,
+        "originally_official_fp": 1,
+        "unique_lost_if_never_reconfirmed": 0,
+        "quota_completions_lost_if_never_reconfirmed": 0
+      }
+    }
+  },
+  "other_archives_reused": {
+    "totals": {
+      "episodes": 69,
+      "reported_opportunities": 141,
+      "current_rgb": 138,
+      "supported_single_category": 86,
+      "missing_or_unavailable": 0,
+      "credited_new_opportunities": 47,
+      "official_fp": 85
+    },
+    "methods": {
+      "visual_only": {
+        "unique_lost_if_never_reconfirmed": 0,
+        "quota_completions_lost_if_never_reconfirmed": 0,
+        "held": 1,
+        "originally_new": 0,
+        "originally_no_new": 1,
+        "originally_official_fp": 1
+      },
+      "shadow": {
+        "unique_lost_if_never_reconfirmed": 0,
+        "quota_completions_lost_if_never_reconfirmed": 0,
+        "held": 8,
+        "originally_new": 0,
+        "originally_no_new": 8,
+        "originally_official_fp": 8
+      },
+      "sequential": {
+        "unique_lost_if_never_reconfirmed": 0,
+        "quota_completions_lost_if_never_reconfirmed": 0,
+        "held": 8,
+        "originally_new": 0,
+        "originally_no_new": 8,
+        "originally_official_fp": 8
+      }
+    }
+  }
+}

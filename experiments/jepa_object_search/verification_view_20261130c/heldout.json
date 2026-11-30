@@ -1,0 +1,197 @@
+{
+  "heldout_houses": 3,
+  "heldout_groups": 156,
+  "heldout_distinct_instance_keys": 152,
+  "heldout_candidate_routes": 12324,
+  "groups_with_joint_candidate": 91,
+  "requires_translation": 70,
+  "same_class_alternative_clear_target_small_branches": 775,
+  "verification_primary_choice_on_witnessed_groups": {
+    "reach": 76,
+    "clear": 61,
+    "near": 66,
+    "joint": 58,
+    "miss_collision": 15,
+    "reach_clear_far": 3,
+    "reach_small_or_invisible": 15,
+    "same_class_other_clear_target_small": 7,
+    "top3_any": 73,
+    "top5_any": 81,
+    "motions_charged": 712,
+    "motions_planned": 781,
+    "turn_only": 7
+  },
+  "verification_primary_choice_on_no_witness_groups": {
+    "reach": 31,
+    "clear": 8,
+    "near": 9,
+    "joint": 0,
+    "miss_collision": 34,
+    "reach_clear_far": 8,
+    "reach_small_or_invisible": 23,
+    "same_class_other_clear_target_small": 12,
+    "top3_any": 0,
+    "top5_any": 0,
+    "motions_charged": 269,
+    "motions_planned": 492,
+    "turn_only": 13
+  },
+  "scores": {
+    "verification": {
+      "reach": 107,
+      "clear": 69,
+      "near": 75,
+      "joint": 58,
+      "miss_collision": 49,
+      "reach_clear_far": 11,
+      "reach_small_or_invisible": 38,
+      "same_class_other_clear_target_small": 19,
+      "top3_any": 73,
+      "top5_any": 81,
+      "motions_charged": 981,
+      "motions_planned": 1273,
+      "turn_only": 20
+    },
+    "direct": {
+      "reach": 96,
+      "clear": 59,
+      "near": 70,
+      "joint": 50,
+      "miss_collision": 60,
+      "reach_clear_far": 9,
+      "reach_small_or_invisible": 37,
+      "same_class_other_clear_target_small": 16,
+      "top3_any": 71,
+      "top5_any": 80,
+      "motions_charged": 969,
+      "motions_planned": 1311,
+      "turn_only": 14
+    },
+    "previous_detour": {
+      "reach": 100,
+      "clear": 57,
+      "near": 71,
+      "joint": 51,
+      "miss_collision": 56,
+      "reach_clear_far": 6,
+      "reach_small_or_invisible": 43,
+      "same_class_other_clear_target_small": 20,
+      "top3_any": 71,
+      "top5_any": 77,
+      "motions_charged": 1274,
+      "motions_planned": 1703,
+      "turn_only": 16
+    },
+    "earlier_joint": {
+      "reach": 107,
+      "clear": 56,
+      "near": 69,
+      "joint": 44,
+      "miss_collision": 49,
+      "reach_clear_far": 12,
+      "reach_small_or_invisible": 51,
+      "same_class_other_clear_target_small": 21,
+      "top3_any": 74,
+      "top5_any": 81,
+      "motions_charged": 861,
+      "motions_planned": 1098,
+      "turn_only": 24
+    },
+    "shortest": {
+      "reach": 156,
+      "clear": 31,
+      "near": 54,
+      "joint": 15,
+      "miss_collision": 0,
+      "reach_clear_far": 16,
+      "reach_small_or_invisible": 125,
+      "same_class_other_clear_target_small": 53,
+      "top3_any": 21,
+      "top5_any": 27,
+      "motions_charged": 156,
+      "motions_planned": 156,
+      "turn_only": 156
+    }
+  },
+  "paired_against_verification": {
+    "direct": {
+      "both": 41,
+      "left_only": 17,
+      "right_only": 9,
+      "neither": 89
+    },
+    "previous_detour": {
+      "both": 38,
+      "left_only": 20,
+      "right_only": 13,
+      "neither": 85
+    },
+    "earlier_joint": {
+      "both": 31,
+      "left_only": 27,
+      "right_only": 13,
+      "neither": 85
+    },
+    "shortest": {
+      "both": 13,
+      "left_only": 45,
+      "right_only": 2,
+      "neither": 96
+    }
+  },
+  "per_house": [
+    {
+      "house": 1,
+      "groups": 48,
+      "possible": 25,
+      "hits": {
+        "verification": 11,
+        "direct": 15,
+        "previous_detour": 12,
+        "earlier_joint": 11,
+        "shortest": 2
+      }
+    },
+    {
+      "house": 2,
+      "groups": 56,
+      "possible": 33,
+      "hits": {
+        "verification": 26,
+        "direct": 19,
+        "previous_detour": 21,
+        "earlier_joint": 16,
+        "shortest": 6
+      }
+    },
+    {
+      "house": 3,
+      "groups": 52,
+      "possible": 33,
+      "hits": {
+        "verification": 21,
+        "direct": 16,
+        "previous_detour": 18,
+        "earlier_joint": 17,
+        "shortest": 7
+      }
+    }
+  ],
+  "standardized_visual_prediction_mse": {
+    "verification": {
+      "target": 0.9131,
+      "context": 0.9841,
+      "visible_endpoints": 2305
+    },
+    "direct": {
+      "target": 2.4164,
+      "context": 2.1469,
+      "visible_endpoints": 2305
+    },
+    "train_mean": {
+      "target": 0.9703,
+      "context": 0.9917,
+      "visible_endpoints": 2305
+    }
+  }
+}
