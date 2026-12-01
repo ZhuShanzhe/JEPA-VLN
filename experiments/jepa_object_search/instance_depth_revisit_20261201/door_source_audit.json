@@ -1,0 +1,20 @@
+{
+  "registered_sources": 1,
+  "rgb_verified_source_views": [
+    {
+      "source_step": 131,
+      "box_has_task_instance": false,
+      "peak_task_instance_fraction": 0.0,
+      "pick_is_task_instance": false,
+      "same_category_count": 0
+    }
+  ],
+  "independent_detector_at_breakpoint": [
+    {
+      "confidence": 0.606,
+      "box_has_task_instance": true,
+      "peak_task_instance_fraction": 0.115269,
+      "same_category_count": 2
+    }
+  ]
+}
