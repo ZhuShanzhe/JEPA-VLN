@@ -1,0 +1,131 @@
+{
+  "paired": 2,
+  "results": [
+    {
+      "task": "early_clock",
+      "first_action": 20,
+      "budget": 12,
+      "matched_restoration": true,
+      "comparison_control": "archived",
+      "previous": {
+        "actions": 12,
+        "first_joint": 2,
+        "joint_steps": 4,
+        "visible_steps": 4,
+        "near_steps": 12,
+        "new_instances": 0,
+        "new_with_pixel_evidence": 0,
+        "report_actions": 0,
+        "out_of_range": 0,
+        "actual_upper_decisions": 0,
+        "verified_provider_calls": 21,
+        "executed_revisit_actions": {
+          "route_worker": 1
+        },
+        "revisit_blocked": {
+          "current_pose/current_frame_not_mapped_or_localized": 1
+        },
+        "report_contradictions": 0,
+        "unregistered_hints": 0
+      },
+      "unmatched_restorations": {},
+      "repaired": {
+        "actions": 12,
+        "first_joint": 2,
+        "joint_steps": 7,
+        "visible_steps": 7,
+        "near_steps": 12,
+        "new_instances": 0,
+        "new_with_pixel_evidence": 0,
+        "report_actions": 0,
+        "out_of_range": 0,
+        "actual_upper_decisions": 0,
+        "verified_provider_calls": 26,
+        "executed_revisit_actions": {
+          "route_worker": 5
+        },
+        "revisit_blocked": {
+          "route_worker/observation_pose_reached": 1
+        },
+        "report_contradictions": 0,
+        "unregistered_hints": 0
+      },
+      "recovery_events": {
+        "localization_retry": 4,
+        "localization_recovered": 4,
+        "waypoint_invalidated": 3,
+        "waypoint_resumed": 1,
+        "inspection_deferred": 1
+      },
+      "successful_recovery_methods": {
+        "fresh_aligned_keyframe": 4
+      },
+      "reached_selected_observation_pose": 1
+    },
+    {
+      "task": "door_cue",
+      "first_action": 164,
+      "budget": 18,
+      "matched_restoration": true,
+      "comparison_control": "reconstructed_control",
+      "previous": {
+        "actions": 18,
+        "first_joint": null,
+        "joint_steps": 0,
+        "visible_steps": 6,
+        "near_steps": 0,
+        "new_instances": 0,
+        "new_with_pixel_evidence": 0,
+        "report_actions": 0,
+        "out_of_range": 0,
+        "actual_upper_decisions": 0,
+        "verified_provider_calls": 53,
+        "executed_revisit_actions": {},
+        "revisit_blocked": {
+          "current_pose/rgb_pointmap_mismatch": 1
+        },
+        "report_contradictions": 0,
+        "unregistered_hints": 0
+      },
+      "unmatched_restorations": {
+        "archived": [
+          "mapped_observations",
+          "instance_ids",
+          "source_match_sha"
+        ]
+      },
+      "repaired": {
+        "actions": 18,
+        "first_joint": null,
+        "joint_steps": 0,
+        "visible_steps": 5,
+        "near_steps": 0,
+        "new_instances": 0,
+        "new_with_pixel_evidence": 0,
+        "report_actions": 0,
+        "out_of_range": 0,
+        "actual_upper_decisions": 1,
+        "verified_provider_calls": 55,
+        "executed_revisit_actions": {
+          "localization_scan": 1
+        },
+        "revisit_blocked": {
+          "current_pose/rgb_pointmap_mismatch": 1,
+          "route_worker/no_metric_source": 1
+        },
+        "report_contradictions": 0,
+        "unregistered_hints": 0
+      },
+      "recovery_events": {
+        "localization_retry": 2,
+        "capture_unresolved": 1,
+        "localization_recovered": 1,
+        "inspection_deferred": 1
+      },
+      "successful_recovery_methods": {
+        "fresh_aligned_keyframe": 1
+      },
+      "reached_selected_observation_pose": 0
+    }
+  ]
+}
