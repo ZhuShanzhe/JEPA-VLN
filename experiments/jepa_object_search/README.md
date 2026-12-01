@@ -163,3 +163,5 @@ HSSD 的代理目标是新增可见性。开发集 48 个起点中只有 2 个�
 [用地图位置辨认实例，用 JEPA 选择复核视角](identity_stage9_spatial/README.md)
 
 [多实例目标的观察位执行与先验选路](approach_search_20261128/README.md)
+
+[原版 MOST-Nav 与固定 300 步 JEPA 的五任务对照](native_jepa_five_report_20261201/README.md)
