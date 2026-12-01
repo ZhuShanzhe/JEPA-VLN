@@ -1,0 +1,10 @@
+{
+  "source_sha256": {
+    "persistent_agent.py": "c952d13e78da6c84e86b96711582239fcaafc32f2372426781228d9295323db2",
+    "view_worker.py": "2347c677dd82292fb338a96165ed3c44ca5f8069537faf2fdffcd5710ac80ae4",
+    "fixed_budget.py": "401e45fcb2a133927c0fe2885c371c80a9665f00e831d06ea71428d14778e075"
+  },
+  "spec_default_steps": 300,
+  "base_spec_sha256": "cd2f870e3e458c03d34b151dbd14192743cace628ff0b9560d7a6bf3cda188bc",
+  "spec_sha256": "14570401366206c54152b9bb59ed9636bdebf749a48d96d701070f7d9431fff0"
+}

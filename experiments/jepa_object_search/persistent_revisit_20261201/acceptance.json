@@ -1,0 +1,70 @@
+{
+  "local_replay": {
+    "starts": 56,
+    "changed_action_sequences": 0,
+    "old": {
+      "px103": 26,
+      "px369": 16
+    },
+    "unrestricted_expansion": {
+      "px103": 20,
+      "px369": 13
+    },
+    "expanded_on_recovery": {
+      "px103": 26,
+      "px369": 16
+    },
+    "fully_unknown_map": {
+      "all_forward_blocked": true,
+      "selected_rotation_in_simulator": 2,
+      "six_forward_actions": 0
+    }
+  },
+  "archived_report_dispatch": {
+    "checked": 15,
+    "official_out_of_range": 9,
+    "held_out_of_range": 4,
+    "credited_instances_at_checks": 6,
+    "credited_instances_held": 0,
+    "current_region_bound": 0
+  },
+  "controlled_interfaces": {
+    "queue": {
+      "remembered_across_mode_change": true,
+      "proactive_turn": 3,
+      "repeated_step_charged_once": true,
+      "confirmed_returns_to_upper_model": true,
+      "native_ledger_still_empty": true
+    },
+    "known_match_reaches_native_dispatch": {
+      "bound_passes": true,
+      "corroborated_contradiction_held": true,
+      "unregistered_cue_retained_then_merged": true
+    }
+  },
+  "archived_opening_scan": {
+    "early_mirror": [
+      {
+        "action": 9,
+        "peak_detector": 0.458,
+        "cues_retained": 0
+      },
+      {
+        "action": 10,
+        "peak_detector": 0.0,
+        "cues_retained": 0
+      },
+      {
+        "action": 11,
+        "peak_detector": 0.0,
+        "cues_retained": 0
+      },
+      {
+        "action": 12,
+        "peak_detector": 0.439,
+        "cues_retained": 0
+      }
+    ]
+  },
+  "paid_calls": 0
+}
