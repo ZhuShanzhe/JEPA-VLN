@@ -1,0 +1,14 @@
+{
+  "arms": {
+    "FixedBudgetTurnAgent": {
+      "base": "de0b08633d8037d94f4341acc07bc6f3d7c15508dbe73c29fe0dd33c739553b5",
+      "spec": "2b22936ad73c513971afae7ff2d717c83445b8036792b19bdb2f58d01014950a"
+    },
+    "FixedBudgetJepaAgent": {
+      "base": "fc707079ff38751aca48a64041bacc6d1f48e91c87168df6d57f09eb6797cd7a",
+      "spec": "cd2f870e3e458c03d34b151dbd14192743cace628ff0b9560d7a6bf3cda188bc"
+    }
+  },
+  "source": "401e45fcb2a133927c0fe2885c371c80a9665f00e831d06ea71428d14778e075",
+  "budget": 300
+}

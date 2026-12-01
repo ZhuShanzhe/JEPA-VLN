@@ -1,0 +1,240 @@
+{
+  "start_count": 56,
+  "houses": 5,
+  "replicated_historical_jepa_rows": 56,
+  "upper_decisions": 0,
+  "common_approach_actions": 488,
+  "budget": 6,
+  "costs": {
+    "jepa": {
+      "actions": 336,
+      "forward": 145,
+      "left": 160,
+      "right": 31,
+      "bumps": 7,
+      "starts_with_translation": 50,
+      "outputs": {
+        "verify_pose": 217,
+        "observation_pose_reached": 26,
+        "verification_move_finished": 71,
+        "no_safe_next_step": 9,
+        "pose_or_feedback_changed": 7,
+        "no_admitted_observation_pose": 6
+      }
+    },
+    "turn": {
+      "actions": 336,
+      "forward": 0,
+      "left": 336,
+      "right": 0,
+      "bumps": 0,
+      "starts_with_translation": 0,
+      "outputs": {
+        "matched_turn_fallback": 336
+      }
+    }
+  },
+  "initial_view_distance_m": [
+    0.3389851748943329,
+    1.757140874862671
+  ],
+  "scores": {
+    "103": {
+      "joint": {
+        "all": {
+          "starts": 56,
+          "both": 0,
+          "jepa_only": 26,
+          "turn_only": 0,
+          "neither": 30,
+          "jepa": 26,
+          "turn": 0,
+          "paired_delta_pp": 46.43,
+          "house_bootstrap_pp": [
+            24.24,
+            56.58
+          ]
+        },
+        "initial_pass": {
+          "starts": 0,
+          "both": 0,
+          "jepa_only": 0,
+          "turn_only": 0,
+          "neither": 0,
+          "jepa": 0,
+          "turn": 0,
+          "paired_delta_pp": null,
+          "house_bootstrap_pp": null
+        },
+        "initial_fail": {
+          "starts": 56,
+          "both": 0,
+          "jepa_only": 26,
+          "turn_only": 0,
+          "neither": 30,
+          "jepa": 26,
+          "turn": 0,
+          "paired_delta_pp": 46.43,
+          "house_bootstrap_pp": [
+            24.24,
+            56.58
+          ]
+        }
+      },
+      "visible": {
+        "all": {
+          "starts": 56,
+          "both": 23,
+          "jepa_only": 21,
+          "turn_only": 0,
+          "neither": 12,
+          "jepa": 44,
+          "turn": 23,
+          "paired_delta_pp": 37.5,
+          "house_bootstrap_pp": [
+            35.0,
+            42.86
+          ]
+        },
+        "initial_pass": {
+          "starts": 35,
+          "both": 20,
+          "jepa_only": 13,
+          "turn_only": 0,
+          "neither": 2,
+          "jepa": 33,
+          "turn": 20,
+          "paired_delta_pp": 37.14,
+          "house_bootstrap_pp": [
+            28.57,
+            55.0
+          ]
+        },
+        "initial_fail": {
+          "starts": 21,
+          "both": 3,
+          "jepa_only": 8,
+          "turn_only": 0,
+          "neither": 10,
+          "jepa": 11,
+          "turn": 3,
+          "paired_delta_pp": 38.1,
+          "house_bootstrap_pp": [
+            0.0,
+            43.66
+          ]
+        }
+      }
+    },
+    "369": {
+      "joint": {
+        "all": {
+          "starts": 56,
+          "both": 0,
+          "jepa_only": 16,
+          "turn_only": 0,
+          "neither": 40,
+          "jepa": 16,
+          "turn": 0,
+          "paired_delta_pp": 28.57,
+          "house_bootstrap_pp": [
+            23.17,
+            47.06
+          ]
+        },
+        "initial_pass": {
+          "starts": 0,
+          "both": 0,
+          "jepa_only": 0,
+          "turn_only": 0,
+          "neither": 0,
+          "jepa": 0,
+          "turn": 0,
+          "paired_delta_pp": null,
+          "house_bootstrap_pp": null
+        },
+        "initial_fail": {
+          "starts": 56,
+          "both": 0,
+          "jepa_only": 16,
+          "turn_only": 0,
+          "neither": 40,
+          "jepa": 16,
+          "turn": 0,
+          "paired_delta_pp": 28.57,
+          "house_bootstrap_pp": [
+            23.17,
+            47.06
+          ]
+        }
+      },
+      "visible": {
+        "all": {
+          "starts": 56,
+          "both": 12,
+          "jepa_only": 15,
+          "turn_only": 0,
+          "neither": 29,
+          "jepa": 27,
+          "turn": 12,
+          "paired_delta_pp": 26.79,
+          "house_bootstrap_pp": [
+            23.17,
+            36.67
+          ]
+        },
+        "initial_pass": {
+          "starts": 19,
+          "both": 11,
+          "jepa_only": 7,
+          "turn_only": 0,
+          "neither": 1,
+          "jepa": 18,
+          "turn": 11,
+          "paired_delta_pp": 36.84,
+          "house_bootstrap_pp": [
+            29.5,
+            46.39
+          ]
+        },
+        "initial_fail": {
+          "starts": 37,
+          "both": 1,
+          "jepa_only": 8,
+          "turn_only": 0,
+          "neither": 28,
+          "jepa": 9,
+          "turn": 1,
+          "paired_delta_pp": 21.62,
+          "house_bootstrap_pp": [
+            0.0,
+            23.53
+          ]
+        }
+      }
+    }
+  },
+  "position_only": {
+    "starts": 56,
+    "both": 0,
+    "jepa_only": 30,
+    "turn_only": 0,
+    "neither": 26,
+    "jepa": 30,
+    "turn": 0,
+    "paired_delta_pp": 53.57,
+    "house_bootstrap_pp": [
+      27.78,
+      65.79
+    ]
+  },
+  "hashes": {
+    "paired.py": "f24a3ecaf2b6655569d6316a2a44230d99760a3351cebf1b438e164a4c98c0f0",
+    "summarize.py": "afa22a3da70a072a370704c4157eface0a312a81daa09a30a83d68a5acd623f1",
+    "worker.py": "ec9f617baed333b295181e5ec41663945802f7724e6894eb5d5dd5608d71d007",
+    "controlled_agent.py": "46ce95c924313f96e28003f464dc049d83bb60f28f71ca298f9de06338b1aacc",
+    "reverify_agent.py": "e7048cfe394346a8062e2a7538d01f48add8a9ed54664dbe9ea9b45c3bc05234",
+    "private_verification.pt": "1225271c0c78b3ee9ea0ac1880fdda846e184ee0ba36c1c2eb24d67c9b630b5c",
+    "prediction_hash.json": "4be535ed63b213f88dcede79f9d9e03d3cf0ac4fffd46c6131d351eb240c9495"
+  }
+}

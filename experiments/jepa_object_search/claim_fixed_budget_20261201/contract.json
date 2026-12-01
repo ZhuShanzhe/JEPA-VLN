@@ -1,0 +1,45 @@
+{
+  "FixedBudgetTurnAgent": {
+    "stop": {
+      "old_stop": 139,
+      "old_claims": 3,
+      "old_credited": 2,
+      "native_claim_quota_would_finish": true,
+      "fixed_suppressed": true,
+      "original_goal_and_map_preserved": true,
+      "substitute_stop_used_native_frontier_and_follower": true,
+      "final_legal_action": 1
+    },
+    "claims": {
+      "actual_archived_distinct_claims": [
+        1,
+        2
+      ],
+      "quota_in_contract": 1,
+      "already_reported_node_emits": 2,
+      "ledger_after_repeat": 2
+    }
+  },
+  "FixedBudgetJepaAgent": {
+    "stop": {
+      "old_stop": 139,
+      "old_claims": 3,
+      "old_credited": 2,
+      "native_claim_quota_would_finish": true,
+      "fixed_suppressed": true,
+      "original_goal_and_map_preserved": true,
+      "substitute_stop_used_native_frontier_and_follower": true,
+      "final_legal_action": 1
+    },
+    "claims": {
+      "actual_archived_distinct_claims": [
+        1,
+        2
+      ],
+      "quota_in_contract": 1,
+      "already_reported_node_emits": 2,
+      "ledger_after_repeat": 2
+    }
+  },
+  "paid_calls": 0
+}

@@ -1,5 +1,7 @@
 # 多实例寻物中的前沿选择
 
+[固定 300 步的搜索和结束规则](claim_fixed_budget_20261201/README.md) · [同一起点的观察位对照](claim_verification_turn_20261201/README.md)
+
 [共享上报流程与复看策略](claim_control_20261130e/README.md) · [跨视角身份核查](claim_control_identity_20261130e/README.md) · [来源图像复核](claim_control_vision_20261130e/README.md) · [候选视角配对评估](claim_control_eval_20261130e/README.md)
 
 [时钟与镜子整屋实测对照](integrated_navigation_20261130d/README.md) · [配对计分与实际动作](integrated_navigation_20261130d/paired_scores.json)

@@ -1,0 +1,24 @@
+{
+  "FixedBudgetTurnAgent": {
+    "goal_states_with_original_goal_map_and_candidates_unchanged": 5,
+    "full_native_act_at_step299": 1,
+    "native_action_trace_hook": [
+      1
+    ],
+    "stop_events": [
+      "native_quota_finish_suppressed",
+      "explicit_finish_replaced"
+    ]
+  },
+  "FixedBudgetJepaAgent": {
+    "goal_states_with_original_goal_map_and_candidates_unchanged": 5,
+    "full_native_act_at_step299": 1,
+    "native_action_trace_hook": [
+      1
+    ],
+    "stop_events": [
+      "native_quota_finish_suppressed",
+      "explicit_finish_replaced"
+    ]
+  }
+}
