@@ -1,0 +1,212 @@
+{
+  "paired": 5,
+  "selected": 5,
+  "results": {
+    "时钟": {
+      "compared": true,
+      "absolute_branch_action": 20,
+      "budget": 12,
+      "restored_registered_instances": 1,
+      "old": {
+        "actions": 12,
+        "first_joint": 3,
+        "joint_steps": 1,
+        "visible_steps": 1,
+        "near_steps": 7,
+        "new_instances": 0,
+        "new_with_pixel_evidence": 0,
+        "report_actions": 0,
+        "out_of_range": 0,
+        "actual_upper_decisions": 0,
+        "verified_provider_calls": 21,
+        "executed_revisit_actions": {},
+        "revisit_blocked": {},
+        "report_contradictions": 0,
+        "unregistered_hints": 0
+      },
+      "new": {
+        "actions": 12,
+        "first_joint": 2,
+        "joint_steps": 4,
+        "visible_steps": 4,
+        "near_steps": 12,
+        "new_instances": 0,
+        "new_with_pixel_evidence": 0,
+        "report_actions": 0,
+        "out_of_range": 0,
+        "actual_upper_decisions": 0,
+        "verified_provider_calls": 21,
+        "executed_revisit_actions": {
+          "route_worker": 1
+        },
+        "revisit_blocked": {
+          "current_pose/current_frame_not_mapped_or_localized": 1
+        },
+        "report_contradictions": 0,
+        "unregistered_hints": 0
+      }
+    },
+    "画作": {
+      "compared": true,
+      "absolute_branch_action": 112,
+      "budget": 12,
+      "restored_registered_instances": 1,
+      "old": {
+        "actions": 12,
+        "first_joint": null,
+        "joint_steps": 0,
+        "visible_steps": 0,
+        "near_steps": 12,
+        "new_instances": 1,
+        "new_with_pixel_evidence": 0,
+        "report_actions": 1,
+        "out_of_range": 0,
+        "actual_upper_decisions": 4,
+        "verified_provider_calls": 66,
+        "executed_revisit_actions": {},
+        "revisit_blocked": {},
+        "report_contradictions": 0,
+        "unregistered_hints": 0
+      },
+      "new": {
+        "actions": 12,
+        "first_joint": null,
+        "joint_steps": 0,
+        "visible_steps": 0,
+        "near_steps": 12,
+        "new_instances": 1,
+        "new_with_pixel_evidence": 0,
+        "report_actions": 1,
+        "out_of_range": 0,
+        "actual_upper_decisions": 4,
+        "verified_provider_calls": 69,
+        "executed_revisit_actions": {},
+        "revisit_blocked": {},
+        "report_contradictions": 0,
+        "unregistered_hints": 0
+      }
+    },
+    "镜子": {
+      "compared": true,
+      "absolute_branch_action": 10,
+      "budget": 15,
+      "restored_registered_instances": 0,
+      "old": {
+        "actions": 15,
+        "first_joint": null,
+        "joint_steps": 0,
+        "visible_steps": 10,
+        "near_steps": 6,
+        "new_instances": 0,
+        "new_with_pixel_evidence": 0,
+        "report_actions": 0,
+        "out_of_range": 0,
+        "actual_upper_decisions": 0,
+        "verified_provider_calls": 25,
+        "executed_revisit_actions": {},
+        "revisit_blocked": {},
+        "report_contradictions": 0,
+        "unregistered_hints": 0
+      },
+      "new": {
+        "actions": 15,
+        "first_joint": null,
+        "joint_steps": 0,
+        "visible_steps": 10,
+        "near_steps": 6,
+        "new_instances": 0,
+        "new_with_pixel_evidence": 0,
+        "report_actions": 0,
+        "out_of_range": 0,
+        "actual_upper_decisions": 0,
+        "verified_provider_calls": 25,
+        "executed_revisit_actions": {},
+        "revisit_blocked": {},
+        "report_contradictions": 0,
+        "unregistered_hints": 0
+      }
+    },
+    "白门": {
+      "compared": true,
+      "absolute_branch_action": 164,
+      "budget": 18,
+      "restored_registered_instances": 2,
+      "old": {
+        "actions": 18,
+        "first_joint": null,
+        "joint_steps": 0,
+        "visible_steps": 6,
+        "near_steps": 0,
+        "new_instances": 0,
+        "new_with_pixel_evidence": 0,
+        "report_actions": 0,
+        "out_of_range": 0,
+        "actual_upper_decisions": 0,
+        "verified_provider_calls": 52,
+        "executed_revisit_actions": {},
+        "revisit_blocked": {},
+        "report_contradictions": 0,
+        "unregistered_hints": 0
+      },
+      "new": {
+        "actions": 18,
+        "first_joint": null,
+        "joint_steps": 0,
+        "visible_steps": 6,
+        "near_steps": 0,
+        "new_instances": 0,
+        "new_with_pixel_evidence": 0,
+        "report_actions": 0,
+        "out_of_range": 0,
+        "actual_upper_decisions": 0,
+        "verified_provider_calls": 52,
+        "executed_revisit_actions": {},
+        "revisit_blocked": {
+          "current_pose/rgb_pointmap_mismatch": 1
+        },
+        "report_contradictions": 0,
+        "unregistered_hints": 0
+      }
+    },
+    "灯具": {
+      "compared": true,
+      "absolute_branch_action": 144,
+      "budget": 12,
+      "restored_registered_instances": 2,
+      "old": {
+        "actions": 12,
+        "first_joint": 3,
+        "joint_steps": 10,
+        "visible_steps": 10,
+        "near_steps": 12,
+        "new_instances": 2,
+        "new_with_pixel_evidence": 0,
+        "report_actions": 1,
+        "out_of_range": 0,
+        "actual_upper_decisions": 3,
+        "verified_provider_calls": 57,
+        "executed_revisit_actions": {},
+        "revisit_blocked": {},
+        "report_contradictions": 0,
+        "unregistered_hints": 0
+      },
+      "new": {
+        "actions": 12,
+        "first_joint": 3,
+        "joint_steps": 10,
+        "visible_steps": 10,
+        "near_steps": 12,
+        "new_instances": 2,
+        "new_with_pixel_evidence": 0,
+        "report_actions": 1,
+        "out_of_range": 0,
+        "actual_upper_decisions": 3,
+        "verified_provider_calls": 52,
+        "executed_revisit_actions": {},
+        "revisit_blocked": {},
+        "report_contradictions": 0,
+        "unregistered_hints": 0
+      }
+    }
+  }
+}

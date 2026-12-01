@@ -167,3 +167,5 @@ HSSD 的代理目标是新增可见性。开发集 48 个起点中只有 2 个�
 [原版 MOST-Nav 与固定 300 步 JEPA 的五任务对照](native_jepa_five_report_20261201/README.md)
 
 [实例线索保留与证据复看](persistent_revisit_20261201/README.md)
+
+[寻物任务的断点对照](revisit_breakpoints_20261201/README.md)
