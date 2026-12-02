@@ -5,7 +5,7 @@ import numpy as np
 from door_pair import MAX_DOOR_BOX_AREA,compatible_masks,distinct,reliable_depth
 
 
-def choose(vlm,obs,rgb,overlay,rows,roi,previous=None,hints=(),*,max_box_area=MAX_DOOR_BOX_AREA):
+def choose(vlm,obs,rgb,overlay,rows,roi,previous=None,hints=(),*,max_box_area=MAX_DOOR_BOX_AREA,prefer_whole_leaf=False):
     masks=compatible_masks(rows,roi,max_box_area=max_box_area)
     image=cv2.resize(rgb,(520,520),interpolation=cv2.INTER_AREA)
     grid=image.copy()
@@ -47,6 +47,11 @@ def choose(vlm,obs,rgb,overlay,rows,roi,previous=None,hints=(),*,max_box_area=MA
                  "Use them to look for the same doors. If a marker hits a wall, points outside the visible leaf, "
                  "or covers an occluded door, do not label the occluder as the door. A white leaf may look cool or gray in shadow. "
                  "Keep the actual door leaf separate from adjacent jambs or painted walls.")
+    if prefer_whole_leaf:
+        prompt+=(" This observation was taken from farther away to fit the door. Select the mask for the entire "
+                 "visible physical door leaf, including its upper and lower panels. Do not choose a hinge, "
+                 "edge, single decorative panel, handle, or another leaf instead. If a full leaf cannot be "
+                 "separated, return no door for that location so that a different view can be obtained.")
     vlm.set_trace_context(episode=str(obs.episode_id),step=int(obs.step_count),goal_text=obs.goal_text)
     raw=vlm.chat_json(prompt,images=frames,trace_kind="door_instance_split")
     return parse_door_regions(raw,masks,roi)

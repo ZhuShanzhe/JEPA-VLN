@@ -1,0 +1,12 @@
+{
+  "before": {
+    "actual_crop_score": 0.0007220848347060382,
+    "full_second_crop_score": 0.5927858352661133,
+    "threshold": 0.8305856585502625
+  },
+  "after": {
+    "actual_crop_score": 0.00021853002544958144,
+    "full_second_crop_score": 0.25967180728912354,
+    "threshold": 0.7195941805839539
+  }
+}

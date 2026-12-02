@@ -1,0 +1,32 @@
+{
+  "rooms": {
+    "train": 48,
+    "val": 12,
+    "test": 16
+  },
+  "decision_groups": {
+    "train": 144,
+    "val": 36,
+    "test": 48
+  },
+  "ranked_view_count": {
+    "train": 2304,
+    "val": 576,
+    "test": 768
+  },
+  "selected_epoch": 14,
+  "before": {
+    "full_view": 1,
+    "with_feasible_full_view": 41,
+    "selected": 48,
+    "retreat_selected": 0,
+    "full_view_rate": 0.020833333333333332
+  },
+  "after": {
+    "full_view": 41,
+    "with_feasible_full_view": 41,
+    "selected": 48,
+    "retreat_selected": 46,
+    "full_view_rate": 0.8541666666666666
+  }
+}

@@ -64,7 +64,8 @@ class DoorEvidenceAgent(InstanceEvidenceAgent):
             roi=np.clip(np.r_[uv.min(0)-[85,100],uv.max(0)+[85,100]],0,518)
         meta,overlay=self.client.som_segment(frame.frame)
         frame.selections=choose(self.vlm,obs,frame.rgb,overlay,meta.get("masks",[]),roi,frame.earlier_rgb,hints,
-                                max_box_area=self.max_door_box_area)
+                                max_box_area=self.max_door_box_area,
+                                prefer_whole_leaf=getattr(self,"_prefer_whole_leaf",False))
         self._door_event(obs,"door_visual_split",selected=len(frame.selections),
                          by_mask_id=sum(r["mask_id"] is not None for r in frame.selections),
                          color_decisions=[r["white"] for r in frame.selections],map_hints=len(hints))

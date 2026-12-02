@@ -187,3 +187,5 @@ HSSD 的代理目标是新增可见性。开发集 48 个起点中只有 2 个�
 [白门外接框面积上限对照](door_box_area_20261202/README.md)
 
 [白门定向第二视角测试](door_second_view_20261202/README.md)
+
+[低纹理匹配与拉开距离观察](door_training_20261202/README.md)

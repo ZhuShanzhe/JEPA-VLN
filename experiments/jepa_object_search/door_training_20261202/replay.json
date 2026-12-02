@@ -1,0 +1,179 @@
+{
+  "trained_doors": {
+    "targets_credited_before": 0,
+    "targets_credited_after": 0,
+    "all_reports": [],
+    "independently_counted_new": 0,
+    "independently_counted_false": 0,
+    "independently_counted_repeats": 0,
+    "after_seed_frames_with_target": 9,
+    "after_seed_frames_with_target_in_candidate": 0,
+    "identity_audit": [
+      {
+        "reference_action": 26,
+        "current_action": 30,
+        "score": 0.9426,
+        "evidence": "ambiguous_box",
+        "both_task_eligible": false,
+        "target_credited_before_breakpoint": null
+      }
+    ],
+    "retreat_motion": {
+      "peak_backward_m": 0.365,
+      "last_backward_m": 0.235,
+      "reached_planned_observation": false
+    },
+    "view_milestones": [
+      {
+        "action_number": 30,
+        "target_screen_fraction": 0.4132,
+        "candidate_target_fractions": [
+          0.8356,
+          0.0
+        ]
+      },
+      {
+        "action_number": 39,
+        "target_screen_fraction": 0.0,
+        "candidate_target_fractions": [
+          0.0
+        ]
+      }
+    ]
+  },
+  "trained_execution": {
+    "targets_credited_before": 0,
+    "targets_credited_after": 0,
+    "all_reports": [],
+    "independently_counted_new": 0,
+    "independently_counted_false": 0,
+    "independently_counted_repeats": 0,
+    "after_seed_frames_with_target": 12,
+    "after_seed_frames_with_target_in_candidate": 2,
+    "identity_audit": [],
+    "retreat_motion": {
+      "peak_backward_m": 0.125,
+      "last_backward_m": -1.122,
+      "reached_planned_observation": false
+    },
+    "view_milestones": [
+      {
+        "action_number": 30,
+        "target_screen_fraction": 0.4132,
+        "candidate_target_fractions": [
+          0.8356,
+          0.0
+        ]
+      },
+      {
+        "action_number": 43,
+        "target_screen_fraction": 0.3281,
+        "candidate_target_fractions": [
+          0.9991
+        ]
+      }
+    ]
+  },
+  "trained_feedback": {
+    "targets_credited_before": 0,
+    "targets_credited_after": 0,
+    "all_reports": [],
+    "independently_counted_new": 0,
+    "independently_counted_false": 0,
+    "independently_counted_repeats": 0,
+    "after_seed_frames_with_target": 0,
+    "after_seed_frames_with_target_in_candidate": 0,
+    "identity_audit": [
+      {
+        "reference_action": 26,
+        "current_action": 30,
+        "score": 0.9426,
+        "evidence": "ambiguous_box",
+        "both_task_eligible": false,
+        "target_credited_before_breakpoint": null
+      }
+    ]
+  },
+  "tracked_control": {
+    "targets_credited_before": 0,
+    "targets_credited_after": 0,
+    "all_reports": [],
+    "independently_counted_new": 0,
+    "independently_counted_false": 0,
+    "independently_counted_repeats": 0,
+    "after_seed_frames_with_target": 13,
+    "after_seed_frames_with_target_in_candidate": 0,
+    "identity_audit": [],
+    "retreat_motion": {
+      "peak_backward_m": 0.361,
+      "last_backward_m": 0.316,
+      "reached_planned_observation": true,
+      "arrival_target_fraction": 0.2191,
+      "arrival_door_clear_of_image_edges": false
+    },
+    "view_milestones": [
+      {
+        "action_number": 30,
+        "target_screen_fraction": 0.4132,
+        "candidate_target_fractions": [
+          0.8356,
+          0.0
+        ]
+      },
+      {
+        "action_number": 37,
+        "target_screen_fraction": 0.0,
+        "candidate_target_fractions": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "action_number": 54,
+        "target_screen_fraction": 0.2191,
+        "candidate_target_fractions": []
+      }
+    ]
+  },
+  "verified_arrival": {
+    "targets_credited_before": 0,
+    "targets_credited_after": 0,
+    "all_reports": [],
+    "independently_counted_new": 0,
+    "independently_counted_false": 0,
+    "independently_counted_repeats": 0,
+    "after_seed_frames_with_target": 13,
+    "after_seed_frames_with_target_in_candidate": 0,
+    "identity_audit": [],
+    "retreat_motion": {
+      "peak_backward_m": 0.361,
+      "last_backward_m": 0.316,
+      "reached_planned_observation": true,
+      "arrival_target_fraction": 0.2191,
+      "arrival_door_clear_of_image_edges": false
+    },
+    "view_milestones": [
+      {
+        "action_number": 30,
+        "target_screen_fraction": 0.4132,
+        "candidate_target_fractions": [
+          0.8356,
+          0.0
+        ]
+      },
+      {
+        "action_number": 37,
+        "target_screen_fraction": 0.0,
+        "candidate_target_fractions": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "action_number": 54,
+        "target_screen_fraction": 0.2191,
+        "candidate_target_fractions": []
+      }
+    ]
+  }
+}

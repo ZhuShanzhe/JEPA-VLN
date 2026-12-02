@@ -11,7 +11,7 @@ from recovery_agent import ViewChannel
 
 
 class PairChannel(ViewChannel):
-    def __init__(self):
+    def __init__(self,worker_path=None):
         here=Path(__file__).resolve().parent
         python=os.environ.get("MOST_POLICY_PYTHON",here.parents[1]/"jepa_instance_bench_20261016/policy_env/bin/python")
         self.temp=tempfile.TemporaryDirectory(prefix="door_pair_")
@@ -20,7 +20,7 @@ class PairChannel(ViewChannel):
              "HF_HUB_OFFLINE":"1","TRANSFORMERS_OFFLINE":"1"}
         for key in ("LD_LIBRARY_PATH","PYTHONHOME","PYTHONPATH"):
             env.pop(key,None)
-        self.proc=subprocess.Popen([str(python),"-u",str(here/"pair_view_worker.py")],
+        self.proc=subprocess.Popen([str(python),"-u",str(worker_path or here/"pair_view_worker.py")],
                                    stdin=subprocess.PIPE,stdout=subprocess.PIPE,env=env)
         self.buffer=b""
         atexit.register(self.close)
