@@ -1,0 +1,87 @@
+{
+  "fixed_input_region_checks": {
+    "model": "gpt-4o-2024-11-20",
+    "valid_replies": 2,
+    "frames": {
+      "231": {
+        "white_mask_id": 4,
+        "white_mask_pixel_metrics": {
+          "iou": 0.0,
+          "coverage": 0.0,
+          "purity": 0.0
+        },
+        "best_available_mask": {
+          "mask_id": 16,
+          "iou": 0.8855,
+          "purity": 0.9908,
+          "coverage": 0.8928
+        }
+      },
+      "233": {
+        "white_mask_id": 5,
+        "white_mask_pixel_metrics": {
+          "iou": 0.8719,
+          "coverage": 0.8719,
+          "purity": 1.0
+        },
+        "best_available_mask": {
+          "mask_id": 5,
+          "iou": 0.8719,
+          "purity": 1.0,
+          "coverage": 0.8719
+        }
+      }
+    }
+  },
+  "closed_loop": {
+    "shared_prefix_actions": 228,
+    "additional_action_budget_per_arm": 28,
+    "required_distinct": 3,
+    "restored_observations": 6,
+    "restored_reports": 2,
+    "identical_start_rgb": true,
+    "original_frontier_bucket_restored": false,
+    "previous": {
+      "initial_unique": 2,
+      "additional_unique": 0,
+      "reported": 0,
+      "false_reports": 0,
+      "repeated_reports": 0,
+      "quota_met": false,
+      "first_region_selection_action": 241,
+      "region_selections": 3,
+      "identity_score_calls": 2,
+      "view_actions": 9,
+      "source_frames_with_depth": 3,
+      "max_usable_door_rows_in_any_source": 2,
+      "target_B_visible_and_within_report_distance": 16,
+      "target_B_majority_of_retained_box_sources": 2,
+      "new_credit_for_B": false,
+      "same_original_images_in_first_five": [
+        229,
+        230
+      ]
+    },
+    "revised": {
+      "initial_unique": 2,
+      "additional_unique": 0,
+      "reported": 0,
+      "false_reports": 0,
+      "repeated_reports": 0,
+      "quota_met": false,
+      "first_region_selection_action": 232,
+      "region_selections": 4,
+      "identity_score_calls": 0,
+      "view_actions": 20,
+      "source_frames_with_depth": 4,
+      "max_usable_door_rows_in_any_source": 1,
+      "target_B_visible_and_within_report_distance": 13,
+      "target_B_majority_of_retained_box_sources": 1,
+      "new_credit_for_B": false,
+      "same_original_images_in_first_five": [
+        229,
+        230
+      ]
+    }
+  }
+}

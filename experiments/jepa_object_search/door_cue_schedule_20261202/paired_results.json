@@ -1,0 +1,270 @@
+{
+  "available": {
+    "previous": {
+      "sampled_actions": [
+        229
+      ],
+      "opportunities": [
+        {
+          "action": 229,
+          "target": 3,
+          "detector_called": true,
+          "accepted_box_iou": 0,
+          "queued_box_iou": null,
+          "if_sampled_best_eligible_iou": 0
+        },
+        {
+          "action": 230,
+          "target": 3,
+          "detector_called": false,
+          "accepted_box_iou": 0,
+          "queued_box_iou": null,
+          "if_sampled_best_eligible_iou": 0.0
+        },
+        {
+          "action": 231,
+          "target": 3,
+          "detector_called": false,
+          "accepted_box_iou": 0,
+          "queued_box_iou": null,
+          "if_sampled_best_eligible_iou": 0.0
+        },
+        {
+          "action": 231,
+          "target": 5,
+          "detector_called": false,
+          "accepted_box_iou": 0,
+          "queued_box_iou": null,
+          "if_sampled_best_eligible_iou": 0.9283
+        },
+        {
+          "action": 232,
+          "target": 5,
+          "detector_called": false,
+          "accepted_box_iou": 0,
+          "queued_box_iou": null,
+          "if_sampled_best_eligible_iou": 0.9193
+        },
+        {
+          "action": 233,
+          "target": 5,
+          "detector_called": false,
+          "accepted_box_iou": 0,
+          "queued_box_iou": null,
+          "if_sampled_best_eligible_iou": 0.9543
+        }
+      ],
+      "submitted_to_split": []
+    },
+    "revised": {
+      "sampled_actions": [
+        229,
+        231,
+        233
+      ],
+      "opportunities": [
+        {
+          "action": 229,
+          "target": 3,
+          "detector_called": true,
+          "accepted_box_iou": 0,
+          "queued_box_iou": 0,
+          "if_sampled_best_eligible_iou": 0
+        },
+        {
+          "action": 230,
+          "target": 3,
+          "detector_called": false,
+          "accepted_box_iou": 0,
+          "queued_box_iou": 0,
+          "if_sampled_best_eligible_iou": 0.0
+        },
+        {
+          "action": 231,
+          "target": 3,
+          "detector_called": true,
+          "accepted_box_iou": 0.0,
+          "queued_box_iou": 0.0,
+          "if_sampled_best_eligible_iou": 0.0
+        },
+        {
+          "action": 231,
+          "target": 5,
+          "detector_called": true,
+          "accepted_box_iou": 0.9283,
+          "queued_box_iou": 0.9283,
+          "if_sampled_best_eligible_iou": 0.9283
+        },
+        {
+          "action": 232,
+          "target": 5,
+          "detector_called": false,
+          "accepted_box_iou": 0,
+          "queued_box_iou": 0,
+          "if_sampled_best_eligible_iou": 0.9193
+        },
+        {
+          "action": 233,
+          "target": 5,
+          "detector_called": true,
+          "accepted_box_iou": 0.9543,
+          "queued_box_iou": 0.9543,
+          "if_sampled_best_eligible_iou": 0.9543
+        }
+      ],
+      "submitted_to_split": [
+        {
+          "review_action": 231,
+          "source_action": 231,
+          "target_box_ious": {
+            "3": 0.0,
+            "5": 0.9283
+          }
+        }
+      ]
+    }
+  },
+  "unavailable_until_action_239": {
+    "previous": {
+      "sampled_actions": [
+        229
+      ],
+      "opportunities": [
+        {
+          "action": 229,
+          "target": 3,
+          "detector_called": true,
+          "accepted_box_iou": 0,
+          "queued_box_iou": null,
+          "if_sampled_best_eligible_iou": 0
+        },
+        {
+          "action": 230,
+          "target": 3,
+          "detector_called": false,
+          "accepted_box_iou": 0,
+          "queued_box_iou": null,
+          "if_sampled_best_eligible_iou": 0.0
+        },
+        {
+          "action": 231,
+          "target": 3,
+          "detector_called": false,
+          "accepted_box_iou": 0,
+          "queued_box_iou": null,
+          "if_sampled_best_eligible_iou": 0.0
+        },
+        {
+          "action": 231,
+          "target": 5,
+          "detector_called": false,
+          "accepted_box_iou": 0,
+          "queued_box_iou": null,
+          "if_sampled_best_eligible_iou": 0.9283
+        },
+        {
+          "action": 232,
+          "target": 5,
+          "detector_called": false,
+          "accepted_box_iou": 0,
+          "queued_box_iou": null,
+          "if_sampled_best_eligible_iou": 0.9193
+        },
+        {
+          "action": 233,
+          "target": 5,
+          "detector_called": false,
+          "accepted_box_iou": 0,
+          "queued_box_iou": null,
+          "if_sampled_best_eligible_iou": 0.9543
+        }
+      ],
+      "submitted_to_split": []
+    },
+    "revised": {
+      "sampled_actions": [
+        229,
+        231,
+        233
+      ],
+      "opportunities": [
+        {
+          "action": 229,
+          "target": 3,
+          "detector_called": true,
+          "accepted_box_iou": 0,
+          "queued_box_iou": 0,
+          "if_sampled_best_eligible_iou": 0
+        },
+        {
+          "action": 230,
+          "target": 3,
+          "detector_called": false,
+          "accepted_box_iou": 0,
+          "queued_box_iou": 0,
+          "if_sampled_best_eligible_iou": 0.0
+        },
+        {
+          "action": 231,
+          "target": 3,
+          "detector_called": true,
+          "accepted_box_iou": 0.0,
+          "queued_box_iou": 0.0,
+          "if_sampled_best_eligible_iou": 0.0
+        },
+        {
+          "action": 231,
+          "target": 5,
+          "detector_called": true,
+          "accepted_box_iou": 0.9283,
+          "queued_box_iou": 0.9283,
+          "if_sampled_best_eligible_iou": 0.9283
+        },
+        {
+          "action": 232,
+          "target": 5,
+          "detector_called": false,
+          "accepted_box_iou": 0,
+          "queued_box_iou": 0,
+          "if_sampled_best_eligible_iou": 0.9193
+        },
+        {
+          "action": 233,
+          "target": 5,
+          "detector_called": true,
+          "accepted_box_iou": 0.9543,
+          "queued_box_iou": 0.9543,
+          "if_sampled_best_eligible_iou": 0.9543
+        }
+      ],
+      "submitted_to_split": [
+        {
+          "review_action": 239,
+          "source_action": 233,
+          "target_box_ious": {
+            "5": 0.9543
+          }
+        }
+      ]
+    }
+  },
+  "boundary_controls": {
+    "same_native_id_observation_suppressed": true,
+    "different_region_of_same_frame_sent_during_cooldown": true,
+    "delayed_mapping_source_age_14_sent_on_first_eligible_slot": true,
+    "busy_source_age_14_sent_on_first_eligible_slot": true,
+    "source_rgb_temporarily_missing_retried": true,
+    "explicit_no_region_with_source_rgb_not_retried": true,
+    "unselected_after_12_available_slots_expires": true
+  },
+  "protocol": {
+    "revised_policy_sha256": "ed6d294945a15224721f945d229c7a57783ea6a3814fb67edbe3cf648517f22f",
+    "previous_policy_sha256": "8cb6139e033c31d8603798282620edd2e6762b47acd360f7a90d3cae4c8b8282",
+    "detector_cache_sha256": "d50ca282af25188b40e3ea5e8817c2befc246de2bf4cc6252b05ce0eebd15736",
+    "step_numbers": "One-based original pre-action RGB; observations 214-228 warm the detector schedule.",
+    "breakpoint": "Clear unreviewed pre-229 cues in both arms; seed the 214 handoff and the appropriate cooldown.",
+    "controls": "Exact same RGB and detector. Map readiness is controlled. Stop at the first call to the region-selection receiver.",
+    "match_metric": "2-D IoU against Habitat semantic boxes after policy replay; not used by the policy.",
+    "counting": "Six original opportunities in five images involve two target instances; repeated views are not new instances."
+  }
+}
