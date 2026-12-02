@@ -44,9 +44,14 @@ def refresh_views(client, align, scale, frame, rows):
 
 
 class SpatialDoorAgent(SecondViewAgent):
+    allow_legacy_fallback=True
+
     def _match_frame(self,obs,old,prior,previous_pose,source,rows,pose,scale,*,identity_only=False):
-        baseline=lambda: super(SpatialDoorAgent,self)._match_frame(
-            obs,old,prior,previous_pose,source,rows,pose,scale,identity_only=identity_only)
+        def baseline():
+            if self.allow_legacy_fallback:
+                return super(SpatialDoorAgent,self)._match_frame(
+                    obs,old,prior,previous_pose,source,rows,pose,scale,identity_only=identity_only)
+            return []
         before=_revision(self.client)
         if (None in before or not math.isfinite(scale) or scale<=0 or self.align_R is None or
                 not np.isfinite(self.align_R).all() or not prior or not rows):
@@ -74,6 +79,9 @@ class SpatialDoorAgent(SecondViewAgent):
             return baseline()
         if before!=_revision(self.client):
             return []
+        return self._resolve_spatial(obs,old,old_rows,previous_pose,source,new_rows,pose,scale,outputs,identity_only)
+
+    def _resolve_spatial(self,obs,old,old_rows,previous_pose,source,new_rows,pose,scale,outputs,identity_only):
         # Reuse mutual nomination, color rules and the existing geometric veto.
         self._spatial_outputs=outputs
         try:

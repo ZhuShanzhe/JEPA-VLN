@@ -191,3 +191,5 @@ HSSD 的代理目标是新增可见性。开发集 48 个起点中只有 2 个�
 [低纹理匹配与拉开距离观察](door_training_20261202/README.md)
 
 [白门空间联合预测与跨视角匹配](door_spatial_jepa_20261202/README.md)
+
+[白门三档置信度与多视角复核](door_confidence_20261202/README.md)

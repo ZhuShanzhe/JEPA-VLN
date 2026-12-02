@@ -1,0 +1,8 @@
+{
+  "low_filtered": true,
+  "high_direct": true,
+  "high_wrong_color_blocked": true,
+  "repeated_pose_skipped": true,
+  "middle_passed_after_one": true,
+  "unconfirmed_expired_after_three": true
+}
