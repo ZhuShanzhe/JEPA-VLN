@@ -1,0 +1,18 @@
+{
+  "source_action": 232,
+  "visible_transitions": 11,
+  "other_transitions": 6,
+  "inputs": "depth median within the original SAM mask, known replay camera transform and source crop",
+  "boxes": {
+    "mean_iou_on_visible": 0.6065,
+    "median_iou_on_visible": 0.7034,
+    "iou_at_half_on_visible": 8,
+    "nonempty_on_invisible": 0
+  },
+  "projection_boxes": {
+    "mean_iou_on_visible": 0.5878,
+    "median_iou_on_visible": 0.6344,
+    "iou_at_half_on_visible": 8,
+    "nonempty_on_invisible": 0
+  }
+}

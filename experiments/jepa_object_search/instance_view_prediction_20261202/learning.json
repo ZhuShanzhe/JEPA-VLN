@@ -1,0 +1,1046 @@
+{
+  "counts": {
+    "train": {
+      "pairs": 29124,
+      "houses": 28,
+      "categories": 25,
+      "per_cohort": {
+        "instance_crops": 28646,
+        "actual_proposals": 478
+      }
+    },
+    "val": {
+      "pairs": 6239,
+      "houses": 6,
+      "categories": 22,
+      "per_cohort": {
+        "instance_crops": 5936,
+        "actual_proposals": 303
+      }
+    },
+    "test": {
+      "pairs": 16343,
+      "houses": 16,
+      "categories": 24,
+      "per_cohort": {
+        "instance_crops": 15722,
+        "actual_proposals": 621
+      }
+    }
+  },
+  "seed": 50622,
+  "weights_sha256": "851fbf2e4ed286d41a25e8a0be2a750094517b7f115d72af210a123e8f09da9e",
+  "epochs_selected_using_validation": {
+    "joint": 20,
+    "direct": 20
+  },
+  "conditions": "Only same-instance pairs visible in both views. Annotated proposals plus jitter-free detector proposals. Candidate camera pose is ideal commanded simulator pose. No future RGB, target box, semantic ID, or target-camera depth enters inference.",
+  "test": {
+    "overall": {
+      "pairs": 16343,
+      "houses": 16,
+      "methods": {
+        "copy_source_box": {
+          "mean_iou": 0.3439,
+          "iou_at_least_half": 0.2533,
+          "mean_center_image_units": 0.0903,
+          "future_visual_cosine": 0.6454
+        },
+        "joint": {
+          "mean_iou": 0.5323,
+          "iou_at_least_half": 0.5995,
+          "mean_center_image_units": 0.0654,
+          "future_visual_cosine": 0.6933
+        },
+        "direct_same_arch": {
+          "mean_iou": 0.5278,
+          "iou_at_least_half": 0.5888,
+          "mean_center_image_units": 0.0667,
+          "future_visual_cosine": 0.5051
+        },
+        "depth_projection": {
+          "mean_iou": 0.4706,
+          "iou_at_least_half": 0.4756,
+          "mean_center_image_units": 0.0865
+        }
+      }
+    },
+    "cohort": {
+      "actual_proposals": {
+        "pairs": 621,
+        "houses": 16,
+        "methods": {
+          "copy_source_box": {
+            "mean_iou": 0.1144,
+            "iou_at_least_half": 0.0628,
+            "mean_center_image_units": 0.2408,
+            "future_visual_cosine": 0.8139
+          },
+          "joint": {
+            "mean_iou": 0.6864,
+            "iou_at_least_half": 0.847,
+            "mean_center_image_units": 0.0336,
+            "future_visual_cosine": 0.8089
+          },
+          "direct_same_arch": {
+            "mean_iou": 0.6848,
+            "iou_at_least_half": 0.8583,
+            "mean_center_image_units": 0.0325,
+            "future_visual_cosine": 0.6329
+          },
+          "depth_projection": {
+            "mean_iou": 0.7298,
+            "iou_at_least_half": 0.8937,
+            "mean_center_image_units": 0.03
+          }
+        }
+      },
+      "instance_crops": {
+        "pairs": 15722,
+        "houses": 16,
+        "methods": {
+          "copy_source_box": {
+            "mean_iou": 0.353,
+            "iou_at_least_half": 0.2608,
+            "mean_center_image_units": 0.0843,
+            "future_visual_cosine": 0.6396
+          },
+          "joint": {
+            "mean_iou": 0.5262,
+            "iou_at_least_half": 0.5897,
+            "mean_center_image_units": 0.0666,
+            "future_visual_cosine": 0.6893
+          },
+          "direct_same_arch": {
+            "mean_iou": 0.5216,
+            "iou_at_least_half": 0.5782,
+            "mean_center_image_units": 0.0681,
+            "future_visual_cosine": 0.5007
+          },
+          "depth_projection": {
+            "mean_iou": 0.4603,
+            "iou_at_least_half": 0.459,
+            "mean_center_image_units": 0.0887
+          }
+        }
+      }
+    },
+    "category": {
+      "basket": {
+        "pairs": 136,
+        "houses": 4,
+        "methods": {
+          "copy_source_box": {
+            "mean_iou": 0.3619,
+            "iou_at_least_half": 0.2353,
+            "mean_center_image_units": 0.0448,
+            "future_visual_cosine": 0.5817
+          },
+          "joint": {
+            "mean_iou": 0.4447,
+            "iou_at_least_half": 0.4485,
+            "mean_center_image_units": 0.0531,
+            "future_visual_cosine": 0.6186
+          },
+          "direct_same_arch": {
+            "mean_iou": 0.4878,
+            "iou_at_least_half": 0.5221,
+            "mean_center_image_units": 0.0465,
+            "future_visual_cosine": 0.4731
+          },
+          "depth_projection": {
+            "mean_iou": 0.4857,
+            "iou_at_least_half": 0.5221,
+            "mean_center_image_units": 0.0457
+          }
+        }
+      },
+      "bathtub": {
+        "pairs": 180,
+        "houses": 5,
+        "methods": {
+          "copy_source_box": {
+            "mean_iou": 0.495,
+            "iou_at_least_half": 0.4889,
+            "mean_center_image_units": 0.0976,
+            "future_visual_cosine": 0.7781
+          },
+          "joint": {
+            "mean_iou": 0.5879,
+            "iou_at_least_half": 0.7556,
+            "mean_center_image_units": 0.0912,
+            "future_visual_cosine": 0.7861
+          },
+          "direct_same_arch": {
+            "mean_iou": 0.5674,
+            "iou_at_least_half": 0.6722,
+            "mean_center_image_units": 0.0966,
+            "future_visual_cosine": 0.626
+          },
+          "depth_projection": {
+            "mean_iou": 0.4618,
+            "iou_at_least_half": 0.4556,
+            "mean_center_image_units": 0.1385
+          }
+        }
+      },
+      "bed": {
+        "pairs": 748,
+        "houses": 8,
+        "methods": {
+          "copy_source_box": {
+            "mean_iou": 0.6086,
+            "iou_at_least_half": 0.6845,
+            "mean_center_image_units": 0.0918,
+            "future_visual_cosine": 0.7238
+          },
+          "joint": {
+            "mean_iou": 0.7135,
+            "iou_at_least_half": 0.8997,
+            "mean_center_image_units": 0.0817,
+            "future_visual_cosine": 0.7981
+          },
+          "direct_same_arch": {
+            "mean_iou": 0.692,
+            "iou_at_least_half": 0.877,
+            "mean_center_image_units": 0.0902,
+            "future_visual_cosine": 0.6271
+          },
+          "depth_projection": {
+            "mean_iou": 0.4723,
+            "iou_at_least_half": 0.4318,
+            "mean_center_image_units": 0.1732
+          }
+        }
+      },
+      "bench": {
+        "pairs": 472,
+        "houses": 5,
+        "methods": {
+          "copy_source_box": {
+            "mean_iou": 0.3372,
+            "iou_at_least_half": 0.2161,
+            "mean_center_image_units": 0.0963,
+            "future_visual_cosine": 0.6531
+          },
+          "joint": {
+            "mean_iou": 0.4512,
+            "iou_at_least_half": 0.4428,
+            "mean_center_image_units": 0.086,
+            "future_visual_cosine": 0.6977
+          },
+          "direct_same_arch": {
+            "mean_iou": 0.4426,
+            "iou_at_least_half": 0.4237,
+            "mean_center_image_units": 0.09,
+            "future_visual_cosine": 0.5093
+          },
+          "depth_projection": {
+            "mean_iou": 0.3746,
+            "iou_at_least_half": 0.3114,
+            "mean_center_image_units": 0.1201
+          }
+        }
+      },
+      "book": {
+        "pairs": 524,
+        "houses": 8,
+        "methods": {
+          "copy_source_box": {
+            "mean_iou": 0.1627,
+            "iou_at_least_half": 0.0344,
+            "mean_center_image_units": 0.0663,
+            "future_visual_cosine": 0.458
+          },
+          "joint": {
+            "mean_iou": 0.5442,
+            "iou_at_least_half": 0.6107,
+            "mean_center_image_units": 0.0202,
+            "future_visual_cosine": 0.5305
+          },
+          "direct_same_arch": {
+            "mean_iou": 0.5512,
+            "iou_at_least_half": 0.6279,
+            "mean_center_image_units": 0.0199,
+            "future_visual_cosine": 0.4193
+          },
+          "depth_projection": {
+            "mean_iou": 0.5412,
+            "iou_at_least_half": 0.584,
+            "mean_center_image_units": 0.0212
+          }
+        }
+      },
+      "bookcase": {
+        "pairs": 754,
+        "houses": 13,
+        "methods": {
+          "copy_source_box": {
+            "mean_iou": 0.2839,
+            "iou_at_least_half": 0.1857,
+            "mean_center_image_units": 0.0945,
+            "future_visual_cosine": 0.5836
+          },
+          "joint": {
+            "mean_iou": 0.5092,
+            "iou_at_least_half": 0.5385,
+            "mean_center_image_units": 0.0611,
+            "future_visual_cosine": 0.6252
+          },
+          "direct_same_arch": {
+            "mean_iou": 0.5026,
+            "iou_at_least_half": 0.5252,
+            "mean_center_image_units": 0.0602,
+            "future_visual_cosine": 0.4904
+          },
+          "depth_projection": {
+            "mean_iou": 0.4843,
+            "iou_at_least_half": 0.496,
+            "mean_center_image_units": 0.0652
+          }
+        }
+      },
+      "cabinet": {
+        "pairs": 891,
+        "houses": 14,
+        "methods": {
+          "copy_source_box": {
+            "mean_iou": 0.3543,
+            "iou_at_least_half": 0.2896,
+            "mean_center_image_units": 0.0929,
+            "future_visual_cosine": 0.6174
+          },
+          "joint": {
+            "mean_iou": 0.555,
+            "iou_at_least_half": 0.6453,
+            "mean_center_image_units": 0.0685,
+            "future_visual_cosine": 0.6745
+          },
+          "direct_same_arch": {
+            "mean_iou": 0.5382,
+            "iou_at_least_half": 0.6038,
+            "mean_center_image_units": 0.0725,
+            "future_visual_cosine": 0.4877
+          },
+          "depth_projection": {
+            "mean_iou": 0.4659,
+            "iou_at_least_half": 0.4557,
+            "mean_center_image_units": 0.0929
+          }
+        }
+      },
+      "ceiling_lamp": {
+        "pairs": 1183,
+        "houses": 12,
+        "methods": {
+          "copy_source_box": {
+            "mean_iou": 0.3648,
+            "iou_at_least_half": 0.2747,
+            "mean_center_image_units": 0.0677,
+            "future_visual_cosine": 0.7345
+          },
+          "joint": {
+            "mean_iou": 0.4346,
+            "iou_at_least_half": 0.4277,
+            "mean_center_image_units": 0.0862,
+            "future_visual_cosine": 0.762
+          },
+          "direct_same_arch": {
+            "mean_iou": 0.43,
+            "iou_at_least_half": 0.4303,
+            "mean_center_image_units": 0.0876,
+            "future_visual_cosine": 0.4702
+          },
+          "depth_projection": {
+            "mean_iou": 0.389,
+            "iou_at_least_half": 0.3872,
+            "mean_center_image_units": 0.1197
+          }
+        }
+      },
+      "chair": {
+        "pairs": 1998,
+        "houses": 15,
+        "methods": {
+          "copy_source_box": {
+            "mean_iou": 0.3068,
+            "iou_at_least_half": 0.2102,
+            "mean_center_image_units": 0.1018,
+            "future_visual_cosine": 0.6645
+          },
+          "joint": {
+            "mean_iou": 0.5011,
+            "iou_at_least_half": 0.5506,
+            "mean_center_image_units": 0.0645,
+            "future_visual_cosine": 0.7153
+          },
+          "direct_same_arch": {
+            "mean_iou": 0.5026,
+            "iou_at_least_half": 0.546,
+            "mean_center_image_units": 0.0645,
+            "future_visual_cosine": 0.5203
+          },
+          "depth_projection": {
+            "mean_iou": 0.487,
+            "iou_at_least_half": 0.519,
+            "mean_center_image_units": 0.0688
+          }
+        }
+      },
+      "clock": {
+        "pairs": 24,
+        "houses": 4,
+        "methods": {
+          "copy_source_box": {
+            "mean_iou": 0.0,
+            "iou_at_least_half": 0.0,
+            "mean_center_image_units": 0.2255,
+            "future_visual_cosine": 0.8542
+          },
+          "joint": {
+            "mean_iou": 0.7098,
+            "iou_at_least_half": 0.8333,
+            "mean_center_image_units": 0.0078,
+            "future_visual_cosine": 0.8308
+          },
+          "direct_same_arch": {
+            "mean_iou": 0.6655,
+            "iou_at_least_half": 0.7917,
+            "mean_center_image_units": 0.0086,
+            "future_visual_cosine": 0.6932
+          },
+          "depth_projection": {
+            "mean_iou": 0.8612,
+            "iou_at_least_half": 1.0,
+            "mean_center_image_units": 0.0028
+          }
+        }
+      },
+      "floor_lamp": {
+        "pairs": 241,
+        "houses": 4,
+        "methods": {
+          "copy_source_box": {
+            "mean_iou": 0.2937,
+            "iou_at_least_half": 0.1784,
+            "mean_center_image_units": 0.076,
+            "future_visual_cosine": 0.5663
+          },
+          "joint": {
+            "mean_iou": 0.3261,
+            "iou_at_least_half": 0.2863,
+            "mean_center_image_units": 0.1198,
+            "future_visual_cosine": 0.6369
+          },
+          "direct_same_arch": {
+            "mean_iou": 0.3399,
+            "iou_at_least_half": 0.3195,
+            "mean_center_image_units": 0.1144,
+            "future_visual_cosine": 0.3443
+          },
+          "depth_projection": {
+            "mean_iou": 0.2519,
+            "iou_at_least_half": 0.1826,
+            "mean_center_image_units": 0.135
+          }
+        }
+      },
+      "mirror": {
+        "pairs": 900,
+        "houses": 11,
+        "methods": {
+          "copy_source_box": {
+            "mean_iou": 0.2892,
+            "iou_at_least_half": 0.1578,
+            "mean_center_image_units": 0.0901,
+            "future_visual_cosine": 0.5829
+          },
+          "joint": {
+            "mean_iou": 0.5534,
+            "iou_at_least_half": 0.6167,
+            "mean_center_image_units": 0.0419,
+            "future_visual_cosine": 0.6355
+          },
+          "direct_same_arch": {
+            "mean_iou": 0.5485,
+            "iou_at_least_half": 0.5944,
+            "mean_center_image_units": 0.0436,
+            "future_visual_cosine": 0.4458
+          },
+          "depth_projection": {
+            "mean_iou": 0.5293,
+            "iou_at_least_half": 0.5656,
+            "mean_center_image_units": 0.0459
+          }
+        }
+      },
+      "picture_frame": {
+        "pairs": 170,
+        "houses": 2,
+        "methods": {
+          "copy_source_box": {
+            "mean_iou": 0.134,
+            "iou_at_least_half": 0.0353,
+            "mean_center_image_units": 0.0748,
+            "future_visual_cosine": 0.491
+          },
+          "joint": {
+            "mean_iou": 0.6031,
+            "iou_at_least_half": 0.7471,
+            "mean_center_image_units": 0.0187,
+            "future_visual_cosine": 0.5657
+          },
+          "direct_same_arch": {
+            "mean_iou": 0.6201,
+            "iou_at_least_half": 0.7588,
+            "mean_center_image_units": 0.0162,
+            "future_visual_cosine": 0.4178
+          },
+          "depth_projection": {
+            "mean_iou": 0.6919,
+            "iou_at_least_half": 0.8706,
+            "mean_center_image_units": 0.0116
+          }
+        }
+      },
+      "plant": {
+        "pairs": 421,
+        "houses": 4,
+        "methods": {
+          "copy_source_box": {
+            "mean_iou": 0.6458,
+            "iou_at_least_half": 0.7387,
+            "mean_center_image_units": 0.0828,
+            "future_visual_cosine": 0.6938
+          },
+          "joint": {
+            "mean_iou": 0.5327,
+            "iou_at_least_half": 0.5511,
+            "mean_center_image_units": 0.1171,
+            "future_visual_cosine": 0.6711
+          },
+          "direct_same_arch": {
+            "mean_iou": 0.5165,
+            "iou_at_least_half": 0.5321,
+            "mean_center_image_units": 0.1227,
+            "future_visual_cosine": 0.5356
+          },
+          "depth_projection": {
+            "mean_iou": 0.502,
+            "iou_at_least_half": 0.5012,
+            "mean_center_image_units": 0.1257
+          }
+        }
+      },
+      "potted_plant": {
+        "pairs": 1215,
+        "houses": 14,
+        "methods": {
+          "copy_source_box": {
+            "mean_iou": 0.33,
+            "iou_at_least_half": 0.228,
+            "mean_center_image_units": 0.0687,
+            "future_visual_cosine": 0.6352
+          },
+          "joint": {
+            "mean_iou": 0.4697,
+            "iou_at_least_half": 0.5029,
+            "mean_center_image_units": 0.0716,
+            "future_visual_cosine": 0.6799
+          },
+          "direct_same_arch": {
+            "mean_iou": 0.4783,
+            "iou_at_least_half": 0.5152,
+            "mean_center_image_units": 0.069,
+            "future_visual_cosine": 0.4395
+          },
+          "depth_projection": {
+            "mean_iou": 0.4474,
+            "iou_at_least_half": 0.4593,
+            "mean_center_image_units": 0.0792
+          }
+        }
+      },
+      "refrigerator": {
+        "pairs": 110,
+        "houses": 2,
+        "methods": {
+          "copy_source_box": {
+            "mean_iou": 0.2609,
+            "iou_at_least_half": 0.0909,
+            "mean_center_image_units": 0.1044,
+            "future_visual_cosine": 0.5625
+          },
+          "joint": {
+            "mean_iou": 0.5,
+            "iou_at_least_half": 0.5455,
+            "mean_center_image_units": 0.0622,
+            "future_visual_cosine": 0.6326
+          },
+          "direct_same_arch": {
+            "mean_iou": 0.5022,
+            "iou_at_least_half": 0.5636,
+            "mean_center_image_units": 0.0617,
+            "future_visual_cosine": 0.4046
+          },
+          "depth_projection": {
+            "mean_iou": 0.3865,
+            "iou_at_least_half": 0.3273,
+            "mean_center_image_units": 0.0763
+          }
+        }
+      },
+      "shelf": {
+        "pairs": 192,
+        "houses": 4,
+        "methods": {
+          "copy_source_box": {
+            "mean_iou": 0.2488,
+            "iou_at_least_half": 0.0729,
+            "mean_center_image_units": 0.0721,
+            "future_visual_cosine": 0.4627
+          },
+          "joint": {
+            "mean_iou": 0.4435,
+            "iou_at_least_half": 0.3906,
+            "mean_center_image_units": 0.0396,
+            "future_visual_cosine": 0.5368
+          },
+          "direct_same_arch": {
+            "mean_iou": 0.4326,
+            "iou_at_least_half": 0.3542,
+            "mean_center_image_units": 0.0426,
+            "future_visual_cosine": 0.3578
+          },
+          "depth_projection": {
+            "mean_iou": 0.4414,
+            "iou_at_least_half": 0.3802,
+            "mean_center_image_units": 0.0423
+          }
+        }
+      },
+      "sofa": {
+        "pairs": 1018,
+        "houses": 10,
+        "methods": {
+          "copy_source_box": {
+            "mean_iou": 0.4619,
+            "iou_at_least_half": 0.4361,
+            "mean_center_image_units": 0.1121,
+            "future_visual_cosine": 0.7107
+          },
+          "joint": {
+            "mean_iou": 0.5949,
+            "iou_at_least_half": 0.72,
+            "mean_center_image_units": 0.0937,
+            "future_visual_cosine": 0.7704
+          },
+          "direct_same_arch": {
+            "mean_iou": 0.5883,
+            "iou_at_least_half": 0.7092,
+            "mean_center_image_units": 0.0963,
+            "future_visual_cosine": 0.5862
+          },
+          "depth_projection": {
+            "mean_iou": 0.4373,
+            "iou_at_least_half": 0.4018,
+            "mean_center_image_units": 0.1556
+          }
+        }
+      },
+      "stool": {
+        "pairs": 1101,
+        "houses": 12,
+        "methods": {
+          "copy_source_box": {
+            "mean_iou": 0.2686,
+            "iou_at_least_half": 0.1508,
+            "mean_center_image_units": 0.0822,
+            "future_visual_cosine": 0.6144
+          },
+          "joint": {
+            "mean_iou": 0.4733,
+            "iou_at_least_half": 0.5059,
+            "mean_center_image_units": 0.0553,
+            "future_visual_cosine": 0.6613
+          },
+          "direct_same_arch": {
+            "mean_iou": 0.4776,
+            "iou_at_least_half": 0.5195,
+            "mean_center_image_units": 0.0548,
+            "future_visual_cosine": 0.5081
+          },
+          "depth_projection": {
+            "mean_iou": 0.4583,
+            "iou_at_least_half": 0.4968,
+            "mean_center_image_units": 0.0596
+          }
+        }
+      },
+      "table": {
+        "pairs": 1716,
+        "houses": 15,
+        "methods": {
+          "copy_source_box": {
+            "mean_iou": 0.3935,
+            "iou_at_least_half": 0.296,
+            "mean_center_image_units": 0.093,
+            "future_visual_cosine": 0.6748
+          },
+          "joint": {
+            "mean_iou": 0.5705,
+            "iou_at_least_half": 0.6952,
+            "mean_center_image_units": 0.0695,
+            "future_visual_cosine": 0.7201
+          },
+          "direct_same_arch": {
+            "mean_iou": 0.5531,
+            "iou_at_least_half": 0.6416,
+            "mean_center_image_units": 0.074,
+            "future_visual_cosine": 0.5706
+          },
+          "depth_projection": {
+            "mean_iou": 0.4592,
+            "iou_at_least_half": 0.4225,
+            "mean_center_image_units": 0.1047
+          }
+        }
+      },
+      "television_receiver": {
+        "pairs": 558,
+        "houses": 7,
+        "methods": {
+          "copy_source_box": {
+            "mean_iou": 0.3197,
+            "iou_at_least_half": 0.1613,
+            "mean_center_image_units": 0.1049,
+            "future_visual_cosine": 0.6646
+          },
+          "joint": {
+            "mean_iou": 0.5399,
+            "iou_at_least_half": 0.6075,
+            "mean_center_image_units": 0.0555,
+            "future_visual_cosine": 0.7136
+          },
+          "direct_same_arch": {
+            "mean_iou": 0.5437,
+            "iou_at_least_half": 0.6201,
+            "mean_center_image_units": 0.056,
+            "future_visual_cosine": 0.5015
+          },
+          "depth_projection": {
+            "mean_iou": 0.4479,
+            "iou_at_least_half": 0.4391,
+            "mean_center_image_units": 0.0826
+          }
+        }
+      },
+      "toilet": {
+        "pairs": 162,
+        "houses": 6,
+        "methods": {
+          "copy_source_box": {
+            "mean_iou": 0.4173,
+            "iou_at_least_half": 0.3086,
+            "mean_center_image_units": 0.0611,
+            "future_visual_cosine": 0.7403
+          },
+          "joint": {
+            "mean_iou": 0.5996,
+            "iou_at_least_half": 0.716,
+            "mean_center_image_units": 0.034,
+            "future_visual_cosine": 0.7626
+          },
+          "direct_same_arch": {
+            "mean_iou": 0.6093,
+            "iou_at_least_half": 0.7284,
+            "mean_center_image_units": 0.0346,
+            "future_visual_cosine": 0.5769
+          },
+          "depth_projection": {
+            "mean_iou": 0.5971,
+            "iou_at_least_half": 0.716,
+            "mean_center_image_units": 0.0392
+          }
+        }
+      },
+      "vase": {
+        "pairs": 154,
+        "houses": 2,
+        "methods": {
+          "copy_source_box": {
+            "mean_iou": 0.1428,
+            "iou_at_least_half": 0.0519,
+            "mean_center_image_units": 0.0704,
+            "future_visual_cosine": 0.5788
+          },
+          "joint": {
+            "mean_iou": 0.6342,
+            "iou_at_least_half": 0.7987,
+            "mean_center_image_units": 0.0118,
+            "future_visual_cosine": 0.6244
+          },
+          "direct_same_arch": {
+            "mean_iou": 0.6221,
+            "iou_at_least_half": 0.7792,
+            "mean_center_image_units": 0.0129,
+            "future_visual_cosine": 0.4394
+          },
+          "depth_projection": {
+            "mean_iou": 0.4922,
+            "iou_at_least_half": 0.4675,
+            "mean_center_image_units": 0.0191
+          }
+        }
+      },
+      "wall_art": {
+        "pairs": 1475,
+        "houses": 13,
+        "methods": {
+          "copy_source_box": {
+            "mean_iou": 0.2685,
+            "iou_at_least_half": 0.1193,
+            "mean_center_image_units": 0.1088,
+            "future_visual_cosine": 0.6339
+          },
+          "joint": {
+            "mean_iou": 0.5927,
+            "iou_at_least_half": 0.6793,
+            "mean_center_image_units": 0.0409,
+            "future_visual_cosine": 0.6836
+          },
+          "direct_same_arch": {
+            "mean_iou": 0.5861,
+            "iou_at_least_half": 0.6732,
+            "mean_center_image_units": 0.0406,
+            "future_visual_cosine": 0.4937
+          },
+          "depth_projection": {
+            "mean_iou": 0.5399,
+            "iou_at_least_half": 0.5769,
+            "mean_center_image_units": 0.0495
+          }
+        }
+      }
+    }
+  },
+  "house_paired_differences": {
+    "overall": {
+      "direct_same_arch": {
+        "iou": {
+          "houses_positive": 13,
+          "houses_tied": 0,
+          "houses_negative": 3,
+          "house_macro_mean": 0.00418,
+          "house_macro_bootstrap_95": [
+            0.00039,
+            0.0072
+          ],
+          "pooled_pair_mean": 0.00453
+        },
+        "iou_at_least_half": {
+          "houses_positive": 12,
+          "houses_tied": 0,
+          "houses_negative": 4,
+          "house_macro_mean": 0.00955,
+          "house_macro_bootstrap_95": [
+            0.00065,
+            0.01796
+          ],
+          "pooled_pair_mean": 0.01071
+        },
+        "center_error": {
+          "houses_positive": 14,
+          "houses_tied": 0,
+          "houses_negative": 2,
+          "house_macro_mean": 0.00127,
+          "house_macro_bootstrap_95": [
+            0.00063,
+            0.0019
+          ],
+          "pooled_pair_mean": 0.00136
+        }
+      },
+      "depth_projection": {
+        "iou": {
+          "houses_positive": 15,
+          "houses_tied": 0,
+          "houses_negative": 1,
+          "house_macro_mean": 0.06066,
+          "house_macro_bootstrap_95": [
+            0.04432,
+            0.0741
+          ],
+          "pooled_pair_mean": 0.06174
+        },
+        "iou_at_least_half": {
+          "houses_positive": 15,
+          "houses_tied": 0,
+          "houses_negative": 1,
+          "house_macro_mean": 0.12083,
+          "house_macro_bootstrap_95": [
+            0.08973,
+            0.14607
+          ],
+          "pooled_pair_mean": 0.12397
+        },
+        "center_error": {
+          "houses_positive": 15,
+          "houses_tied": 0,
+          "houses_negative": 1,
+          "house_macro_mean": 0.02088,
+          "house_macro_bootstrap_95": [
+            0.01616,
+            0.0252
+          ],
+          "pooled_pair_mean": 0.02109
+        }
+      }
+    },
+    "instance_crops": {
+      "direct_same_arch": {
+        "iou": {
+          "houses_positive": 12,
+          "houses_tied": 0,
+          "houses_negative": 4,
+          "house_macro_mean": 0.00433,
+          "house_macro_bootstrap_95": [
+            0.00031,
+            0.00763
+          ],
+          "pooled_pair_mean": 0.00465
+        },
+        "iou_at_least_half": {
+          "houses_positive": 11,
+          "houses_tied": 0,
+          "houses_negative": 5,
+          "house_macro_mean": 0.01055,
+          "house_macro_bootstrap_95": [
+            0.00181,
+            0.01872
+          ],
+          "pooled_pair_mean": 0.01158
+        },
+        "center_error": {
+          "houses_positive": 14,
+          "houses_tied": 0,
+          "houses_negative": 2,
+          "house_macro_mean": 0.00137,
+          "house_macro_bootstrap_95": [
+            0.00069,
+            0.00205
+          ],
+          "pooled_pair_mean": 0.00145
+        }
+      },
+      "depth_projection": {
+        "iou": {
+          "houses_positive": 15,
+          "houses_tied": 0,
+          "houses_negative": 1,
+          "house_macro_mean": 0.06514,
+          "house_macro_bootstrap_95": [
+            0.04806,
+            0.07891
+          ],
+          "pooled_pair_mean": 0.06589
+        },
+        "iou_at_least_half": {
+          "houses_positive": 15,
+          "houses_tied": 0,
+          "houses_negative": 1,
+          "house_macro_mean": 0.12811,
+          "house_macro_bootstrap_95": [
+            0.09569,
+            0.15438
+          ],
+          "pooled_pair_mean": 0.13071
+        },
+        "center_error": {
+          "houses_positive": 15,
+          "houses_tied": 0,
+          "houses_negative": 1,
+          "house_macro_mean": 0.02191,
+          "house_macro_bootstrap_95": [
+            0.01698,
+            0.02645
+          ],
+          "pooled_pair_mean": 0.02206
+        }
+      }
+    },
+    "actual_proposals": {
+      "direct_same_arch": {
+        "iou": {
+          "houses_positive": 9,
+          "houses_tied": 0,
+          "houses_negative": 7,
+          "house_macro_mean": 0.0007,
+          "house_macro_bootstrap_95": [
+            -0.00977,
+            0.01114
+          ],
+          "pooled_pair_mean": 0.00155
+        },
+        "iou_at_least_half": {
+          "houses_positive": 3,
+          "houses_tied": 5,
+          "houses_negative": 8,
+          "house_macro_mean": -0.012,
+          "house_macro_bootstrap_95": [
+            -0.04301,
+            0.02379
+          ],
+          "pooled_pair_mean": -0.01127
+        },
+        "center_error": {
+          "houses_positive": 6,
+          "houses_tied": 0,
+          "houses_negative": 10,
+          "house_macro_mean": -0.00128,
+          "house_macro_bootstrap_95": [
+            -0.00305,
+            0.0002
+          ],
+          "pooled_pair_mean": -0.00106
+        }
+      },
+      "depth_projection": {
+        "iou": {
+          "houses_positive": 0,
+          "houses_tied": 0,
+          "houses_negative": 16,
+          "house_macro_mean": -0.04308,
+          "house_macro_bootstrap_95": [
+            -0.0567,
+            -0.03057
+          ],
+          "pooled_pair_mean": -0.04341
+        },
+        "iou_at_least_half": {
+          "houses_positive": 1,
+          "houses_tied": 2,
+          "houses_negative": 13,
+          "house_macro_mean": -0.0486,
+          "house_macro_bootstrap_95": [
+            -0.06905,
+            -0.02752
+          ],
+          "pooled_pair_mean": -0.0467
+        },
+        "center_error": {
+          "houses_positive": 2,
+          "houses_tied": 0,
+          "houses_negative": 14,
+          "house_macro_mean": -0.00377,
+          "house_macro_bootstrap_95": [
+            -0.00575,
+            -0.00197
+          ],
+          "pooled_pair_mean": -0.00363
+        }
+      }
+    }
+  },
+  "door_in_training": false
+}

@@ -1,0 +1,50 @@
+{
+  "protocol": "For each held-out source with at least two known same-instance visible future views, both alternatives rank exactly the same candidates using the deployed framing function alone. Measured utility uses the annotated future box. Ties get the mean measured utility. Reachability, action cost, occlusion and native navigation reports are outside this test.",
+  "cohorts": {
+    "instance_crops": {
+      "sources": 3553,
+      "houses": 16,
+      "mean_observed_framing": {
+        "joint": 0.29815,
+        "geometry": 0.29113,
+        "uniform": 0.25201,
+        "oracle": 0.33664
+      },
+      "house_mean_joint_minus_geometry": 0.00647,
+      "house_bootstrap_95": [
+        0.00375,
+        0.00946
+      ]
+    },
+    "all": {
+      "sources": 3850,
+      "houses": 16,
+      "mean_observed_framing": {
+        "joint": 0.29123,
+        "geometry": 0.28477,
+        "uniform": 0.24703,
+        "oracle": 0.32705
+      },
+      "house_mean_joint_minus_geometry": 0.006,
+      "house_bootstrap_95": [
+        0.00348,
+        0.00879
+      ]
+    },
+    "actual_proposals": {
+      "sources": 297,
+      "houses": 16,
+      "mean_observed_framing": {
+        "joint": 0.20848,
+        "geometry": 0.20876,
+        "uniform": 0.18747,
+        "oracle": 0.21228
+      },
+      "house_mean_joint_minus_geometry": -0.00038,
+      "house_bootstrap_95": [
+        -0.00111,
+        0.0002
+      ]
+    }
+  }
+}

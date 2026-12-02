@@ -1,0 +1,85 @@
+{
+  "source_sha256": "d9cdbc1f39616d3d4d01acd7cd92eb0f0215a2802c24aa30b3c096d926a62d4e",
+  "additional_api_calls": 0,
+  "protocol": "Call original source_support and _metric_frame on frozen native regions with depth-gate success assumed to isolate region acceptance. Initial-reference rows correspond to runtime applicability. Future rows are diagnostic if reused as new source; they are not normally gated during an ongoing pair.",
+  "rows": [
+    {
+      "category": "wall_art",
+      "stage": "initial_reference",
+      "candidates": [
+        {
+          "index": 0,
+          "region_in_cue": 0.0,
+          "cue_covered": 0.0,
+          "would_admit": false,
+          "mask_iou_against_same_instance": 0.0
+        }
+      ],
+      "kept": 0,
+      "all_rejected": true,
+      "newly_correct": 0
+    },
+    {
+      "category": "wall_art",
+      "stage": "prospective_reference_only",
+      "candidates": [
+        {
+          "index": 0,
+          "region_in_cue": 0.0,
+          "cue_covered": 0.0,
+          "would_admit": false,
+          "mask_iou_against_same_instance": 0.0
+        }
+      ],
+      "kept": 0,
+      "all_rejected": true,
+      "newly_correct": 0
+    },
+    {
+      "category": "chair",
+      "stage": "initial_reference",
+      "candidates": [
+        {
+          "index": 0,
+          "region_in_cue": 0.0054,
+          "cue_covered": 0.0044,
+          "would_admit": false,
+          "mask_iou_against_same_instance": 0.0
+        },
+        {
+          "index": 1,
+          "region_in_cue": 0.0815,
+          "cue_covered": 0.9415,
+          "would_admit": false,
+          "mask_iou_against_same_instance": 0.0
+        }
+      ],
+      "kept": 0,
+      "all_rejected": true,
+      "newly_correct": 0
+    },
+    {
+      "category": "chair",
+      "stage": "prospective_reference_only",
+      "candidates": [
+        {
+          "index": 0,
+          "region_in_cue": 0.241,
+          "cue_covered": 0.1207,
+          "would_admit": false,
+          "mask_iou_against_same_instance": 0.0
+        },
+        {
+          "index": 1,
+          "region_in_cue": 1.0,
+          "cue_covered": 0.0785,
+          "would_admit": true,
+          "mask_iou_against_same_instance": 0.0
+        }
+      ],
+      "kept": 1,
+      "all_rejected": false,
+      "newly_correct": 0
+    }
+  ]
+}

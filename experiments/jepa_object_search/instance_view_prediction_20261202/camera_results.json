@@ -1,0 +1,16 @@
+{
+  "source_action": 231,
+  "visible_transitions": 16,
+  "other_transitions": 9,
+  "inputs": "depth median within first accepted box, known replay camera transform and source crop",
+  "boxes": {
+    "mean_iou_on_visible": 0.4962,
+    "iou_at_half_on_visible": 12,
+    "nonempty_on_invisible": 0
+  },
+  "projection_boxes": {
+    "mean_iou_on_visible": 0.4953,
+    "iou_at_half_on_visible": 11,
+    "nonempty_on_invisible": 0
+  }
+}
