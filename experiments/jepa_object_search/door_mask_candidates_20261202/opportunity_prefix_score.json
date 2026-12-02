@@ -1,0 +1,32 @@
+{
+  "included_as_full_episode": false,
+  "cause": "decision_provider_timeout",
+  "first_affected_action": 222,
+  "clean_actions": 221,
+  "executed_before_quarantine": 226,
+  "required": 3,
+  "unique_credited": 4,
+  "official_false_positives": 0,
+  "official_repetitions": 0,
+  "reports": [
+    {
+      "action": 25,
+      "new": 2,
+      "new_visible": 1
+    },
+    {
+      "action": 106,
+      "new": 2,
+      "new_visible": 0
+    },
+    {
+      "action": 205,
+      "new": 0,
+      "new_visible": 0
+    }
+  ],
+  "mode": "many",
+  "diagnostic_scorer_success": true,
+  "first_quota_action": 106,
+  "diagnostic_end_action_appended": true
+}

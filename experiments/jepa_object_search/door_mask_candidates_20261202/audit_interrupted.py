@@ -10,7 +10,7 @@ sys.path.insert(0, str(ROOT/'door_confidence_20261202'))
 from audit_live import RecordedActions, case, environment, evaluate, evidence, replay
 
 
-def main():
+def main(output=None):
     trial, = [p.parent for p in (HERE/'trials/full').glob('*/quarantine.json')
               if not p.with_name('executed_actions_private.json').exists()
               and '502 Server Error: Bad Gateway' in p.with_name('run.log').read_text(errors='replace')]
@@ -51,10 +51,16 @@ def main():
                    official_false_positives=result['false_positive_count'], official_repetitions=result['repeat_report_count'],
                    reports=[dict(action=r['step']+1,new=len(r['new_targets']),new_visible=v['newly_credited_targets_visible'])
                             for r,v in zip(reports,independently)])
-    (HERE/'interrupted_results.json').write_text(json.dumps(summary,indent=2)+'\n')
+    if output is None:
+        output = HERE/'interrupted_results.json'
+    else:
+        summary.update(mode=result['target_mode'],diagnostic_scorer_success=bool(result['success']),
+                       first_quota_action=result['all_required_found_step']+1 if result['all_required_found_step'] is not None else None,
+                       diagnostic_end_action_appended=True)
+    output.write_text(json.dumps(summary,indent=2)+'\n')
     print(json.dumps(summary))
 
 
 if __name__ == '__main__':
     os.umask(0o077)
-    main()
+    main(HERE/'opportunity_prefix_score.json' if sys.argv[1:]==['score-prefix'] else None)

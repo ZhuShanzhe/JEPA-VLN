@@ -1,0 +1,251 @@
+{
+  "opportunities": [
+    {
+      "action_number": 229,
+      "target_ordinal": 3,
+      "visible_pixels": 27673,
+      "action_id": 1,
+      "mapper_frame": 292,
+      "keyframe": true,
+      "action_name": "MOVE_FORWARD",
+      "mode": "explore",
+      "decision_calls": 0,
+      "white_door_split_calls": 0,
+      "actual_sam_segment_calls": 0,
+      "actual_sam_pick_calls": 0,
+      "caption_results": 0,
+      "matching_source_events": 0,
+      "offline_mask_count": 24,
+      "offline_best_mask": {
+        "mask_id": 12,
+        "iou": 0.6443,
+        "purity": 0.6713,
+        "coverage": 0.9413
+      },
+      "raw_cue_sampling_slot": true,
+      "offline_top_detector_boxes": [
+        {
+          "rank": 1,
+          "confidence": 0.4796,
+          "usable_box": true,
+          "passes_raw_cue": false,
+          "target_box_iou": 0.0
+        },
+        {
+          "rank": 2,
+          "confidence": 0.36,
+          "usable_box": true,
+          "passes_raw_cue": false,
+          "target_box_iou": 0.0716
+        }
+      ]
+    },
+    {
+      "action_number": 230,
+      "target_ordinal": 3,
+      "visible_pixels": 27959,
+      "action_id": 1,
+      "mapper_frame": 293,
+      "keyframe": true,
+      "action_name": "MOVE_FORWARD",
+      "mode": "explore",
+      "decision_calls": 0,
+      "white_door_split_calls": 0,
+      "actual_sam_segment_calls": 0,
+      "actual_sam_pick_calls": 0,
+      "caption_results": 0,
+      "matching_source_events": 0,
+      "offline_mask_count": 24,
+      "offline_best_mask": {
+        "mask_id": 15,
+        "iou": 0.9181,
+        "purity": 0.9863,
+        "coverage": 0.9299
+      },
+      "raw_cue_sampling_slot": false,
+      "offline_top_detector_boxes": [
+        {
+          "rank": 1,
+          "confidence": 0.6205,
+          "usable_box": true,
+          "passes_raw_cue": true,
+          "target_box_iou": 0.0
+        }
+      ]
+    },
+    {
+      "action_number": 231,
+      "target_ordinal": 3,
+      "visible_pixels": 20783,
+      "action_id": 1,
+      "mapper_frame": 294,
+      "keyframe": true,
+      "action_name": "MOVE_FORWARD",
+      "mode": "explore",
+      "decision_calls": 0,
+      "white_door_split_calls": 0,
+      "actual_sam_segment_calls": 0,
+      "actual_sam_pick_calls": 0,
+      "caption_results": 0,
+      "matching_source_events": 0,
+      "offline_mask_count": 24,
+      "offline_best_mask": {
+        "mask_id": 4,
+        "iou": 0.0025,
+        "purity": 0.0028,
+        "coverage": 0.0223
+      },
+      "raw_cue_sampling_slot": false,
+      "offline_top_detector_boxes": [
+        {
+          "rank": 1,
+          "confidence": 0.6602,
+          "usable_box": true,
+          "passes_raw_cue": true,
+          "target_box_iou": 0.0
+        }
+      ]
+    },
+    {
+      "action_number": 231,
+      "target_ordinal": 5,
+      "visible_pixels": 33220,
+      "action_id": 1,
+      "mapper_frame": 294,
+      "keyframe": true,
+      "action_name": "MOVE_FORWARD",
+      "mode": "explore",
+      "decision_calls": 0,
+      "white_door_split_calls": 0,
+      "actual_sam_segment_calls": 0,
+      "actual_sam_pick_calls": 0,
+      "caption_results": 0,
+      "matching_source_events": 0,
+      "offline_mask_count": 24,
+      "offline_best_mask": {
+        "mask_id": 16,
+        "iou": 0.8853,
+        "purity": 0.9908,
+        "coverage": 0.8926
+      },
+      "raw_cue_sampling_slot": false,
+      "offline_top_detector_boxes": [
+        {
+          "rank": 1,
+          "confidence": 0.6602,
+          "usable_box": true,
+          "passes_raw_cue": true,
+          "target_box_iou": 0.9283
+        }
+      ]
+    },
+    {
+      "action_number": 232,
+      "target_ordinal": 5,
+      "visible_pixels": 40185,
+      "action_id": 3,
+      "mapper_frame": 295,
+      "keyframe": true,
+      "action_name": "TURN_RIGHT",
+      "mode": "explore",
+      "decision_calls": 0,
+      "white_door_split_calls": 0,
+      "actual_sam_segment_calls": 0,
+      "actual_sam_pick_calls": 0,
+      "caption_results": 0,
+      "matching_source_events": 0,
+      "offline_mask_count": 24,
+      "offline_best_mask": {
+        "mask_id": 16,
+        "iou": 0.8689,
+        "purity": 0.9951,
+        "coverage": 0.8726
+      },
+      "raw_cue_sampling_slot": false,
+      "offline_top_detector_boxes": [
+        {
+          "rank": 1,
+          "confidence": 0.6999,
+          "usable_box": true,
+          "passes_raw_cue": true,
+          "target_box_iou": 0.9193
+        }
+      ]
+    },
+    {
+      "action_number": 233,
+      "target_ordinal": 5,
+      "visible_pixels": 123968,
+      "action_id": 3,
+      "mapper_frame": 296,
+      "keyframe": true,
+      "action_name": "TURN_RIGHT",
+      "mode": "explore",
+      "decision_calls": 0,
+      "white_door_split_calls": 0,
+      "actual_sam_segment_calls": 0,
+      "actual_sam_pick_calls": 0,
+      "caption_results": 0,
+      "matching_source_events": 0,
+      "offline_mask_count": 24,
+      "offline_best_mask": {
+        "mask_id": 5,
+        "iou": 0.8719,
+        "purity": 1.0,
+        "coverage": 0.8719
+      },
+      "raw_cue_sampling_slot": false,
+      "offline_top_detector_boxes": [
+        {
+          "rank": 1,
+          "confidence": 0.8709,
+          "usable_box": true,
+          "passes_raw_cue": true,
+          "target_box_iou": 0.9543
+        }
+      ]
+    }
+  ],
+  "official": {
+    "steps": 300,
+    "budget": 300,
+    "required": 3,
+    "unique_credited": 2,
+    "reports": 2,
+    "false_positives": 0,
+    "repetitions": 0,
+    "success": false,
+    "mode": "many"
+  },
+  "all_required_found_step": null,
+  "finished_by_agent": false,
+  "termination": "max_steps",
+  "targets_available": 5,
+  "earlier_pick_requests": {
+    "215": [
+      {
+        "frame": 278,
+        "mask_ids": [
+          1
+        ],
+        "queued": true
+      }
+    ],
+    "219": [
+      {
+        "frame": 282,
+        "mask_ids": [
+          1
+        ],
+        "queued": true
+      }
+    ]
+  },
+  "older_candidate": {
+    "delivery_action": 232,
+    "review_action": 244,
+    "candidate": "c35",
+    "source_frame": 278,
+    "merged_with_already_reported_instance": 2
+  }
+}
