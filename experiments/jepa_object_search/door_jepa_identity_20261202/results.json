@@ -1,0 +1,440 @@
+{
+  "houses": 1,
+  "weights_reused": true,
+  "read_only": true,
+  "api_requests": 0,
+  "key_action_numbers": [
+    165,
+    175
+  ],
+  "panels": {
+    "logged_mask_box": {
+      "observations": 5,
+      "physical_instances": 2,
+      "pairs": 9,
+      "same": 6,
+      "different": 3,
+      "variants": {
+        "simulator_rgbd_pose": {
+          "dino_cosine": {
+            "scored": 9,
+            "positive": 6,
+            "negative": 3,
+            "auc": 1.0,
+            "key_pair": {
+              "scored": 2,
+              "positive": 2,
+              "negative": 0
+            },
+            "key_scores": [
+              0.812484,
+              0.902956
+            ]
+          },
+          "heading_jepa_v20": {
+            "scored": 9,
+            "positive": 6,
+            "negative": 3,
+            "auc": 1.0,
+            "threshold": 0.830586,
+            "same_accepted": 3,
+            "different_accepted": 0,
+            "key_pair": {
+              "scored": 2,
+              "positive": 2,
+              "negative": 0,
+              "threshold": 0.830586,
+              "same_accepted": 2,
+              "different_accepted": 0
+            },
+            "key_scores": [
+              0.837819,
+              0.948489
+            ]
+          },
+          "map_distance_30cm": {
+            "scored": 9,
+            "positive": 6,
+            "negative": 3,
+            "auc": 1.0,
+            "threshold": -0.3,
+            "same_accepted": 2,
+            "different_accepted": 0,
+            "key_pair": {
+              "scored": 2,
+              "positive": 2,
+              "negative": 0,
+              "threshold": -0.3,
+              "same_accepted": 2,
+              "different_accepted": 0
+            },
+            "key_scores": [
+              -0.255484,
+              -0.205285
+            ]
+          },
+          "pose_jepa_v21": {
+            "scored": 9,
+            "positive": 6,
+            "negative": 3,
+            "auc": 1.0,
+            "threshold": 0.798269,
+            "same_accepted": 3,
+            "different_accepted": 0,
+            "key_pair": {
+              "scored": 2,
+              "positive": 2,
+              "negative": 0,
+              "threshold": 0.798269,
+              "same_accepted": 2,
+              "different_accepted": 0
+            },
+            "key_scores": [
+              0.913942,
+              0.986699
+            ]
+          },
+          "pose_direct_v21": {
+            "scored": 9,
+            "positive": 6,
+            "negative": 3,
+            "auc": 1.0,
+            "threshold": 0.984526,
+            "same_accepted": 5,
+            "different_accepted": 0,
+            "key_pair": {
+              "scored": 2,
+              "positive": 2,
+              "negative": 0,
+              "threshold": 0.984526,
+              "same_accepted": 2,
+              "different_accepted": 0
+            },
+            "key_scores": [
+              0.999785,
+              0.999941
+            ]
+          },
+          "identity_stage3_jepa": {
+            "scored": 9,
+            "positive": 6,
+            "negative": 3,
+            "auc": 1.0,
+            "threshold": 0.840653,
+            "same_accepted": 1,
+            "different_accepted": 0,
+            "key_pair": {
+              "scored": 2,
+              "positive": 2,
+              "negative": 0,
+              "threshold": 0.840653,
+              "same_accepted": 1,
+              "different_accepted": 0
+            },
+            "key_scores": [
+              0.838203,
+              0.953148
+            ]
+          },
+          "identity_stage3_direct": {
+            "scored": 9,
+            "positive": 6,
+            "negative": 3,
+            "auc": 1.0,
+            "threshold": 0.95973,
+            "same_accepted": 4,
+            "different_accepted": 0,
+            "key_pair": {
+              "scored": 2,
+              "positive": 2,
+              "negative": 0,
+              "threshold": 0.95973,
+              "same_accepted": 2,
+              "different_accepted": 0
+            },
+            "key_scores": [
+              0.994011,
+              0.998092
+            ]
+          }
+        },
+        "pose_shift_30cm": {
+          "dino_cosine": {
+            "scored": 9,
+            "positive": 6,
+            "negative": 3,
+            "auc": 1.0,
+            "key_pair": {
+              "scored": 2,
+              "positive": 2,
+              "negative": 0
+            },
+            "key_scores": [
+              0.812484,
+              0.902956
+            ]
+          },
+          "heading_jepa_v20": {
+            "scored": 9,
+            "positive": 6,
+            "negative": 3,
+            "auc": 1.0,
+            "threshold": 0.830586,
+            "same_accepted": 3,
+            "different_accepted": 0,
+            "key_pair": {
+              "scored": 2,
+              "positive": 2,
+              "negative": 0,
+              "threshold": 0.830586,
+              "same_accepted": 2,
+              "different_accepted": 0
+            },
+            "key_scores": [
+              0.837819,
+              0.948489
+            ]
+          },
+          "map_distance_30cm": {
+            "scored": 9,
+            "positive": 6,
+            "negative": 3,
+            "auc": 0.8333,
+            "threshold": -0.3,
+            "same_accepted": 0,
+            "different_accepted": 0,
+            "key_pair": {
+              "scored": 2,
+              "positive": 2,
+              "negative": 0,
+              "threshold": -0.3,
+              "same_accepted": 0,
+              "different_accepted": 0
+            },
+            "key_scores": [
+              -0.736206,
+              -0.702707
+            ]
+          },
+          "pose_jepa_v21": {
+            "scored": 9,
+            "positive": 6,
+            "negative": 3,
+            "auc": 1.0,
+            "threshold": 0.798269,
+            "same_accepted": 3,
+            "different_accepted": 0,
+            "key_pair": {
+              "scored": 2,
+              "positive": 2,
+              "negative": 0,
+              "threshold": 0.798269,
+              "same_accepted": 2,
+              "different_accepted": 0
+            },
+            "key_scores": [
+              0.819767,
+              0.871468
+            ]
+          },
+          "pose_direct_v21": {
+            "scored": 9,
+            "positive": 6,
+            "negative": 3,
+            "auc": 1.0,
+            "threshold": 0.984526,
+            "same_accepted": 5,
+            "different_accepted": 0,
+            "key_pair": {
+              "scored": 2,
+              "positive": 2,
+              "negative": 0,
+              "threshold": 0.984526,
+              "same_accepted": 2,
+              "different_accepted": 0
+            },
+            "key_scores": [
+              0.9994,
+              0.999459
+            ]
+          },
+          "identity_stage3_jepa": {
+            "scored": 9,
+            "positive": 6,
+            "negative": 3,
+            "auc": 1.0,
+            "threshold": 0.840653,
+            "same_accepted": 1,
+            "different_accepted": 0,
+            "key_pair": {
+              "scored": 2,
+              "positive": 2,
+              "negative": 0,
+              "threshold": 0.840653,
+              "same_accepted": 0,
+              "different_accepted": 0
+            },
+            "key_scores": [
+              0.736675,
+              0.746469
+            ]
+          },
+          "identity_stage3_direct": {
+            "scored": 9,
+            "positive": 6,
+            "negative": 3,
+            "auc": 1.0,
+            "threshold": 0.95973,
+            "same_accepted": 4,
+            "different_accepted": 0,
+            "key_pair": {
+              "scored": 2,
+              "positive": 2,
+              "negative": 0,
+              "threshold": 0.95973,
+              "same_accepted": 2,
+              "different_accepted": 0
+            },
+            "key_scores": [
+              0.989119,
+              0.98976
+            ]
+          }
+        }
+      }
+    },
+    "oracle_box": {
+      "observations": 60,
+      "physical_instances": 4,
+      "pairs": 1719,
+      "same": 564,
+      "different": 1155,
+      "variants": {
+        "simulator_rgbd_pose": {
+          "dino_cosine": {
+            "scored": 1719,
+            "positive": 564,
+            "negative": 1155,
+            "auc": 0.8329
+          },
+          "heading_jepa_v20": {
+            "scored": 1719,
+            "positive": 564,
+            "negative": 1155,
+            "auc": 0.8237,
+            "threshold": 0.830586,
+            "same_accepted": 72,
+            "different_accepted": 0
+          },
+          "map_distance_30cm": {
+            "scored": 1719,
+            "positive": 564,
+            "negative": 1155,
+            "auc": 0.9954,
+            "threshold": -0.3,
+            "same_accepted": 193,
+            "different_accepted": 0
+          },
+          "pose_jepa_v21": {
+            "scored": 1719,
+            "positive": 564,
+            "negative": 1155,
+            "auc": 0.9681,
+            "threshold": 0.798269,
+            "same_accepted": 170,
+            "different_accepted": 0
+          },
+          "pose_direct_v21": {
+            "scored": 1719,
+            "positive": 564,
+            "negative": 1155,
+            "auc": 0.9623,
+            "threshold": 0.984526,
+            "same_accepted": 279,
+            "different_accepted": 2
+          },
+          "identity_stage3_jepa": {
+            "scored": 1719,
+            "positive": 564,
+            "negative": 1155,
+            "auc": 0.9658,
+            "threshold": 0.840653,
+            "same_accepted": 100,
+            "different_accepted": 0
+          },
+          "identity_stage3_direct": {
+            "scored": 1719,
+            "positive": 564,
+            "negative": 1155,
+            "auc": 0.9553,
+            "threshold": 0.95973,
+            "same_accepted": 196,
+            "different_accepted": 0
+          }
+        },
+        "pose_shift_30cm": {
+          "dino_cosine": {
+            "scored": 1719,
+            "positive": 564,
+            "negative": 1155,
+            "auc": 0.8329
+          },
+          "heading_jepa_v20": {
+            "scored": 1719,
+            "positive": 564,
+            "negative": 1155,
+            "auc": 0.8237,
+            "threshold": 0.830586,
+            "same_accepted": 72,
+            "different_accepted": 0
+          },
+          "map_distance_30cm": {
+            "scored": 1719,
+            "positive": 564,
+            "negative": 1155,
+            "auc": 0.9682,
+            "threshold": -0.3,
+            "same_accepted": 41,
+            "different_accepted": 0
+          },
+          "pose_jepa_v21": {
+            "scored": 1719,
+            "positive": 564,
+            "negative": 1155,
+            "auc": 0.9524,
+            "threshold": 0.798269,
+            "same_accepted": 101,
+            "different_accepted": 0
+          },
+          "pose_direct_v21": {
+            "scored": 1719,
+            "positive": 564,
+            "negative": 1155,
+            "auc": 0.9452,
+            "threshold": 0.984526,
+            "same_accepted": 219,
+            "different_accepted": 0
+          },
+          "identity_stage3_jepa": {
+            "scored": 1719,
+            "positive": 564,
+            "negative": 1155,
+            "auc": 0.9501,
+            "threshold": 0.840653,
+            "same_accepted": 58,
+            "different_accepted": 0
+          },
+          "identity_stage3_direct": {
+            "scored": 1719,
+            "positive": 564,
+            "negative": 1155,
+            "auc": 0.9391,
+            "threshold": 0.95973,
+            "same_accepted": 140,
+            "different_accepted": 0
+          }
+        }
+      }
+    }
+  }
+}

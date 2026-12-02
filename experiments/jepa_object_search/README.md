@@ -173,3 +173,5 @@ HSSD 的代理目标是新增可见性。开发集 48 个起点中只有 2 个�
 [复看定位与观察位续走](relocalization_revisit_20261201/README.md)
 
 [实例深度与复看证据](instance_depth_revisit_20261201/README.md)
+
+[白门跨视角 JEPA 复用](door_jepa_identity_20261202/README.md)
