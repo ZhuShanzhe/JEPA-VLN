@@ -1,0 +1,90 @@
+{
+  "targets_credited_before": 0,
+  "targets_credited_after": 0,
+  "all_reports": [],
+  "independently_counted_new": 0,
+  "independently_counted_false": 0,
+  "independently_counted_repeats": 0,
+  "identity_audit": [
+    {
+      "reference_action": 26,
+      "current_action": 30,
+      "score": 0.9426,
+      "evidence": "ambiguous_box",
+      "both_task_eligible": false,
+      "target_credited_before_breakpoint": null
+    }
+  ],
+  "large_box_audit": [
+    {
+      "action_number": 30,
+      "box_fraction": 0.4942,
+      "top_target_pixel_share": 0.8356
+    }
+  ],
+  "target_visibility_by_step": [
+    {
+      "action_number": 30,
+      "target_screen_fraction": 0.4132,
+      "candidate_target_fractions": [
+        0.8356,
+        0.0
+      ]
+    },
+    {
+      "action_number": 31,
+      "target_screen_fraction": 0.2715,
+      "candidate_target_fractions": [
+        0.8495
+      ]
+    },
+    {
+      "action_number": 32,
+      "target_screen_fraction": 0.3603,
+      "candidate_target_fractions": []
+    },
+    {
+      "action_number": 33,
+      "target_screen_fraction": 0.3705,
+      "candidate_target_fractions": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "action_number": 34,
+      "target_screen_fraction": 0.171,
+      "candidate_target_fractions": []
+    },
+    {
+      "action_number": 35,
+      "target_screen_fraction": 0.0,
+      "candidate_target_fractions": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "action_number": 36,
+      "target_screen_fraction": 0.0,
+      "candidate_target_fractions": []
+    },
+    {
+      "action_number": 37,
+      "target_screen_fraction": 0.0,
+      "candidate_target_fractions": [
+        0.0
+      ]
+    },
+    {
+      "action_number": 38,
+      "target_screen_fraction": 0.0,
+      "candidate_target_fractions": []
+    },
+    {
+      "action_number": 39,
+      "target_screen_fraction": 0.0,
+      "candidate_target_fractions": []
+    }
+  ]
+}
