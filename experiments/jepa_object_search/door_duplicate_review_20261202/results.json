@@ -1,0 +1,332 @@
+{
+  "first_action": 164,
+  "budget": 28,
+  "same_restored_state": true,
+  "state_differences": [],
+  "before": {
+    "actions": 28,
+    "visible_steps": 25,
+    "near_steps": 10,
+    "joint_steps": 8,
+    "reports": 0,
+    "outside_reports": 0,
+    "new_instances": 0,
+    "new_with_pixels": 0,
+    "repeated_report_actions": 0,
+    "reports_with_new_instances": 0,
+    "jepa_view_actions": 10,
+    "verified_provider_calls": 82
+  },
+  "fixed": {
+    "metrics": {
+      "actions": 28,
+      "visible_steps": 25,
+      "near_steps": 10,
+      "joint_steps": 8,
+      "reports": 0,
+      "outside_reports": 0,
+      "new_instances": 0,
+      "new_with_pixels": 0,
+      "repeated_report_actions": 0,
+      "reports_with_new_instances": 0,
+      "jepa_view_actions": 10,
+      "verified_provider_calls": 83
+    },
+    "events": {
+      "door_visual_split": 8,
+      "door_mask_refinement": 8,
+      "door_source_rgb_geometry_mismatch": 2,
+      "door_mask_depth_missing": 2,
+      "door_mask_depth": 10,
+      "door_jepa_view_action": 10,
+      "door_jepa_identity_scores": 9,
+      "door_archived_color_reply_used": 1,
+      "door_color_conflict_saved": 1,
+      "door_sync_ready": 6,
+      "door_color_review_hold": 3,
+      "door_sync_wait": 1,
+      "door_color_localization_scan": 1,
+      "door_color_rechecked": 1,
+      "door_duplicate_queued": 1,
+      "door_duplicate_resolved": 1,
+      "door_pair_native_commit": 1
+    },
+    "identity_pairs": [
+      {
+        "reference_action": 165,
+        "current_action": 168,
+        "threshold": 0.830586,
+        "scores": [
+          [
+            0.0249,
+            0.3661
+          ]
+        ],
+        "map_gaps_m": [
+          [
+            1.564,
+            2.142
+          ]
+        ],
+        "nominated": 0,
+        "reference_colors": [
+          "yes"
+        ],
+        "current_colors": [
+          "yes",
+          "no"
+        ]
+      },
+      {
+        "reference_action": 165,
+        "current_action": 175,
+        "threshold": 0.830586,
+        "scores": [
+          [
+            0.8413
+          ]
+        ],
+        "map_gaps_m": [
+          [
+            1.133
+          ]
+        ],
+        "nominated": 1,
+        "reference_colors": [
+          "yes"
+        ],
+        "current_colors": [
+          "no"
+        ]
+      },
+      {
+        "reference_action": 168,
+        "current_action": 175,
+        "threshold": 0.830586,
+        "scores": [
+          [
+            0.0368
+          ],
+          [
+            0.628
+          ]
+        ],
+        "map_gaps_m": [
+          [
+            2.077
+          ],
+          [
+            1.108
+          ]
+        ],
+        "nominated": 0,
+        "reference_colors": [
+          "yes",
+          "no"
+        ],
+        "current_colors": [
+          "no"
+        ]
+      },
+      {
+        "reference_action": 165,
+        "current_action": 177,
+        "threshold": 0.830586,
+        "scores": [
+          [
+            0.3751
+          ]
+        ],
+        "map_gaps_m": [
+          [
+            0.862
+          ]
+        ],
+        "nominated": 0,
+        "reference_colors": [
+          "yes"
+        ],
+        "current_colors": [
+          "yes"
+        ]
+      },
+      {
+        "reference_action": 175,
+        "current_action": 177,
+        "threshold": 0.830586,
+        "scores": [
+          [
+            0.4055
+          ]
+        ],
+        "map_gaps_m": [
+          [
+            1.71
+          ]
+        ],
+        "nominated": 0,
+        "reference_colors": [
+          "no"
+        ],
+        "current_colors": [
+          "yes"
+        ]
+      },
+      {
+        "reference_action": 165,
+        "current_action": 181,
+        "threshold": 0.830586,
+        "scores": [
+          [
+            0.3359,
+            0.1619
+          ]
+        ],
+        "map_gaps_m": [
+          [
+            0.868,
+            2.256
+          ]
+        ],
+        "nominated": 0,
+        "reference_colors": [
+          "yes"
+        ],
+        "current_colors": [
+          "yes",
+          "uncertain"
+        ]
+      },
+      {
+        "reference_action": 175,
+        "current_action": 181,
+        "threshold": 0.830586,
+        "scores": [
+          [
+            0.3886,
+            0.3172
+          ]
+        ],
+        "map_gaps_m": [
+          [
+            0.992,
+            0.485
+          ]
+        ],
+        "nominated": 0,
+        "reference_colors": [
+          "no"
+        ],
+        "current_colors": [
+          "yes",
+          "uncertain"
+        ]
+      },
+      {
+        "reference_action": 165,
+        "current_action": 183,
+        "threshold": 0.830586,
+        "scores": [
+          [
+            0.7857
+          ]
+        ],
+        "map_gaps_m": [
+          [
+            0.893
+          ]
+        ],
+        "nominated": 0,
+        "reference_colors": [
+          "yes"
+        ],
+        "current_colors": [
+          "yes"
+        ]
+      },
+      {
+        "reference_action": 175,
+        "current_action": 183,
+        "threshold": 0.830586,
+        "scores": [
+          [
+            0.9813
+          ]
+        ],
+        "map_gaps_m": [
+          [
+            1.023
+          ]
+        ],
+        "nominated": 1,
+        "reference_colors": [
+          "no"
+        ],
+        "current_colors": [
+          "yes"
+        ]
+      }
+    ],
+    "report_holds": {}
+  },
+  "trace": {
+    "archived_conflict_replies": 1,
+    "conflicts_saved": [
+      {
+        "action_number": 176,
+        "score": 0.8413,
+        "reference_action": 165,
+        "current_action": 175
+      }
+    ],
+    "successful_frame_bindings": {
+      "fresh_native_capture": 6
+    },
+    "sync_failures": {
+      "capture_not_in_current_map": 1
+    },
+    "review_holds": {
+      "identity_missing_or_ambiguous": 2,
+      "no_synchronized_mask_depth": 1
+    },
+    "color_rechecks": [
+      {
+        "action_number": 183,
+        "verdict": "yes",
+        "source_action": 183,
+        "depth_points": 2000,
+        "depth_spread_m": 0.16
+      }
+    ],
+    "native_registration": [
+      {
+        "action_number": 183,
+        "registered": 0,
+        "duplicates": 1,
+        "depth_errors": 0
+      }
+    ],
+    "native_report_gate": [],
+    "emitted_reports": [],
+    "duplicate_receipts": [
+      {
+        "action_number": 183,
+        "event": "door_duplicate_queued",
+        "neighbors": 3
+      },
+      {
+        "action_number": 183,
+        "event": "door_duplicate_resolved",
+        "previously_reported": true,
+        "verdict": "duplicate"
+      }
+    ],
+    "provider_reviews": [
+      {
+        "action_number": 183,
+        "completed": true,
+        "image_count": 4
+      }
+    ]
+  }
+}

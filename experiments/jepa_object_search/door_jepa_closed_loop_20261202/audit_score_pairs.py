@@ -14,7 +14,7 @@ sys.path.insert(0, str(HERE.parent / "registered_instance_audit_20261201"))
 from sources import case, environment, evidence, inspect_mask, _env_action, _reset_environment
 
 
-def audit(folder):
+def audit(folder, *, include_credit_history=False, prior_instance=None, prior_source_identity=None):
     data, logs = run_data(folder)
     cut = data["cut"]
     charts = {}
@@ -37,6 +37,12 @@ def audit(folder):
                 nominated.append((pair, matrix[i, j]))
 
     _, archive, episode = evidence("fixed_jepa", case(32))
+    already_credited = {oid for report in episode["report_events"] if report["step"] < cut
+                        for oid in report["new_targets"]}
+    prior_claim_steps = {q["step"] for q in episode["paper"]["agent_trace"]["final_memory"]["report_claims"]
+                         if q["step"] < cut and q["instance_id"] == prior_instance}
+    near_prior_claim = {oid for report in episode["report_events"] if report["step"] in prior_claim_steps
+                        for oid in report["near_targets"]}
     env, dataset, item = environment(archive, episode)
     exact_range_repeats = sum(r["issued_report"] and r["near"] > 0 and r["new"] == 0 for r in data["events"])
     exact_outside = sum(r["false_outside"] for r in data["events"])
@@ -82,10 +88,20 @@ def audit(folder):
     for (ref, new), score in nominated:
         a, b = replayed.get(ref), replayed.get(new)
         verified = a is not None and b is not None
-        audited_pairs.append(dict(reference_action=ref[0]+1, current_action=new[0]+1, score=float(score),
-                                  evidence="same_door" if verified and a == b else
-                                  ("different_doors" if verified else "ambiguous_box"),
-                                  both_task_eligible=verified and a in target and b in target))
+        row = dict(reference_action=ref[0]+1, current_action=new[0]+1, score=float(score),
+                   evidence="same_door" if verified and a == b else
+                   ("different_doors" if verified else "ambiguous_box"),
+                   both_task_eligible=verified and a in target and b in target)
+        if include_credit_history:
+            row["target_credited_before_breakpoint"] = (
+                b in already_credited if verified and a == b and b in target else None)
+        if prior_instance is not None:
+            row["target_was_near_chosen_instances_prior_report"] = (
+                b in near_prior_claim if verified and a == b and b in target else None)
+        if prior_source_identity is not None:
+            row["target_matches_chosen_instances_verified_source"] = (
+                b == prior_source_identity if verified and a == b else None)
+        audited_pairs.append(row)
     return dict(replayed_reports=reports, reports_without_any_visible_target=rejects,
                 outside_range_reports=exact_outside, repeated_in_range_reports=exact_range_repeats,
                 pairs=audited_pairs)

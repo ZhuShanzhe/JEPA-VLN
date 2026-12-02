@@ -221,7 +221,7 @@ class DoorEvidenceAgent(InstanceEvidenceAgent):
         self._register_picked_candidates({"candidates":hits},"white door",None)
         out=self._tool_commit_candidates([dict(candidate_id=r["candidate_id"],verdict="ACCEPT",
                   reason="The mask maps to the same leaf across views and has a positive white-door judgment without a conflicting color judgment.") for r in hits],"white door")
-        found=out.get("instances",[])
+        found=self._door_commit_receipt(obs,source,rows,out)
         # Native review retains ownership of merges, approach, and formal report.
         for record in found:
             if record.get("instance_id") is not None and not record.get("reported"):
@@ -229,6 +229,9 @@ class DoorEvidenceAgent(InstanceEvidenceAgent):
         self._door_event(obs,"door_pair_native_commit",registered=len(found),
                          duplicates=len(out.get("duplicate_review",[])),depth_errors=len(out.get("geometry_rejections",[])))
         return bool(found)
+
+    def _door_commit_receipt(self,obs,source,rows,receipt):
+        return receipt.get("instances",[])
 
     def _match_remembered_white(self,obs,group,source,rows,pose,scale):
         group.distinct_pair_seen |= len(rows)==2

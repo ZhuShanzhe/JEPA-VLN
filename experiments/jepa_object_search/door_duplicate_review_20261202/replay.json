@@ -1,0 +1,34 @@
+{
+  "replayed_reports": 0,
+  "reports_without_any_visible_target": 0,
+  "outside_range_reports": 0,
+  "repeated_in_range_reports": 0,
+  "pairs": [
+    {
+      "reference_action": 165,
+      "current_action": 175,
+      "score": 0.8413,
+      "evidence": "same_door",
+      "both_task_eligible": true,
+      "target_credited_before_breakpoint": true,
+      "target_was_near_chosen_instances_prior_report": true,
+      "target_matches_chosen_instances_verified_source": true
+    },
+    {
+      "reference_action": 175,
+      "current_action": 183,
+      "score": 0.9813,
+      "evidence": "same_door",
+      "both_task_eligible": true,
+      "target_credited_before_breakpoint": true,
+      "target_was_near_chosen_instances_prior_report": true,
+      "target_matches_chosen_instances_verified_source": true
+    }
+  ],
+  "independently_rescored": {
+    "reports": 0,
+    "new_instances": 0,
+    "outside_reports": 0,
+    "repeated_report_actions": 0
+  }
+}
