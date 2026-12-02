@@ -1,0 +1,158 @@
+{
+  "first_action": 12,
+  "budget": 28,
+  "restored_history_claims": 0,
+  "restored_registered_instances": 0,
+  "result": {
+    "metrics": {
+      "actions": 28,
+      "visible_steps": 21,
+      "near_steps": 28,
+      "joint_steps": 20,
+      "reports": 0,
+      "outside_reports": 0,
+      "new_instances": 0,
+      "new_with_pixels": 0,
+      "repeated_report_actions": 0,
+      "reports_with_new_instances": 0,
+      "jepa_view_actions": 11,
+      "verified_provider_calls": 51
+    },
+    "events": {
+      "door_visual_split": 4,
+      "door_mask_refinement": 4,
+      "door_source_rgb_geometry_mismatch": 6,
+      "door_mask_depth": 15,
+      "door_jepa_view_action": 11,
+      "door_jepa_identity_scores": 5,
+      "door_observation_view_reached": 1
+    },
+    "identity_pairs": [
+      {
+        "reference_action": 13,
+        "current_action": 26,
+        "threshold": 0.830586,
+        "scores": [
+          [
+            0.0023,
+            0.0616
+          ]
+        ],
+        "map_gaps_m": [
+          [
+            1.312,
+            0.938
+          ]
+        ],
+        "nominated": 0,
+        "reference_colors": [
+          "uncertain"
+        ],
+        "current_colors": [
+          "yes",
+          "uncertain"
+        ]
+      },
+      {
+        "reference_action": 23,
+        "current_action": 26,
+        "threshold": 0.830586,
+        "scores": [
+          [
+            0.0018,
+            0.0003
+          ]
+        ],
+        "map_gaps_m": [
+          [
+            2.098,
+            1.9
+          ]
+        ],
+        "nominated": 0,
+        "reference_colors": [
+          "yes"
+        ],
+        "current_colors": [
+          "yes",
+          "uncertain"
+        ]
+      },
+      {
+        "reference_action": 13,
+        "current_action": 30,
+        "threshold": 0.830586,
+        "scores": [
+          [
+            0.0634
+          ]
+        ],
+        "map_gaps_m": [
+          [
+            1.142
+          ]
+        ],
+        "nominated": 0,
+        "reference_colors": [
+          "uncertain"
+        ],
+        "current_colors": [
+          "uncertain"
+        ]
+      },
+      {
+        "reference_action": 23,
+        "current_action": 30,
+        "threshold": 0.830586,
+        "scores": [
+          [
+            0.0004
+          ]
+        ],
+        "map_gaps_m": [
+          [
+            2.378
+          ]
+        ],
+        "nominated": 0,
+        "reference_colors": [
+          "yes"
+        ],
+        "current_colors": [
+          "uncertain"
+        ]
+      },
+      {
+        "reference_action": 26,
+        "current_action": 30,
+        "threshold": 0.830586,
+        "scores": [
+          [
+            0.0107
+          ],
+          [
+            0.9426
+          ]
+        ],
+        "map_gaps_m": [
+          [
+            0.712
+          ],
+          [
+            0.186
+          ]
+        ],
+        "nominated": 1,
+        "reference_colors": [
+          "yes",
+          "uncertain"
+        ],
+        "current_colors": [
+          "uncertain"
+        ]
+      }
+    ],
+    "report_holds": {}
+  },
+  "reports": []
+}

@@ -1,0 +1,36 @@
+{
+  "first_action": 73,
+  "budget": 1,
+  "restored_history_claims": 0,
+  "restored_registered_instances": 1,
+  "result": {
+    "metrics": {
+      "actions": 1,
+      "visible_steps": 1,
+      "near_steps": 1,
+      "joint_steps": 1,
+      "reports": 1,
+      "outside_reports": 0,
+      "new_instances": 2,
+      "new_with_pixels": 1,
+      "repeated_report_actions": 0,
+      "reports_with_new_instances": 1,
+      "jepa_view_actions": 0,
+      "verified_provider_calls": 38
+    },
+    "events": {
+      "door_positive_report_emitted": 1
+    },
+    "identity_pairs": [],
+    "report_holds": {}
+  },
+  "reports": [
+    {
+      "action_number": 73,
+      "jepa_verified": false,
+      "credited": 2,
+      "credited_with_visible_pixels": 1,
+      "outside_range": false
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "replayed_reports": 0,
+  "reports_without_any_visible_target": 0,
+  "outside_range_reports": 0,
+  "repeated_in_range_reports": 0,
+  "pairs": [
+    {
+      "reference_action": 26,
+      "current_action": 30,
+      "score": 0.9426,
+      "evidence": "ambiguous_box",
+      "both_task_eligible": false,
+      "target_credited_before_breakpoint": null
+    }
+  ]
+}

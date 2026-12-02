@@ -1,0 +1,23 @@
+{
+  "targets_credited_before": 0,
+  "targets_credited_after": 2,
+  "all_reports": [
+    {
+      "action_number": 73,
+      "new": 2,
+      "outside_range": false,
+      "repeated": false,
+      "newly_credited_targets_visible": 1,
+      "target_pixel_counts": [
+        0,
+        321416
+      ]
+    }
+  ],
+  "independently_counted_new": 2,
+  "independently_counted_false": 0,
+  "independently_counted_repeats": 0,
+  "interrupted_after_report": true,
+  "verified_actions": 1,
+  "planned_actions": 28
+}
