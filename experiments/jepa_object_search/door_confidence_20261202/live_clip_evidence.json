@@ -1,0 +1,37 @@
+{
+  "candidate_boxes": {
+    "30": [
+      {
+        "width_px": 24,
+        "height_px": 105,
+        "clears_color_size": false,
+        "target_fraction": 0.0
+      }
+    ],
+    "33": [
+      {
+        "width_px": 30,
+        "height_px": 112,
+        "clears_color_size": false,
+        "target_fraction": 0.0
+      },
+      {
+        "width_px": 16,
+        "height_px": 14,
+        "clears_color_size": false,
+        "target_fraction": 0.0
+      }
+    ]
+  },
+  "votes": [
+    {
+      "score": 0.8952,
+      "decision": "confirmed",
+      "aggregate": 0.8719,
+      "views": 1
+    }
+  ],
+  "color_holds": {
+    "identity_missing_or_ambiguous": 2
+  }
+}
