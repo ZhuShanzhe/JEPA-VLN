@@ -57,11 +57,11 @@ def _supported_surface(view):
     return world,y,x
 
 
-def render(snapshot,rgb,scale,align,stride=6,*,live_rgb=None):
+def render(snapshot,rgb,scale,align,stride=6,*,live_rgb=None,alignment_check=rgb_aligned):
     rgb=np.asarray(rgb)
     require(rgb.ndim==3 and rgb.shape[2]>=3 and rgb.shape[0]==rgb.shape[1],"unknown_camera_crop")
     image=cv2.resize(rgb[:,:,:3],(GRID_SIZE,GRID_SIZE),interpolation=cv2.INTER_AREA)
-    require(rgb_aligned(snapshot,image,stride),"rgb_pointmap_mismatch")
+    require(alignment_check(snapshot,image,stride),"rgb_pointmap_mismatch")
     view=skew_view(snapshot,float(scale),stride)
     require(view is not None,"uncalibrated_pointmap")
     expected=(GRID_SIZE+stride-1)//stride

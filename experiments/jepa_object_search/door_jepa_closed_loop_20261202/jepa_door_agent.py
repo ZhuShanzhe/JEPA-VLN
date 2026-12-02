@@ -53,7 +53,7 @@ class JepaDoorAgent(DoorEvidenceAgent):
             self._jepa_pair_cache[key]=out
         return self._jepa_pair_cache[key]
 
-    def _match_frame(self,obs,old,prior,previous_pose,source,rows,pose,scale):
+    def _match_frame(self,obs,old,prior,previous_pose,source,rows,pose,scale,*,identity_only=False):
         compatible=np.empty((len(prior),len(rows)),float)
         deficits=np.empty_like(compatible)
         thresholds=[]
@@ -70,11 +70,12 @@ class JepaDoorAgent(DoorEvidenceAgent):
             if j is None:
                 continue
             colors=(ref["white"],rows[j]["white"])
-            if "yes" not in colors or "no" in colors:
+            if not identity_only and ("yes" not in colors or "no" in colors):
                 continue
             if nominate(compatible[:,j],thresholds[i])!=i or deficits[i,j]>self.max_map_disagreement_m:
                 continue
-            hits.append((j,float(compatible[i,j]),float(deficits[i,j])))
+            hit=(j,float(compatible[i,j]),float(deficits[i,j]))
+            hits.append((i,*hit) if identity_only else hit)
         self._door_event(obs,"door_jepa_identity_scores",reference_action=int(old.step)+1,current_action=int(source.step)+1,
                          scores=np.round(compatible,4).tolist(),map_gaps_m=np.round(deficits,3).tolist(),
                          reference_colors=[r["white"] for r in prior],current_colors=[r["white"] for r in rows],

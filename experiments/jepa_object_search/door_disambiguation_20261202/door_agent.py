@@ -80,6 +80,9 @@ class DoorEvidenceAgent(InstanceEvidenceAgent):
         self._door=SimpleNamespace(first=selected,start=t,last_call=t,attempts=1,plan=None,old=None,pose=None,
                                   seen=set(),memory={},distinct_pair_seen=False)
 
+    def _frame_alignment(self,snapshot,rgb):
+        return sensor_bridge.rgb_aligned(snapshot,rgb,6)
+
     def _metric_frame(self,obs,frame,packet,frames):
         snapshot=frames.get(frame.frame)
         if snapshot is None:
@@ -87,7 +90,7 @@ class DoorEvidenceAgent(InstanceEvidenceAgent):
         # An image's visibility receipt by itself does not prove that it is in the map.
         scale=packet["scale"]
         source=cv2.resize(frame.rgb,(518,518),interpolation=cv2.INTER_AREA)
-        aligned=sensor_bridge.rgb_aligned(snapshot,source,6)
+        aligned=self._frame_alignment(snapshot,source)
         view=sensor_bridge.skew_view(snapshot,scale,stride=6)
         if view is None:
             return None
