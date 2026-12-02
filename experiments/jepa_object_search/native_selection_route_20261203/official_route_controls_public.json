@@ -1,0 +1,18 @@
+{
+  "frozen_sha256": {
+    "native_route_agent.py": "4b4088a6795f28155a13cea2e3a9145f0a7c0bdea68f15130f48e11724fac201",
+    "route_worker.py": "253722b25fe8e07dccde4627c46a34325f5d5c07674acc6f6a54801eeedf3aa9"
+  },
+  "matching_native_methods": 18,
+  "archived_decisions_reproduced": 6,
+  "archived_tool_exchanges_reproduced": 11,
+  "archived_report_decisions_reproduced": 3,
+  "movement_boundary_checks": 14,
+  "session_and_time": {
+    "leg_initial_step_budget": 5,
+    "expired_leg_returned_action": false,
+    "expired_leg_reran_policy": false,
+    "same_id_new_ledger_clears_state": true
+  },
+  "scope": "Fixed archived replies and simulated mapping RPC controls; no new API calls or navigation scores."
+}

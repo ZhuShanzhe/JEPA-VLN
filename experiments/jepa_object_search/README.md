@@ -199,3 +199,5 @@ HSSD 的代理目标是新增可见性。开发集 48 个起点中只有 2 个�
 [白门候选复核与断点对照](door_cue_schedule_20261202/README.md)
 
 [跨视角实例位置预测与复核](instance_view_prediction_20261202/README.md)
+
+[原版全图选框与 JEPA 观察位选路](native_selection_route_20261203/README.md)

@@ -1,0 +1,26 @@
+{
+  "scope": "Two preselected archived views. Same pinned VLM and identical original mask overlay, reference image and selection prompt except for removal of the current-frame rectangle and its sentence. Independent single draws; no depth, navigation or report action.",
+  "frames": [
+    {
+      "action": 241,
+      "previous_selected_iou": [
+        0.0015
+      ],
+      "unmarked_selected_iou": [
+        0.8123
+      ],
+      "best_available": 0.8218
+    },
+    {
+      "action": 243,
+      "previous_selected_iou": [
+        0.9294,
+        0.0
+      ],
+      "unmarked_selected_iou": [
+        0.9294
+      ],
+      "best_available": 0.9294
+    }
+  ]
+}

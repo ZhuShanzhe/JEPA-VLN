@@ -1,0 +1,29 @@
+{
+  "previous_branch": "instance_mask_handoff",
+  "tested_actions": [
+    241,
+    243
+  ],
+  "extra_vlm_calls": 0,
+  "scope": "Retrospective full-frame SAM availability. Semantic labels only score completed proposals. Exact overlay hash required to score an ID from the previous prompted answer. Selection on the new navigation trajectory is evaluated separately.",
+  "frames": [
+    {
+      "action": 241,
+      "native_masks": 24,
+      "reference_pixels_aligned": true,
+      "rgb_mae": 0.319,
+      "original_overlay_exact": true,
+      "best_available_pixel_iou": 0.8218,
+      "previous_prompt_best_selected_id_pixel_iou": 0.0015
+    },
+    {
+      "action": 243,
+      "native_masks": 24,
+      "reference_pixels_aligned": true,
+      "rgb_mae": 0.324,
+      "original_overlay_exact": true,
+      "best_available_pixel_iou": 0.9294,
+      "previous_prompt_best_selected_id_pixel_iou": 0.9294
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "same_start": true,
+  "official_replay": true,
+  "replay_sha256": "44e058c623be223252cce77491117c972e55207dd7ae4b2f101cef65c2ee4aba",
+  "budget": 28,
+  "cut": 228,
+  "required": 3,
+  "initial_credit": 2,
+  "model": "gpt-4o-2024-11-20",
+  "source_sha256": {
+    "native_route_agent.py": "4b4088a6795f28155a13cea2e3a9145f0a7c0bdea68f15130f48e11724fac201",
+    "route_worker.py": "253722b25fe8e07dccde4627c46a34325f5d5c07674acc6f6a54801eeedf3aa9"
+  },
+  "historical_native_from_start": {
+    "steps_taken": 125,
+    "required_target_count": 3,
+    "target_report_count": 3,
+    "found_count": 2,
+    "false_positive_count": 1,
+    "success": false
+  },
+  "previous": {
+    "actions_executed": 28,
+    "visible_in_range": 16,
+    "reports": 0,
+    "new_correct": 0,
+    "false_reports": 0,
+    "repeat_reports": 0,
+    "success": false,
+    "final_credit": 2
+  },
+  "native_selection": {
+    "actions_executed": 28,
+    "native_terminal_action": false,
+    "visible_in_range": 17,
+    "reports": 0,
+    "new_correct": 0,
+    "final_credit": 2,
+    "false_reports": 0,
+    "repeat_reports": 0,
+    "success": false,
+    "native_tool_calls": {
+      "GOTO_FRONTIER": 1,
+      "capture_frame": 1,
+      "propose_candidates": 2,
+      "pick_segment": 2,
+      "commit_candidates": 1
+    },
+    "new_native_observations": 0,
+    "new_native_instances": 0,
+    "route_choices": 0,
+    "route_actions_executed": 0,
+    "route_fallbacks": {},
+    "pick_requests": 2,
+    "picks_queued_on_request": 2,
+    "reconstructed_requested_masks": 2,
+    "requested_mask_target_iou": [
+      0.0,
+      0.0
+    ],
+    "best_available_target_iou_per_frame": [
+      0.0,
+      0.0
+    ],
+    "requested_masks_processed_in_window": 0,
+    "visible_actions": 22,
+    "first_visible_action": 229,
+    "last_visible_action": 250,
+    "selection_request_actions": [
+      254,
+      255
+    ],
+    "selected_mask_categories": [
+      {
+        "majority": "wall",
+        "fraction": 0.6803,
+        "overlaps_any_target": false
+      },
+      {
+        "majority": "beam",
+        "fraction": 0.6698,
+        "overlaps_any_target": false
+      }
+    ]
+  }
+}
