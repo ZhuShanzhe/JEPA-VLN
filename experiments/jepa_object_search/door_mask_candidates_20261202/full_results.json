@@ -1,0 +1,98 @@
+{
+  "corrected": {
+    "steps": 300,
+    "budget": 300,
+    "required": 3,
+    "unique_credited": 2,
+    "reports": 2,
+    "false_positives": 0,
+    "repetitions": 0,
+    "success": false,
+    "mode": "many"
+  },
+  "original": {
+    "steps": 125,
+    "budget": 300,
+    "required": 3,
+    "unique_credited": 2,
+    "reports": 3,
+    "false_positives": 1,
+    "repetitions": 0,
+    "success": false,
+    "mode": "many"
+  },
+  "independent_replay": true,
+  "targets_visible_during_run": 3,
+  "target_visibility_min_pixels": 103,
+  "target_opportunities": [
+    {
+      "visible_steps": 98,
+      "in_range_steps": 127,
+      "visible_in_range_steps": 58,
+      "majority_target_box_steps": 3,
+      "officially_credited": true
+    },
+    {
+      "visible_steps": 0,
+      "in_range_steps": 163,
+      "visible_in_range_steps": 0,
+      "majority_target_box_steps": 0,
+      "officially_credited": true
+    },
+    {
+      "visible_steps": 45,
+      "in_range_steps": 11,
+      "visible_in_range_steps": 3,
+      "majority_target_box_steps": 0,
+      "officially_credited": false
+    },
+    {
+      "visible_steps": 0,
+      "in_range_steps": 11,
+      "visible_in_range_steps": 0,
+      "majority_target_box_steps": 0,
+      "officially_credited": false
+    },
+    {
+      "visible_steps": 64,
+      "in_range_steps": 7,
+      "visible_in_range_steps": 3,
+      "majority_target_box_steps": 0,
+      "officially_credited": false
+    }
+  ],
+  "report_evidence": [
+    {
+      "action_number": 170,
+      "new": 1,
+      "new_visible": 0,
+      "new_observed_by_report": 0,
+      "over_quota": 0,
+      "outside_range": false
+    },
+    {
+      "action_number": 214,
+      "new": 1,
+      "new_visible": 1,
+      "new_observed_by_report": 1,
+      "over_quota": 0,
+      "outside_range": false
+    }
+  ],
+  "termination": {
+    "corrected": {
+      "finished_by_agent": false,
+      "failure_reason": "max_steps"
+    },
+    "original": {
+      "finished_by_agent": true,
+      "failure_reason": "incomplete_finish"
+    }
+  },
+  "eligible_for_clean_comparison": false,
+  "failed_decision_action_numbers": [
+    125,
+    273
+  ],
+  "verified_provider_calls": null
+}

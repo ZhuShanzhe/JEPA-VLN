@@ -1,0 +1,43 @@
+{
+  "candidate_boxes": {
+    "23": [
+      {
+        "width_px": 30,
+        "height_px": 225,
+        "clears_color_size": false,
+        "target_fraction": 0.0428
+      },
+      {
+        "width_px": 226,
+        "height_px": 518,
+        "clears_color_size": true,
+        "target_fraction": 0.8497
+      }
+    ],
+    "33": [
+      {
+        "width_px": 28,
+        "height_px": 30,
+        "clears_color_size": false,
+        "target_fraction": 0.0
+      },
+      {
+        "width_px": 85,
+        "height_px": 140,
+        "clears_color_size": true,
+        "target_fraction": 0.0
+      }
+    ]
+  },
+  "votes": [
+    {
+      "score": 0.9929,
+      "decision": "confirmed",
+      "aggregate": 0.9367,
+      "views": 3
+    }
+  ],
+  "color_holds": {
+    "identity_missing_or_ambiguous": 2
+  }
+}

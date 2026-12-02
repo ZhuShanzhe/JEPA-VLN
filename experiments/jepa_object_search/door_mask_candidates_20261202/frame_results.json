@@ -1,0 +1,26 @@
+{
+  "23": {
+    "previous": {
+      "count": 1,
+      "best_target_iou": 0.0,
+      "reason": "two_regions_resolved_to_same_mask"
+    },
+    "corrected": {
+      "count": 2,
+      "best_target_iou": 0.9644,
+      "reason": "ok"
+    }
+  },
+  "30": {
+    "previous": {
+      "count": 1,
+      "best_target_iou": 0.0,
+      "reason": "ok"
+    },
+    "corrected": {
+      "count": 2,
+      "best_target_iou": 0.9286,
+      "reason": "ok"
+    }
+  }
+}

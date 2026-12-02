@@ -1,0 +1,42 @@
+{
+  "first_action": 12,
+  "actions": 28,
+  "registered_at_start": 0,
+  "reports_at_start": 0,
+  "same_start": true,
+  "verified_provider_calls": 61,
+  "official_reports": 1,
+  "official_new": 2,
+  "false_report_events": 0,
+  "over_quota_events": 0,
+  "independent_replay_new": 2,
+  "visible_and_in_range_steps": 26,
+  "credited_with_pixels": 1,
+  "required_count": 3,
+  "proceed_to_full": true,
+  "model_events": {
+    "door_visual_split": 7,
+    "door_mask_refinement": 7,
+    "door_mask_depth": 12,
+    "door_jepa_view_action": 13,
+    "door_confidence_scores": 6,
+    "door_second_view_seed": 1,
+    "door_confidence_review_armed": 1,
+    "door_sync_ready": 10,
+    "door_color_review_hold": 2,
+    "door_confidence_review_vote": 1,
+    "door_confidence_review_done": 1,
+    "door_cross_view_matched": 1,
+    "door_pair_native_commit": 1,
+    "door_positive_report_emitted": 1
+  },
+  "matcher_calls": 6,
+  "highest_pair_score": 0.9986,
+  "nominated": 2,
+  "old_clip_new": 0,
+  "original_full": {
+    "steps": 125,
+    "unique_credited": 2,
+    "success": false
+  }
+}

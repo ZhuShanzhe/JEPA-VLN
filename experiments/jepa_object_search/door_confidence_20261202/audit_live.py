@@ -55,10 +55,10 @@ def candidate_evidence(archive,episode,actions,logs):
     return result
 
 
-def main():
-    panel=HERE/'trials/confidence_tiers'
+def main(panel=None,previous_panel=None,output=HERE):
+    panel=panel or HERE/'trials/confidence_tiers'
     run,logs=run_data(panel)
-    previous,_=run_data(ROOT/'door_second_view_20261202/trials/second_view')
+    previous,_=run_data(previous_panel or ROOT/'door_second_view_20261202/trials/second_view')
     assert run['cut']==previous['cut']==11 and len(run['events'])==28
     different=[k for k in STATE_FIELDS if run['state'][k]!=previous['state'][k]]
     assert not different, different
@@ -107,10 +107,10 @@ def main():
                  old_clip_new=sum(r['new'] for r in previous['events']),
                  original_full=dict(steps=native['steps_taken'],unique_credited=len(native['reached_targets']),
                                     success=native['success']))
-    put(HERE/'live_clip_results.json',summary)
+    put(output/'live_clip_results.json',summary)
     votes=[{k:r[k] for k in ('score','decision','aggregate','views')} for r in active if r['event']=='door_confidence_review_vote']
     reasons=Counter(r['reason'] for r in active if r['event']=='door_color_review_hold')
-    put(HERE/'live_clip_evidence.json',dict(candidate_boxes=candidate_evidence(archive,episode,actions,active),
+    put(output/'live_clip_evidence.json',dict(candidate_boxes=candidate_evidence(archive,episode,actions,active),
                                            votes=votes,color_holds=dict(reasons)))
     print(json.dumps(summary))
 

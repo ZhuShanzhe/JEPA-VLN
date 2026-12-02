@@ -2,6 +2,7 @@
 import os
 from pathlib import Path
 import runpy
+import sys
 import torch
 
 native = torch.hub.load
@@ -15,4 +16,11 @@ def cached_hub(repo_or_dir, model, *args, **kwargs):
     return native(repo_or_dir, model, *args, **kwargs)
 
 torch.hub.load=cached_hub
-runpy.run_module("mapping.server",run_name="__main__")
+if os.environ.get("VGGT_SLAM_PORT")=="18634" and sys.argv[-2:]==["--port","18634"]:
+    sys.path.insert(0,str(Path(__file__).resolve().parents[2]/"door_mask_candidates_20261202"))
+    from overlap import install
+    from mapping.server import MappingServer, main
+    install(MappingServer)
+    main()
+else:
+    runpy.run_module("mapping.server",run_name="__main__")

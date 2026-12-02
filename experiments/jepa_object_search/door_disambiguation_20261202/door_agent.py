@@ -21,6 +21,8 @@ from pair_channel import PairChannel
 class DoorEvidenceAgent(InstanceEvidenceAgent):
     geometric_cross_view_identity=True
     max_door_box_area=MAX_DOOR_BOX_AREA
+    select_regions=staticmethod(choose)
+    refine_regions=staticmethod(make_candidates)
     def _review_init(self):
         super()._review_init()
         self._door=None
@@ -37,7 +39,7 @@ class DoorEvidenceAgent(InstanceEvidenceAgent):
         if rgb is None:
             return None
         meta,overlay=self.client.som_segment(frame)
-        selections=choose(self.vlm,obs,rgb,overlay,meta.get("masks",[]),roi,previous,
+        selections=self.select_regions(self.vlm,obs,rgb,overlay,meta.get("masks",[]),roi,previous,
                           max_box_area=self.max_door_box_area)
         self._door_event(obs,"door_visual_split",selected=len(selections),
                          by_mask_id=sum(r["mask_id"] is not None for r in selections),
@@ -63,7 +65,7 @@ class DoorEvidenceAgent(InstanceEvidenceAgent):
             uv=np.array([[x,y] for _,x,y in hints])*.518
             roi=np.clip(np.r_[uv.min(0)-[85,100],uv.max(0)+[85,100]],0,518)
         meta,overlay=self.client.som_segment(frame.frame)
-        frame.selections=choose(self.vlm,obs,frame.rgb,overlay,meta.get("masks",[]),roi,frame.earlier_rgb,hints,
+        frame.selections=self.select_regions(self.vlm,obs,frame.rgb,overlay,meta.get("masks",[]),roi,frame.earlier_rgb,hints,
                                 max_box_area=self.max_door_box_area,
                                 prefer_whole_leaf=getattr(self,"_prefer_whole_leaf",False))
         self._door_event(obs,"door_visual_split",selected=len(frame.selections),
@@ -105,7 +107,7 @@ class DoorEvidenceAgent(InstanceEvidenceAgent):
             return None
         self._map_projected_selection(obs,frame,view,scale)
         if frame.candidates is None:
-            frame.candidates,reason=make_candidates(self.client,frame.frame,frame.selections,
+            frame.candidates,reason=self.refine_regions(self.client,frame.frame,frame.selections,
                                                     max_box_area=self.max_door_box_area)
             self._door_event(obs,"door_mask_refinement",masks=len(frame.candidates),reason=reason)
         rows,reason=measure(self.client,frame.candidates,scale)

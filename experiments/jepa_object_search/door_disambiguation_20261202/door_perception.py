@@ -5,8 +5,12 @@ import numpy as np
 from door_pair import MAX_DOOR_BOX_AREA,compatible_masks,distinct,reliable_depth
 
 
-def choose(vlm,obs,rgb,overlay,rows,roi,previous=None,hints=(),*,max_box_area=MAX_DOOR_BOX_AREA,prefer_whole_leaf=False):
+def choose(vlm,obs,rgb,overlay,rows,roi,previous=None,hints=(),*,max_box_area=MAX_DOOR_BOX_AREA,prefer_whole_leaf=False,full_image=False):
     masks=compatible_masks(rows,roi,max_box_area=max_box_area)
+    local_ids=set(masks)
+    if full_image:
+        frame_masks=compatible_masks(rows,[0,0,518,518],max_box_area=max_box_area)
+        masks={**frame_masks,**masks}
     image=cv2.resize(rgb,(520,520),interpolation=cv2.INTER_AREA)
     grid=image.copy()
     for i in range(100,1000,100):
@@ -52,17 +56,22 @@ def choose(vlm,obs,rgb,overlay,rows,roi,previous=None,hints=(),*,max_box_area=MA
                  "visible physical door leaf, including its upper and lower panels. Do not choose a hinge, "
                  "edge, single decorative panel, handle, or another leaf instead. If a full leaf cannot be "
                  "separated, return no door for that location so that a different view can be obtained.")
+    if full_image:
+        prompt+=(" The orange box and projected markers are suggestions. Inspect the entire current image as well. "
+                 "If a clearly visible white door leaf is outside the local box, include it among the two proposals "
+                 "with its full-image seed and current mask ID if available. Include at most one such alternative.")
     vlm.set_trace_context(episode=str(obs.episode_id),step=int(obs.step_count),goal_text=obs.goal_text)
     raw=vlm.chat_json(prompt,images=frames,trace_kind="door_instance_split")
-    return parse_door_regions(raw,masks,roi)
+    return parse_door_regions(raw,masks,roi,local_ids=local_ids if full_image else None)
 
 
-def parse_door_regions(reply,masks,roi):
+def parse_door_regions(reply,masks,roi,*,local_ids=None):
     if not isinstance(reply,dict) or not isinstance(reply.get("doors"),list):
         return []
     result=[]
     roi=np.asarray(roi,float)*1000/518
     limit=np.clip(roi+[-115,-115,115,115],0,1000)
+    global_used=False
     for row in reply["doors"][:2]:
         if not isinstance(row,dict) or row.get("white") not in ("yes","no","uncertain"):
             continue
@@ -72,19 +81,25 @@ def parse_door_regions(reply,masks,roi):
             p=np.asarray(row.get("point"),float)
         except (TypeError,ValueError):
             p=np.empty(0)
-        if p.shape!=(2,) or not np.isfinite(p).all() or np.any(p<limit[:2]) or np.any(p>limit[2:]):
+        valid=p.shape==(2,) and np.isfinite(p).all() and np.all((p>=0)&(p<=1000))
+        outside=valid and (np.any(p<limit[:2]) or np.any(p>limit[2:]))
+        global_choice=(local_ids is not None and (outside or mid is not None and mid not in local_ids))
+        if global_choice and (global_used or not valid or row['white']!='yes'):
+            continue
+        if not valid or (outside and not global_choice):
             p=masks[mid]["center"] if mid is not None else None
-        if p is None or any(np.linalg.norm(p-r["seed"])<28 for r in result):
+        if p is None or (local_ids is None and any(np.linalg.norm(p-r["seed"])<28 for r in result)):
             continue
         if mid is not None and any(r["mask_id"]==mid for r in result):
             mid=None
         if mid is not None and not np.all((p>=masks[mid]["box"][:2]-12)&(p<=masks[mid]["box"][2:]+12)):
             mid=None
         result.append(dict(mask_id=mid,seed=p,white=row["white"]))
+        global_used=global_used or global_choice
     return result
 
 
-def make_candidates(client,frame_id,choices,*,max_box_area=MAX_DOOR_BOX_AREA):
+def make_candidates(client,frame_id,choices,*,max_box_area=MAX_DOOR_BOX_AREA,same_region=None):
     candidates=[]
     collapsed=False
     for entry in choices:
@@ -105,7 +120,9 @@ def make_candidates(client,frame_id,choices,*,max_box_area=MAX_DOOR_BOX_AREA):
                 continue
             if max_box_area is not None and np.prod(box[2:]-box[:2])>max_box_area:
                 continue
-            if any(not distinct(dict(box=box),prev) for prev in candidates):
+            duplicate=any(same_region(client,frame_id,hit,prev["native"]) if same_region is not None
+                          else not distinct(dict(box=box),prev) for prev in candidates)
+            if duplicate:
                 collapsed=True
                 continue
             candidates.append(dict(box=box,white=entry["white"],native=hit))
