@@ -13,13 +13,14 @@ sys.path.insert(0,str(ROOT/"instance_depth_revisit_20261201"))
 from evidence_agent import InstanceEvidenceAgent,category,read_source,sensor_bridge
 from recovery_agent import camera_patch
 from inspection_progress import InspectionProgress
-from door_pair import changed_view,match_partial,persistent_white_match,region_rgb_agrees
+from door_pair import MAX_DOOR_BOX_AREA,changed_view,match_partial,persistent_white_match,region_rgb_agrees
 from door_perception import choose,make_candidates,measure
 from pair_channel import PairChannel
 
 
 class DoorEvidenceAgent(InstanceEvidenceAgent):
     geometric_cross_view_identity=True
+    max_door_box_area=MAX_DOOR_BOX_AREA
     def _review_init(self):
         super()._review_init()
         self._door=None
@@ -36,7 +37,8 @@ class DoorEvidenceAgent(InstanceEvidenceAgent):
         if rgb is None:
             return None
         meta,overlay=self.client.som_segment(frame)
-        selections=choose(self.vlm,obs,rgb,overlay,meta.get("masks",[]),roi,previous)
+        selections=choose(self.vlm,obs,rgb,overlay,meta.get("masks",[]),roi,previous,
+                          max_box_area=self.max_door_box_area)
         self._door_event(obs,"door_visual_split",selected=len(selections),
                          by_mask_id=sum(r["mask_id"] is not None for r in selections),
                          color_decisions=[r["white"] for r in selections])
@@ -61,7 +63,8 @@ class DoorEvidenceAgent(InstanceEvidenceAgent):
             uv=np.array([[x,y] for _,x,y in hints])*.518
             roi=np.clip(np.r_[uv.min(0)-[85,100],uv.max(0)+[85,100]],0,518)
         meta,overlay=self.client.som_segment(frame.frame)
-        frame.selections=choose(self.vlm,obs,frame.rgb,overlay,meta.get("masks",[]),roi,frame.earlier_rgb,hints)
+        frame.selections=choose(self.vlm,obs,frame.rgb,overlay,meta.get("masks",[]),roi,frame.earlier_rgb,hints,
+                                max_box_area=self.max_door_box_area)
         self._door_event(obs,"door_visual_split",selected=len(frame.selections),
                          by_mask_id=sum(r["mask_id"] is not None for r in frame.selections),
                          color_decisions=[r["white"] for r in frame.selections],map_hints=len(hints))
@@ -101,7 +104,8 @@ class DoorEvidenceAgent(InstanceEvidenceAgent):
             return None
         self._map_projected_selection(obs,frame,view,scale)
         if frame.candidates is None:
-            frame.candidates,reason=make_candidates(self.client,frame.frame,frame.selections)
+            frame.candidates,reason=make_candidates(self.client,frame.frame,frame.selections,
+                                                    max_box_area=self.max_door_box_area)
             self._door_event(obs,"door_mask_refinement",masks=len(frame.candidates),reason=reason)
         rows,reason=measure(self.client,frame.candidates,scale)
         if not aligned:

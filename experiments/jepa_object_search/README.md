@@ -183,3 +183,5 @@ HSSD 的代理目标是新增可见性。开发集 48 个起点中只有 2 个�
 [白门登记去重复核](door_duplicate_review_20261202/README.md)
 
 [白门有效上报验证](door_positive_report_20261202/README.md)
+
+[白门外接框面积上限对照](door_box_area_20261202/README.md)

@@ -1,0 +1,25 @@
+{
+  "targets_credited_before": 0,
+  "targets_credited_after": 0,
+  "all_reports": [],
+  "independently_counted_new": 0,
+  "independently_counted_false": 0,
+  "independently_counted_repeats": 0,
+  "identity_audit": [
+    {
+      "reference_action": 26,
+      "current_action": 30,
+      "score": 0.9426,
+      "evidence": "ambiguous_box",
+      "both_task_eligible": false,
+      "target_credited_before_breakpoint": null
+    }
+  ],
+  "large_box_audit": [
+    {
+      "action_number": 30,
+      "box_fraction": 0.4942,
+      "top_target_pixel_share": 0.8356
+    }
+  ]
+}

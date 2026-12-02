@@ -2,11 +2,11 @@
 import cv2
 import numpy as np
 
-from door_pair import compatible_masks,distinct,reliable_depth
+from door_pair import MAX_DOOR_BOX_AREA,compatible_masks,distinct,reliable_depth
 
 
-def choose(vlm,obs,rgb,overlay,rows,roi,previous=None,hints=()):
-    masks=compatible_masks(rows,roi)
+def choose(vlm,obs,rgb,overlay,rows,roi,previous=None,hints=(),*,max_box_area=MAX_DOOR_BOX_AREA):
+    masks=compatible_masks(rows,roi,max_box_area=max_box_area)
     image=cv2.resize(rgb,(520,520),interpolation=cv2.INTER_AREA)
     grid=image.copy()
     for i in range(100,1000,100):
@@ -79,7 +79,7 @@ def parse_door_regions(reply,masks,roi):
     return result
 
 
-def make_candidates(client,frame_id,choices):
+def make_candidates(client,frame_id,choices,*,max_box_area=MAX_DOOR_BOX_AREA):
     candidates=[]
     collapsed=False
     for entry in choices:
@@ -96,7 +96,9 @@ def make_candidates(client,frame_id,choices):
                 continue
             box=np.asarray(hit.get("bbox"),float)*1000/518
             if (box.shape!=(4,) or not np.isfinite(box).all() or np.min(box[2:]-box[:2])<18
-                    or np.prod(box[2:]-box[:2])>420000 or not np.all((seed>=box[:2]-14)&(seed<=box[2:]+14))):
+                    or not np.all((seed>=box[:2]-14)&(seed<=box[2:]+14))):
+                continue
+            if max_box_area is not None and np.prod(box[2:]-box[:2])>max_box_area:
                 continue
             if any(not distinct(dict(box=box),prev) for prev in candidates):
                 collapsed=True

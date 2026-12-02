@@ -4,12 +4,14 @@ import math
 
 import numpy as np
 
+MAX_DOOR_BOX_AREA = 420000
+
 
 def intersection(a,b):
     return float(np.maximum(0.,np.minimum(a[2:],b[2:])-np.maximum(a[:2],b[:2])).prod())
 
 
-def compatible_masks(rows,roi):
+def compatible_masks(rows,roi,*,max_box_area=MAX_DOOR_BOX_AREA):
     roi=np.asarray(roi,float)*1000/518
     results={}
     for row in rows:
@@ -18,7 +20,9 @@ def compatible_masks(rows,roi):
         if box.shape!=(4,) or center.shape!=(2,) or not np.isfinite(box).all() or not np.isfinite(center).all():
             continue
         width,height=box[2:]-box[:2]
-        if width<22 or height<36 or height/width<.65 or width*height>420000:
+        if width<22 or height<36 or height/width<.65:
+            continue
+        if max_box_area is not None and width*height>max_box_area:
             continue
         shared=intersection(box,roi)
         if shared/(width*height)<.12 or shared/np.prod(roi[2:]-roi[:2])<.012:
