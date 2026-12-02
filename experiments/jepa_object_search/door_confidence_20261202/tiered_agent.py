@@ -22,13 +22,17 @@ def independent(pose,previous,scale):
     return angle>=MIN_YAW_RAD or move>=MIN_MOVE_M
 
 
+def operating_thresholds():
+    return Thresholds(**json.loads((HERE/'operating_thresholds.json').read_text()))
+
+
 class TieredDoorAgent(SpatialDoorAgent):
     allow_legacy_fallback=False
     track_gap_m=MAX_TRACK_GAP_M
 
     def _review_init(self):
         super()._review_init()
-        self._tiers=Thresholds(**json.loads((HERE/'thresholds.json').read_text()))
+        self._tiers=operating_thresholds()
         self._trial=None
         self._proposals=None
         self._probe=False

@@ -6,14 +6,13 @@ from types import SimpleNamespace
 
 import numpy as np
 
-from tiered_agent import TieredDoorAgent
-from confirmation import Thresholds
+from tiered_agent import TieredDoorAgent, operating_thresholds
 
 HERE=Path(__file__).resolve().parent
 
 
 def make_test():
-    cfg=Thresholds(**json.loads((HERE/'thresholds.json').read_text()))
+    cfg=operating_thresholds()
     agent=TieredDoorAgent.__new__(TieredDoorAgent)
     agent._tiers=cfg
     agent._trial=agent._pending_door_color=None
@@ -76,6 +75,11 @@ def make_test():
 
 
 def main():
+    agent,_,_,pair,_,_=make_test()
+    cfg=agent._tiers
+    assert not pair(math.nextafter(cfg.low,0.)) and not agent._proposals
+    assert not pair(math.nextafter(cfg.high,0.)) and len(agent._proposals)==1
+    assert len(pair(cfg.high))==1
     agent,events,registered,pair,offer,observe=make_test()
     assert not pair(.10) and not agent._proposals
     assert len(pair(.99))==1 and agent._trial is None
@@ -93,7 +97,8 @@ def main():
         observe(angle,frame,.4)
     assert agent._trial is None and not registered
     assert events[-1]==('door_confidence_review_done',dict(reason='review_limit',views=3))
-    result=dict(low_filtered=True,high_direct=True,high_wrong_color_blocked=True,
+    result=dict(tested_high=cfg.high,just_below_high_opens_review=True,at_high_direct=True,
+                just_below_low_filtered=True,low_filtered=True,high_direct=True,high_wrong_color_blocked=True,
                 repeated_pose_skipped=True,middle_passed_after_one=True,unconfirmed_expired_after_three=True)
     (HERE/'interface_results.json').write_text(json.dumps(result,indent=2)+'\n')
     print(json.dumps(result))

@@ -1,4 +1,8 @@
 {
+  "tested_high": 0.905,
+  "just_below_high_opens_review": true,
+  "at_high_direct": true,
+  "just_below_low_filtered": true,
   "low_filtered": true,
   "high_direct": true,
   "high_wrong_color_blocked": true,
