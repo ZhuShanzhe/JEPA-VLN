@@ -1,0 +1,377 @@
+{
+  "rooms": {
+    "train": 48,
+    "val": 12,
+    "test": 16
+  },
+  "observations": 3313,
+  "pairs": {
+    "train": 20950,
+    "val": 5160,
+    "test": 7020
+  },
+  "legacy_threshold_published": 0.7195941805839539,
+  "legacy_threshold_same_validation": 0.6929140090942383,
+  "legacy_published": {
+    "positive": 3510,
+    "negative": 3510,
+    "tp": 495,
+    "fp": 130,
+    "tpr": 0.14102564102564102,
+    "fpr": 0.037037037037037035,
+    "auroc": 0.6088823548510158,
+    "average_precision": 0.6371510653422825,
+    "door": {
+      "positive": 1270,
+      "negative": 1270,
+      "tp": 97,
+      "fp": 37,
+      "tpr": 0.07637795275590552,
+      "fpr": 0.029133858267716535,
+      "auroc": 0.5566340132680265,
+      "average_precision": 0.5743858358839071
+    },
+    "cabinet_door": {
+      "positive": 1130,
+      "negative": 1130,
+      "tp": 223,
+      "fp": 35,
+      "tpr": 0.19734513274336282,
+      "fpr": 0.030973451327433628,
+      "auroc": 0.6467945806249511,
+      "average_precision": 0.6962761866852029
+    },
+    "access_panel": {
+      "positive": 1110,
+      "negative": 1110,
+      "tp": 175,
+      "fp": 58,
+      "tpr": 0.15765765765765766,
+      "fpr": 0.05225225225225225,
+      "auroc": 0.6210104699293889,
+      "average_precision": 0.6357601798149948
+    },
+    "adjacent_negative": {
+      "n": 1772,
+      "false_matches": 53
+    }
+  },
+  "legacy_recalibrated": {
+    "positive": 3510,
+    "negative": 3510,
+    "tp": 686,
+    "fp": 211,
+    "tpr": 0.19544159544159545,
+    "fpr": 0.06011396011396011,
+    "auroc": 0.6088823548510158,
+    "average_precision": 0.6371510653422825,
+    "door": {
+      "positive": 1270,
+      "negative": 1270,
+      "tp": 148,
+      "fp": 70,
+      "tpr": 0.11653543307086614,
+      "fpr": 0.05511811023622047,
+      "auroc": 0.5566340132680265,
+      "average_precision": 0.5743858358839071
+    },
+    "cabinet_door": {
+      "positive": 1130,
+      "negative": 1130,
+      "tp": 300,
+      "fp": 56,
+      "tpr": 0.26548672566371684,
+      "fpr": 0.049557522123893805,
+      "auroc": 0.6467945806249511,
+      "average_precision": 0.6962761866852029
+    },
+    "access_panel": {
+      "positive": 1110,
+      "negative": 1110,
+      "tp": 238,
+      "fp": 85,
+      "tpr": 0.21441441441441442,
+      "fpr": 0.07657657657657657,
+      "auroc": 0.6210104699293889,
+      "average_precision": 0.6357601798149948
+    },
+    "adjacent_negative": {
+      "n": 1772,
+      "false_matches": 92
+    }
+  },
+  "variants": {
+    "bounded": {
+      "threshold": 0.7507174015045166,
+      "epoch": 28,
+      "test": {
+        "positive": 3510,
+        "negative": 3510,
+        "tp": 3155,
+        "fp": 140,
+        "tpr": 0.8988603988603988,
+        "fpr": 0.039886039886039885,
+        "auroc": 0.9868444655481692,
+        "average_precision": 0.9839330020991646,
+        "door": {
+          "positive": 1270,
+          "negative": 1270,
+          "tp": 1153,
+          "fp": 47,
+          "tpr": 0.9078740157480315,
+          "fpr": 0.03700787401574803,
+          "auroc": 0.9867856035712073,
+          "average_precision": 0.9829151820370029
+        },
+        "cabinet_door": {
+          "positive": 1130,
+          "negative": 1130,
+          "tp": 1022,
+          "fp": 58,
+          "tpr": 0.904424778761062,
+          "fpr": 0.05132743362831858,
+          "auroc": 0.9830237293445062,
+          "average_precision": 0.978780138977217
+        },
+        "access_panel": {
+          "positive": 1110,
+          "negative": 1110,
+          "tp": 980,
+          "fp": 35,
+          "tpr": 0.8828828828828829,
+          "fpr": 0.03153153153153153,
+          "auroc": 0.9910713416118822,
+          "average_precision": 0.9905525645267255
+        },
+        "adjacent_negative": {
+          "n": 1772,
+          "false_matches": 125
+        }
+      },
+      "stress": {
+        "positive": 3510,
+        "negative": 3510,
+        "tp": 2846,
+        "fp": 212,
+        "tpr": 0.8108262108262109,
+        "fpr": 0.0603988603988604,
+        "auroc": 0.96587430296832,
+        "average_precision": 0.9579910593811649,
+        "door": {
+          "positive": 1270,
+          "negative": 1270,
+          "tp": 1050,
+          "fp": 83,
+          "tpr": 0.8267716535433071,
+          "fpr": 0.06535433070866142,
+          "auroc": 0.9682286564573128,
+          "average_precision": 0.9618609900004496
+        },
+        "cabinet_door": {
+          "positive": 1130,
+          "negative": 1130,
+          "tp": 903,
+          "fp": 81,
+          "tpr": 0.7991150442477876,
+          "fpr": 0.07168141592920355,
+          "auroc": 0.9545422507635679,
+          "average_precision": 0.942895071259838
+        },
+        "access_panel": {
+          "positive": 1110,
+          "negative": 1110,
+          "tp": 893,
+          "fp": 48,
+          "tpr": 0.8045045045045045,
+          "fpr": 0.043243243243243246,
+          "auroc": 0.9743316289262235,
+          "average_precision": 0.9688857939973881
+        },
+        "adjacent_negative": {
+          "n": 1772,
+          "false_matches": 191
+        }
+      },
+      "depth_missing": {
+        "positive": 3510,
+        "negative": 3510,
+        "tp": 1126,
+        "fp": 393,
+        "tpr": 0.3207977207977208,
+        "fpr": 0.11196581196581197,
+        "auroc": 0.8059272246166833,
+        "average_precision": 0.7425527205854304,
+        "door": {
+          "positive": 1270,
+          "negative": 1270,
+          "tp": 448,
+          "fp": 128,
+          "tpr": 0.352755905511811,
+          "fpr": 0.10078740157480315,
+          "auroc": 0.830996341992684,
+          "average_precision": 0.7673960614579596
+        },
+        "cabinet_door": {
+          "positive": 1130,
+          "negative": 1130,
+          "tp": 337,
+          "fp": 143,
+          "tpr": 0.2982300884955752,
+          "fpr": 0.12654867256637167,
+          "auroc": 0.7834004228992089,
+          "average_precision": 0.7139797461697704
+        },
+        "access_panel": {
+          "positive": 1110,
+          "negative": 1110,
+          "tp": 341,
+          "fp": 122,
+          "tpr": 0.30720720720720723,
+          "fpr": 0.10990990990990991,
+          "auroc": 0.7979814950085221,
+          "average_precision": 0.743091744670912
+        },
+        "adjacent_negative": {
+          "n": 1772,
+          "false_matches": 295
+        }
+      }
+    },
+    "geometry": {
+      "threshold": 0.7641218900680542,
+      "epoch": 28,
+      "test": {
+        "positive": 3510,
+        "negative": 3510,
+        "tp": 3129,
+        "fp": 139,
+        "tpr": 0.8914529914529915,
+        "fpr": 0.039601139601139604,
+        "auroc": 0.9864596066590368,
+        "average_precision": 0.9834253276446354,
+        "door": {
+          "positive": 1270,
+          "negative": 1270,
+          "tp": 1131,
+          "fp": 48,
+          "tpr": 0.8905511811023622,
+          "fpr": 0.03779527559055118,
+          "auroc": 0.9863661727323454,
+          "average_precision": 0.9819176899880083
+        },
+        "cabinet_door": {
+          "positive": 1130,
+          "negative": 1130,
+          "tp": 1017,
+          "fp": 58,
+          "tpr": 0.9,
+          "fpr": 0.05132743362831858,
+          "auroc": 0.9824966716265957,
+          "average_precision": 0.9786706544477366
+        },
+        "access_panel": {
+          "positive": 1110,
+          "negative": 1110,
+          "tp": 981,
+          "fp": 33,
+          "tpr": 0.8837837837837837,
+          "fpr": 0.02972972972972973,
+          "auroc": 0.9909804398993587,
+          "average_precision": 0.9904331596525234
+        },
+        "adjacent_negative": {
+          "n": 1772,
+          "false_matches": 126
+        }
+      },
+      "stress": {
+        "positive": 3510,
+        "negative": 3510,
+        "tp": 2801,
+        "fp": 200,
+        "tpr": 0.798005698005698,
+        "fpr": 0.05698005698005698,
+        "auroc": 0.9650482544784539,
+        "average_precision": 0.9572217953651402,
+        "door": {
+          "positive": 1270,
+          "negative": 1270,
+          "tp": 1033,
+          "fp": 77,
+          "tpr": 0.8133858267716535,
+          "fpr": 0.06062992125984252,
+          "auroc": 0.9675838551677104,
+          "average_precision": 0.961851768584333
+        },
+        "cabinet_door": {
+          "positive": 1130,
+          "negative": 1130,
+          "tp": 886,
+          "fp": 78,
+          "tpr": 0.784070796460177,
+          "fpr": 0.06902654867256637,
+          "auroc": 0.9536666927715562,
+          "average_precision": 0.9418781647775905
+        },
+        "access_panel": {
+          "positive": 1110,
+          "negative": 1110,
+          "tp": 882,
+          "fp": 45,
+          "tpr": 0.7945945945945946,
+          "fpr": 0.04054054054054054,
+          "auroc": 0.9735127018910803,
+          "average_precision": 0.9681790311860088
+        },
+        "adjacent_negative": {
+          "n": 1772,
+          "false_matches": 181
+        }
+      },
+      "depth_missing": {
+        "positive": 3510,
+        "negative": 3510,
+        "tp": 944,
+        "fp": 364,
+        "tpr": 0.26894586894586897,
+        "fpr": 0.1037037037037037,
+        "auroc": 0.7988942054041768,
+        "average_precision": 0.7339461153507542,
+        "door": {
+          "positive": 1270,
+          "negative": 1270,
+          "tp": 385,
+          "fp": 125,
+          "tpr": 0.3031496062992126,
+          "fpr": 0.0984251968503937,
+          "auroc": 0.8223212846425694,
+          "average_precision": 0.7583061300917364
+        },
+        "cabinet_door": {
+          "positive": 1130,
+          "negative": 1130,
+          "tp": 276,
+          "fp": 126,
+          "tpr": 0.24424778761061947,
+          "fpr": 0.11150442477876106,
+          "auroc": 0.7761171587438328,
+          "average_precision": 0.702733587533799
+        },
+        "access_panel": {
+          "positive": 1110,
+          "negative": 1110,
+          "tp": 283,
+          "fp": 113,
+          "tpr": 0.25495495495495496,
+          "fpr": 0.1018018018018018,
+          "auroc": 0.7932221410599788,
+          "average_precision": 0.7368104676597435
+        },
+        "adjacent_negative": {
+          "n": 1772,
+          "false_matches": 273
+        }
+      }
+    }
+  }
+}

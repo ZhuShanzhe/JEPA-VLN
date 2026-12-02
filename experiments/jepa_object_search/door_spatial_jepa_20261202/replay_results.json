@@ -1,0 +1,447 @@
+{
+  "protocol": "HM3D same-room replay, measured sensor depth and simulator camera pose",
+  "record_types": {
+    "complete": 14,
+    "native": 3,
+    "first_native": 1,
+    "first_full": 1,
+    "second_native": 1,
+    "second_full": 1
+  },
+  "distinct_doors": 3,
+  "views": 14,
+  "panels": {
+    "native": {
+      "original": {
+        "positive": 1,
+        "negative": 2,
+        "tp": 0,
+        "fp": 0,
+        "tpr": 0.0,
+        "fpr": 0.0,
+        "auroc": 0.0,
+        "average_precision": 0.3333333333333333
+      },
+      "previous": {
+        "positive": 1,
+        "negative": 2,
+        "tp": 0,
+        "fp": 0,
+        "tpr": 0.0,
+        "fpr": 0.0,
+        "auroc": 0.0,
+        "average_precision": 0.3333333333333333
+      },
+      "joint": {
+        "positive": 1,
+        "negative": 2,
+        "tp": 0,
+        "fp": 0,
+        "tpr": 0.0,
+        "fpr": 0.0,
+        "auroc": 1.0,
+        "average_precision": 1.0
+      },
+      "image_only": {
+        "positive": 1,
+        "negative": 2,
+        "tp": 0,
+        "fp": 0,
+        "tpr": 0.0,
+        "fpr": 0.0,
+        "auroc": 0.0,
+        "average_precision": 0.3333333333333333
+      },
+      "geometry": {
+        "positive": 1,
+        "negative": 2,
+        "tp": 1,
+        "fp": 0,
+        "tpr": 1.0,
+        "fpr": 0.0,
+        "auroc": 1.0,
+        "average_precision": 1.0
+      },
+      "geometry_shared": {
+        "positive": 1,
+        "negative": 2,
+        "tp": 0,
+        "fp": 0,
+        "tpr": 0.0,
+        "fpr": 0.0,
+        "auroc": 1.0,
+        "average_precision": 1.0
+      },
+      "bounded_shared": {
+        "positive": 1,
+        "negative": 2,
+        "tp": 0,
+        "fp": 0,
+        "tpr": 0.0,
+        "fpr": 0.0,
+        "auroc": 1.0,
+        "average_precision": 1.0,
+        "false_match_geometry_gaps_m": []
+      }
+    },
+    "complete": {
+      "original": {
+        "positive": 34,
+        "negative": 56,
+        "tp": 2,
+        "fp": 0,
+        "tpr": 0.058823529411764705,
+        "fpr": 0.0,
+        "auroc": 0.9637605042016806,
+        "average_precision": 0.9504183625363596
+      },
+      "previous": {
+        "positive": 34,
+        "negative": 56,
+        "tp": 1,
+        "fp": 0,
+        "tpr": 0.029411764705882353,
+        "fpr": 0.0,
+        "auroc": 0.9758403361344536,
+        "average_precision": 0.9784387997623292
+      },
+      "joint": {
+        "positive": 34,
+        "negative": 56,
+        "tp": 12,
+        "fp": 0,
+        "tpr": 0.35294117647058826,
+        "fpr": 0.0,
+        "auroc": 0.9821428571428572,
+        "average_precision": 0.9739219247442933
+      },
+      "image_only": {
+        "positive": 34,
+        "negative": 56,
+        "tp": 0,
+        "fp": 0,
+        "tpr": 0.0,
+        "fpr": 0.0,
+        "auroc": 0.8744747899159664,
+        "average_precision": 0.8552807844663248
+      },
+      "geometry": {
+        "positive": 34,
+        "negative": 56,
+        "tp": 33,
+        "fp": 7,
+        "tpr": 0.9705882352941176,
+        "fpr": 0.125,
+        "auroc": 0.9884453781512604,
+        "average_precision": 0.9824256479372844
+      },
+      "geometry_shared": {
+        "positive": 34,
+        "negative": 56,
+        "tp": 25,
+        "fp": 0,
+        "tpr": 0.7352941176470589,
+        "fpr": 0.0,
+        "auroc": 0.9401260504201681,
+        "average_precision": 0.9235619729930511
+      },
+      "bounded_shared": {
+        "positive": 34,
+        "negative": 56,
+        "tp": 25,
+        "fp": 1,
+        "tpr": 0.7352941176470589,
+        "fpr": 0.017857142857142856,
+        "auroc": 0.9438025210084033,
+        "average_precision": 0.9297174668290018,
+        "false_match_geometry_gaps_m": [
+          3.134033203125
+        ]
+      }
+    }
+  },
+  "pairs": {
+    "actual_small_second": {
+      "depth_center_gap_m": 0.4865930676460266,
+      "box_target_fractions": [
+        0.8355548973143759,
+        0.8494865211810013
+      ],
+      "delta_degrees": 29.99999741973147,
+      "original": {
+        "score": 0.0007220848347060382,
+        "threshold": 0.8305856585502625,
+        "accepts": false,
+        "no_depth_score": 0.0007220848347060382,
+        "shifted_map_0512_range": [
+          0.0007220848347060382,
+          0.0007220848347060382
+        ],
+        "shifted_map_0512_pass": 0,
+        "shifted_map_0512_count": 7
+      },
+      "previous": {
+        "score": 0.00021853002544958144,
+        "threshold": 0.7195941805839539,
+        "accepts": false,
+        "no_depth_score": 0.00021853002544958144,
+        "shifted_map_0512_range": [
+          0.00021853002544958144,
+          0.00021853002544958144
+        ],
+        "shifted_map_0512_pass": 0,
+        "shifted_map_0512_count": 7
+      },
+      "joint": {
+        "score": 2.7256352041149512e-05,
+        "threshold": 0.596611738204956,
+        "accepts": false,
+        "no_depth_score": 5.239996880845865e-06,
+        "shifted_map_0512_range": [
+          7.030090273474343e-06,
+          9.78525640675798e-05
+        ],
+        "shifted_map_0512_pass": 0,
+        "shifted_map_0512_count": 7
+      },
+      "image_only": {
+        "score": 1.8808594005187418e-12,
+        "threshold": 0.9682515263557434,
+        "accepts": false,
+        "no_depth_score": 1.8808594005187418e-12,
+        "shifted_map_0512_range": [
+          1.8808594005187418e-12,
+          1.8808594005187418e-12
+        ],
+        "shifted_map_0512_pass": 0,
+        "shifted_map_0512_count": 7
+      },
+      "geometry": {
+        "score": 0.9678261280059814,
+        "threshold": 0.7213532328605652,
+        "accepts": true,
+        "no_depth_score": 0.8063657283782959,
+        "shifted_map_0512_range": [
+          0.8761356472969055,
+          0.9946428537368774
+        ],
+        "shifted_map_0512_pass": 7,
+        "shifted_map_0512_count": 7
+      },
+      "geometry_shared": {
+        "score": 0.6982404589653015,
+        "threshold": 0.7641218900680542,
+        "accepts": false,
+        "no_depth_score": 0.5750376582145691,
+        "shifted_map_0512_range": [
+          0.2132488638162613,
+          0.9939524531364441
+        ],
+        "shifted_map_0512_pass": 4,
+        "shifted_map_0512_count": 7
+      },
+      "bounded_shared": {
+        "score": 0.5374370217323303,
+        "threshold": 0.7507174015045166,
+        "accepts": false,
+        "no_depth_score": 0.3190833330154419,
+        "shifted_map_0512_range": [
+          0.12526942789554596,
+          0.9838805794715881
+        ],
+        "shifted_map_0512_pass": 4,
+        "shifted_map_0512_count": 7
+      }
+    },
+    "complete_second": {
+      "depth_center_gap_m": 0.10966754704713821,
+      "box_target_fractions": [
+        0.8355548973143759,
+        0.620279618884034
+      ],
+      "delta_degrees": 29.99999741973147,
+      "original": {
+        "score": 0.5927858352661133,
+        "threshold": 0.8305856585502625,
+        "accepts": false,
+        "no_depth_score": 0.5927858352661133,
+        "shifted_map_0512_range": [
+          0.5927858352661133,
+          0.5927858352661133
+        ],
+        "shifted_map_0512_pass": 0,
+        "shifted_map_0512_count": 7
+      },
+      "previous": {
+        "score": 0.25967180728912354,
+        "threshold": 0.7195941805839539,
+        "accepts": false,
+        "no_depth_score": 0.25967180728912354,
+        "shifted_map_0512_range": [
+          0.25967180728912354,
+          0.25967180728912354
+        ],
+        "shifted_map_0512_pass": 0,
+        "shifted_map_0512_count": 7
+      },
+      "joint": {
+        "score": 0.22889269888401031,
+        "threshold": 0.596611738204956,
+        "accepts": false,
+        "no_depth_score": 0.015847964212298393,
+        "shifted_map_0512_range": [
+          0.011460598558187485,
+          0.29499444365501404
+        ],
+        "shifted_map_0512_pass": 0,
+        "shifted_map_0512_count": 7
+      },
+      "image_only": {
+        "score": 6.142411166365491e-06,
+        "threshold": 0.9682515263557434,
+        "accepts": false,
+        "no_depth_score": 6.142411166365491e-06,
+        "shifted_map_0512_range": [
+          6.142411166365491e-06,
+          6.142411166365491e-06
+        ],
+        "shifted_map_0512_pass": 0,
+        "shifted_map_0512_count": 7
+      },
+      "geometry": {
+        "score": 0.9956283569335938,
+        "threshold": 0.7213532328605652,
+        "accepts": true,
+        "no_depth_score": 0.9111263155937195,
+        "shifted_map_0512_range": [
+          0.8886706829071045,
+          0.9972053170204163
+        ],
+        "shifted_map_0512_pass": 7,
+        "shifted_map_0512_count": 7
+      },
+      "geometry_shared": {
+        "score": 0.9541423916816711,
+        "threshold": 0.7641218900680542,
+        "accepts": true,
+        "no_depth_score": 0.7473003268241882,
+        "shifted_map_0512_range": [
+          0.2732802927494049,
+          0.9978395700454712
+        ],
+        "shifted_map_0512_pass": 5,
+        "shifted_map_0512_count": 7
+      },
+      "bounded_shared": {
+        "score": 0.9402270317077637,
+        "threshold": 0.7507174015045166,
+        "accepts": true,
+        "no_depth_score": 0.6062901616096497,
+        "shifted_map_0512_range": [
+          0.19361187517642975,
+          0.9964210987091064
+        ],
+        "shifted_map_0512_pass": 4,
+        "shifted_map_0512_count": 7
+      }
+    },
+    "both_complete": {
+      "depth_center_gap_m": 0.10596580803394318,
+      "box_target_fractions": [
+        0.8422074044585988,
+        0.620279618884034
+      ],
+      "delta_degrees": 29.99999741973147,
+      "original": {
+        "score": 0.521480917930603,
+        "threshold": 0.8305856585502625,
+        "accepts": false,
+        "no_depth_score": 0.521480917930603,
+        "shifted_map_0512_range": [
+          0.521480917930603,
+          0.521480917930603
+        ],
+        "shifted_map_0512_pass": 0,
+        "shifted_map_0512_count": 7
+      },
+      "previous": {
+        "score": 0.21595193445682526,
+        "threshold": 0.7195941805839539,
+        "accepts": false,
+        "no_depth_score": 0.21595193445682526,
+        "shifted_map_0512_range": [
+          0.21595193445682526,
+          0.21595193445682526
+        ],
+        "shifted_map_0512_pass": 0,
+        "shifted_map_0512_count": 7
+      },
+      "joint": {
+        "score": 0.18684126436710358,
+        "threshold": 0.596611738204956,
+        "accepts": false,
+        "no_depth_score": 0.012031301856040955,
+        "shifted_map_0512_range": [
+          0.008759760297834873,
+          0.23795120418071747
+        ],
+        "shifted_map_0512_pass": 0,
+        "shifted_map_0512_count": 7
+      },
+      "image_only": {
+        "score": 3.066849558308604e-06,
+        "threshold": 0.9682515263557434,
+        "accepts": false,
+        "no_depth_score": 3.066849558308604e-06,
+        "shifted_map_0512_range": [
+          3.066849558308604e-06,
+          3.066849558308604e-06
+        ],
+        "shifted_map_0512_pass": 0,
+        "shifted_map_0512_count": 7
+      },
+      "geometry": {
+        "score": 0.9957138299942017,
+        "threshold": 0.7213532328605652,
+        "accepts": true,
+        "no_depth_score": 0.9107457995414734,
+        "shifted_map_0512_range": [
+          0.8878346681594849,
+          0.99720698595047
+        ],
+        "shifted_map_0512_pass": 7,
+        "shifted_map_0512_count": 7
+      },
+      "geometry_shared": {
+        "score": 0.9544347524642944,
+        "threshold": 0.7641218900680542,
+        "accepts": true,
+        "no_depth_score": 0.7449321746826172,
+        "shifted_map_0512_range": [
+          0.2676942050457001,
+          0.9978208541870117
+        ],
+        "shifted_map_0512_pass": 5,
+        "shifted_map_0512_count": 7
+      },
+      "bounded_shared": {
+        "score": 0.9404224753379822,
+        "threshold": 0.7507174015045166,
+        "accepts": true,
+        "no_depth_score": 0.6014329195022583,
+        "shifted_map_0512_range": [
+          0.18780620396137238,
+          0.9963625073432922
+        ],
+        "shifted_map_0512_pass": 4,
+        "shifted_map_0512_count": 7
+      }
+    }
+  },
+  "reference_competitors": {
+    "different_door_crops": 6,
+    "max_negative_score": 0.5941893458366394,
+    "false_matches": 0,
+    "positive_rank": 1
+  }
+}
