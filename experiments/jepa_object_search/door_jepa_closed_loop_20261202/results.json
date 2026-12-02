@@ -1,0 +1,229 @@
+{
+  "first_action": 164,
+  "budget": 28,
+  "same_restored_state": true,
+  "state_differences": [],
+  "previous": {
+    "metrics": {
+      "actions": 28,
+      "visible_steps": 27,
+      "near_steps": 14,
+      "joint_steps": 14,
+      "reports": 0,
+      "outside_reports": 0,
+      "new_instances": 0,
+      "new_with_pixels": 0,
+      "repeated_report_actions": 0,
+      "reports_with_new_instances": 0,
+      "jepa_view_actions": 9,
+      "verified_provider_calls": 85
+    },
+    "events": {
+      "door_visual_split": 4,
+      "door_mask_refinement": 4,
+      "door_source_rgb_geometry_mismatch": 2,
+      "door_mask_depth_missing": 1,
+      "door_mask_depth": 13,
+      "door_jepa_view_action": 9,
+      "door_observation_view_reached": 2
+    },
+    "identity_pairs": [],
+    "report_holds": {}
+  },
+  "initial": {
+    "metrics": {
+      "actions": 28,
+      "visible_steps": 27,
+      "near_steps": 14,
+      "joint_steps": 14,
+      "reports": 0,
+      "outside_reports": 0,
+      "new_instances": 0,
+      "new_with_pixels": 0,
+      "repeated_report_actions": 0,
+      "reports_with_new_instances": 0,
+      "jepa_view_actions": 9,
+      "verified_provider_calls": 85
+    },
+    "events": {
+      "door_visual_split": 4,
+      "door_mask_refinement": 4,
+      "door_source_rgb_geometry_mismatch": 1,
+      "door_mask_depth_missing": 1,
+      "door_mask_depth": 13,
+      "door_jepa_view_action": 9,
+      "door_jepa_identity_scores": 3,
+      "door_observation_view_reached": 2
+    },
+    "identity_pairs": [
+      {
+        "reference_action": 165,
+        "current_action": 168,
+        "threshold": 0.830586,
+        "scores": [
+          [
+            0.0249,
+            0.3661
+          ]
+        ],
+        "map_gaps_m": [
+          [
+            1.572,
+            2.132
+          ]
+        ],
+        "nominated": 0
+      },
+      {
+        "reference_action": 165,
+        "current_action": 175,
+        "threshold": 0.830586,
+        "scores": [
+          [
+            0.0096,
+            0.8413
+          ]
+        ],
+        "map_gaps_m": [
+          [
+            1.707,
+            1.148
+          ]
+        ],
+        "nominated": 0
+      },
+      {
+        "reference_action": 168,
+        "current_action": 175,
+        "threshold": 0.830586,
+        "scores": [
+          [
+            0.9775,
+            0.0368
+          ],
+          [
+            0.0038,
+            0.628
+          ]
+        ],
+        "map_gaps_m": [
+          [
+            0.333,
+            2.079
+          ],
+          [
+            2.732,
+            1.115
+          ]
+        ],
+        "nominated": 0
+      }
+    ],
+    "report_holds": {}
+  },
+  "jepa": {
+    "metrics": {
+      "actions": 28,
+      "visible_steps": 27,
+      "near_steps": 14,
+      "joint_steps": 14,
+      "reports": 0,
+      "outside_reports": 0,
+      "new_instances": 0,
+      "new_with_pixels": 0,
+      "repeated_report_actions": 0,
+      "reports_with_new_instances": 0,
+      "jepa_view_actions": 9,
+      "verified_provider_calls": 85
+    },
+    "events": {
+      "door_visual_split": 4,
+      "door_mask_refinement": 4,
+      "door_source_rgb_geometry_mismatch": 2,
+      "door_mask_depth_missing": 1,
+      "door_mask_depth": 13,
+      "door_jepa_view_action": 9,
+      "door_jepa_identity_scores": 3,
+      "door_observation_view_reached": 2
+    },
+    "identity_pairs": [
+      {
+        "reference_action": 165,
+        "current_action": 168,
+        "threshold": 0.830586,
+        "scores": [
+          [
+            0.0249,
+            0.3661
+          ]
+        ],
+        "map_gaps_m": [
+          [
+            1.57,
+            2.125
+          ]
+        ],
+        "nominated": 0,
+        "reference_colors": [
+          "yes"
+        ],
+        "current_colors": [
+          "yes",
+          "uncertain"
+        ]
+      },
+      {
+        "reference_action": 165,
+        "current_action": 175,
+        "threshold": 0.830586,
+        "scores": [
+          [
+            0.8413
+          ]
+        ],
+        "map_gaps_m": [
+          [
+            1.142
+          ]
+        ],
+        "nominated": 0,
+        "reference_colors": [
+          "yes"
+        ],
+        "current_colors": [
+          "no"
+        ]
+      },
+      {
+        "reference_action": 168,
+        "current_action": 175,
+        "threshold": 0.830586,
+        "scores": [
+          [
+            0.0368
+          ],
+          [
+            0.628
+          ]
+        ],
+        "map_gaps_m": [
+          [
+            2.07
+          ],
+          [
+            1.111
+          ]
+        ],
+        "nominated": 0,
+        "reference_colors": [
+          "yes",
+          "uncertain"
+        ],
+        "current_colors": [
+          "no"
+        ]
+      }
+    ],
+    "report_holds": {}
+  }
+}
