@@ -1,0 +1,40 @@
+{
+  "verified_calls": 4,
+  "provider": "apiyi",
+  "model": "gpt-4o-2024-11-20",
+  "policy_sha256": "069f797b0de04c9405470f5b048279d4f475ff393d331762e11be76154770904",
+  "appearance_function_sha256": {
+    "raw_crop": "588d4c67d05c8689e2bee9bef5aa079475ac2fc4837c8e3a6021d8b9fb354b10",
+    "decode": "d0594a67cbb789469dbd083390c71091f9c1489f6bef556719d8203a73dc02ae",
+    "encode": "082cc8bec9b51448dd3704a8a86275c605e3a026033c1127125cbdcfebdb17a8",
+    "build_appearance_review": "b1e500d7c26625aa22ff056fe219dbe6d42d1536fdeb4132de09df9f8744f8f3",
+    "usable_box": "189053f821595dcb68be7129804bb9b942e32382a1295b5b324fc6097a9d75d9"
+  },
+  "rows": [
+    {
+      "source_action": 232,
+      "mask_id": 17,
+      "prior": "REJECT",
+      "updated": "ACCEPT"
+    },
+    {
+      "source_action": 235,
+      "mask_id": 15,
+      "prior": "REJECT",
+      "updated": "ACCEPT"
+    },
+    {
+      "source_action": 241,
+      "mask_id": 2,
+      "prior": "REJECT",
+      "updated": "REJECT"
+    },
+    {
+      "source_action": 247,
+      "mask_id": 2,
+      "prior": "REJECT",
+      "updated": "REJECT"
+    }
+  ],
+  "scope": "All previously selected target-5 masks with IoU >=0.5. Each received one new independent draw. Frozen full RGB, selected mask identity and box. The evidence presentation and review instruction changed together. No navigation, reporting, or independence across houses is implied."
+}

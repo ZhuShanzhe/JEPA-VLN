@@ -1,0 +1,11 @@
+{
+  "commands": 0,
+  "measured_turns": 0,
+  "measured_translations": 0,
+  "no_measurable_motion": 0,
+  "no_successor_pose_for_measurement": 0,
+  "camera_pairs": 0,
+  "fifth_target_larger_after_motion": 0,
+  "fifth_target_first_visible": 0,
+  "distinct_source_candidates": 0
+}

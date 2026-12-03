@@ -1,0 +1,28 @@
+{
+  "scope": "Synthetic candidate and reachable map; native action output and odometry, no Habitat episode.",
+  "old_expiry_steps": 5,
+  "candidate_age_at_dispatch": 16,
+  "retained_while_no_follower": true,
+  "no_worker_before_follower": true,
+  "worker_subprocess": "PairChannel / CPU",
+  "worker_calls": 1,
+  "head_sha256": "1225271c0c78b3ee9ea0ac1880fdda846e184ee0ba36c1c2eb24d67c9b630b5c",
+  "worker_sha256": "253722b25fe8e07dccde4627c46a34325f5d5c07674acc6f6a54801eeedf3aa9",
+  "route_reason": "frozen_route_utility",
+  "safe_candidates": 17,
+  "route": [
+    3
+  ],
+  "first_action_id": 3,
+  "first_action_name": "TURN_RIGHT",
+  "native_action_trace_entries": 1,
+  "native_scale_action_entries": 1,
+  "odometry_after_xyz_yaw": {
+    "x_map_units": 0.0,
+    "y_map_units": 0.0,
+    "yaw_rad": -0.5235987755982988
+  },
+  "native_odometry_matches_one_action": true,
+  "paid_api_calls": 0,
+  "real_episode_actions": 0
+}

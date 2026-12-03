@@ -1,0 +1,259 @@
+{
+  "review_events": [
+    {
+      "review_action": 229,
+      "kind": "cue",
+      "source_action": 229,
+      "number_offered": 24,
+      "numbered_image_sent": true,
+      "exact_overlay": true,
+      "alignment": "logged_source_rgb",
+      "rgb_mae": 0.2772,
+      "fifth_visible_fraction": 0.01448,
+      "best_fifth_iou": 0.8587,
+      "selected_ids": [
+        2,
+        9,
+        12
+      ]
+    },
+    {
+      "review_action": 232,
+      "kind": "cue",
+      "source_action": 232,
+      "number_offered": 24,
+      "numbered_image_sent": true,
+      "exact_overlay": true,
+      "alignment": "logged_source_rgb",
+      "rgb_mae": 0.3124,
+      "fifth_visible_fraction": 0.01704,
+      "best_fifth_iou": 0.8695,
+      "selected_ids": [
+        4,
+        5,
+        17
+      ]
+    }
+  ],
+  "selected_masks": [
+    {
+      "kind": "cue",
+      "source_action": 229,
+      "mask_id": 2,
+      "score": {
+        "iou": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dominant": "door",
+        "purity": 0.852
+      },
+      "candidate_returned": true,
+      "native_statuses": [
+        "resolved_new"
+      ],
+      "appearance": [
+        {
+          "action": 232,
+          "verdict": "ACCEPT",
+          "advisory": true,
+          "images_verified": true
+        }
+      ],
+      "native_decisions": [
+        {
+          "action": 232,
+          "verdict": "ACCEPT",
+          "rejected": false,
+          "geometry_rejected": false,
+          "duplicate_registered": false
+        }
+      ],
+      "new_observation": true,
+      "associated_new_node": true,
+      "geometry_attempts": [],
+      "worker_calls": [],
+      "route_fallback_reasons": {},
+      "matched_route_choices": [],
+      "matched_report": [
+        232
+      ]
+    },
+    {
+      "kind": "cue",
+      "source_action": 229,
+      "mask_id": 9,
+      "score": {
+        "iou": [
+          0.0,
+          0.0,
+          0.4671,
+          0.0,
+          0.0
+        ],
+        "dominant": "door",
+        "purity": 0.4839
+      },
+      "candidate_returned": true,
+      "native_statuses": [
+        "pending"
+      ],
+      "appearance": [
+        {
+          "action": 233,
+          "verdict": "ACCEPT",
+          "advisory": true,
+          "images_verified": true
+        }
+      ],
+      "native_decisions": [],
+      "new_observation": false,
+      "associated_new_node": false,
+      "geometry_attempts": [],
+      "worker_calls": [],
+      "route_fallback_reasons": {},
+      "matched_route_choices": [],
+      "matched_report": []
+    },
+    {
+      "kind": "cue",
+      "source_action": 229,
+      "mask_id": 12,
+      "score": {
+        "iou": [
+          0.0,
+          0.0,
+          0.6412,
+          0.0,
+          0.0
+        ],
+        "dominant": "door",
+        "purity": 0.67
+      },
+      "candidate_returned": true,
+      "native_statuses": [
+        "pending"
+      ],
+      "appearance": [],
+      "native_decisions": [],
+      "new_observation": false,
+      "associated_new_node": false,
+      "geometry_attempts": [],
+      "worker_calls": [],
+      "route_fallback_reasons": {},
+      "matched_route_choices": [],
+      "matched_report": []
+    },
+    {
+      "kind": "cue",
+      "source_action": 232,
+      "mask_id": 4,
+      "score": {
+        "iou": [
+          0.0,
+          0.0,
+          0.001,
+          0.0,
+          0.0
+        ],
+        "dominant": "wall",
+        "purity": 0.4971
+      },
+      "candidate_returned": false,
+      "native_statuses": [],
+      "appearance": [],
+      "native_decisions": [],
+      "new_observation": false,
+      "associated_new_node": false,
+      "geometry_attempts": [],
+      "worker_calls": [],
+      "route_fallback_reasons": {},
+      "matched_route_choices": [],
+      "matched_report": []
+    },
+    {
+      "kind": "cue",
+      "source_action": 232,
+      "mask_id": 5,
+      "score": {
+        "iou": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dominant": "door frame",
+        "purity": 0.9996
+      },
+      "candidate_returned": false,
+      "native_statuses": [],
+      "appearance": [],
+      "native_decisions": [],
+      "new_observation": false,
+      "associated_new_node": false,
+      "geometry_attempts": [],
+      "worker_calls": [],
+      "route_fallback_reasons": {},
+      "matched_route_choices": [],
+      "matched_report": []
+    },
+    {
+      "kind": "cue",
+      "source_action": 232,
+      "mask_id": 17,
+      "score": {
+        "iou": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.8695
+        ],
+        "dominant": "door",
+        "purity": 0.9967
+      },
+      "candidate_returned": false,
+      "native_statuses": [],
+      "appearance": [],
+      "native_decisions": [],
+      "new_observation": false,
+      "associated_new_node": false,
+      "geometry_attempts": [],
+      "worker_calls": [],
+      "route_fallback_reasons": {},
+      "matched_route_choices": [],
+      "matched_report": []
+    }
+  ],
+  "all_outstanding": {
+    "selected": 2,
+    "candidate": 1,
+    "held_appearance": {},
+    "native_decisions": {},
+    "registered_observations": 0,
+    "new_node": 0,
+    "with_geometry_attempt": 0,
+    "with_worker_call": 0,
+    "with_exact_candidate_route": 0,
+    "with_linked_report": 0
+  },
+  "fifth": {
+    "selected": 1,
+    "candidate": 0,
+    "held_appearance": {},
+    "native_decisions": {},
+    "registered_observations": 0,
+    "new_node": 0,
+    "with_geometry_attempt": 0,
+    "with_worker_call": 0,
+    "with_exact_candidate_route": 0,
+    "with_linked_report": 0
+  },
+  "advisory_raw_inputs_verified": 2,
+  "exact_overlay_images": 2,
+  "scope": "One accepted 28-action window. Counts describe selected-mask occurrences, not distinct scene instances. Semantic labels used after navigation. IoU >=0.5 diagnostic only."
+}

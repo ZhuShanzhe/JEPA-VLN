@@ -1,0 +1,75 @@
+{
+  "arm": "color_hold",
+  "cut": 228,
+  "budget": 28,
+  "actions_executed": 5,
+  "native_end": true,
+  "initial_credit": 2,
+  "correct_new": 2,
+  "correct_final": 4,
+  "B_new": false,
+  "official_reports": [
+    {
+      "action": 232,
+      "added": [
+        3,
+        4
+      ],
+      "near_ordinals": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "B_fraction_in_report_frame": 0.0170416259765625,
+      "false": false,
+      "over_quota": false
+    }
+  ],
+  "success": true,
+  "false_reports": 0,
+  "initial_repeats": 0,
+  "repeated_reports": 0,
+  "visible_B_actions": [
+    229,
+    230,
+    231,
+    232,
+    233
+  ],
+  "B_visible_and_in_range": [],
+  "B_max_image_fraction": 0.0470489501953125,
+  "B_at_least_one_percent": 5,
+  "B_at_least_five_percent": 0,
+  "verified_provider_calls": 56,
+  "decision_origins": {
+    "vlm": 1
+  },
+  "native_decision_tools": {
+    "commit_candidates": 1,
+    "resolve_duplicate": 1
+  },
+  "auxiliary_events": {
+    "cue_captured": 2,
+    "cue_review": 2,
+    "cue_selection": 2,
+    "cue_pick": 3,
+    "held_slot": 2,
+    "cue_hold": 3,
+    "cue_evidence": 2,
+    "held_native_consult": 1,
+    "cue_navigation_eligibility": 3
+  },
+  "auxiliary_model_calls": {
+    "native_cue_select": 2,
+    "native_cue_appearance": 2
+  },
+  "route_fallbacks": {},
+  "JEPA_worker_calls": 0,
+  "JEPA_worker_replies": 0,
+  "JEPA_route_chosen": 0,
+  "JEPA_actions_applied": 0,
+  "JEPA_executed_motion": [],
+  "new_native_observations": 1,
+  "new_native_instances": 1
+}

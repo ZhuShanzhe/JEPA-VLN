@@ -1,0 +1,10 @@
+{
+  "advisory_verdicts": {
+    "ACCEPT": 2
+  },
+  "native_decisions_with_prior_advice": {
+    "ACCEPT_then_ACCEPT": 1
+  },
+  "distinct_native_accepts_after_adverse_advice": 0,
+  "such_candidates_in_new_observations": 0
+}

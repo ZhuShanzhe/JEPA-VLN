@@ -1,0 +1,63 @@
+{
+  "same_restored_start": true,
+  "official_replay": true,
+  "cut": 228,
+  "action_budget": 28,
+  "starting_credit": 2,
+  "required": 3,
+  "first_different_action": 232,
+  "previous": {
+    "executed_actions": 28,
+    "supplementary_review_calls": {
+      "native_cue_select": 10,
+      "native_cue_commit": 21
+    },
+    "new_native_observations": 0,
+    "new_native_instances": 0,
+    "native_review_requests_by_verdict": {
+      "ACCEPT": 1,
+      "REJECT": 1
+    },
+    "native_decider_actions": {
+      "GOTO_FRONTIER": 1,
+      "SCAN": 1
+    },
+    "selected_routes": 0,
+    "jepa_actions_executed": 0,
+    "measured_nonzero_observation_moves": 0,
+    "visible_and_within_report_distance": 17,
+    "reports_in_window": 0,
+    "new_correct": 0,
+    "final_correct": 2,
+    "third_door_B_credited": false,
+    "success": false,
+    "new_false_reports": 0,
+    "new_repeated_reports": 0
+  },
+  "revised": {
+    "executed_actions": 5,
+    "supplementary_review_calls": {
+      "native_cue_select": 2,
+      "native_cue_appearance": 2
+    },
+    "new_native_observations": 1,
+    "new_native_instances": 1,
+    "native_review_requests_by_verdict": {
+      "ACCEPT": 1
+    },
+    "native_decider_actions": {
+      "REPORT_FOUND": 1
+    },
+    "selected_routes": 0,
+    "jepa_actions_executed": 0,
+    "measured_nonzero_observation_moves": 0,
+    "visible_and_within_report_distance": 0,
+    "reports_in_window": 1,
+    "new_correct": 2,
+    "final_correct": 4,
+    "third_door_B_credited": false,
+    "success": true,
+    "new_false_reports": 0,
+    "new_repeated_reports": 0
+  }
+}
