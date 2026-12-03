@@ -1,0 +1,98 @@
+{
+  "protocol": "single white-door checkpoint, 228 prior actions, native finish or 28 additional actions",
+  "initial_credited": 2,
+  "additional_actions": 16,
+  "actions_from_episode_start": 244,
+  "native_finish": true,
+  "official_success": true,
+  "new_credited": 3,
+  "total_credited": 5,
+  "additional_false_reports": 0,
+  "additional_repeats": 0,
+  "reports": [
+    {
+      "action": 243,
+      "credited": [
+        3,
+        4,
+        5
+      ],
+      "in_range": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "credited_target_5": true,
+      "reported_mask_matches_target_5_iou_at_least_half": false,
+      "bound_source_masks": [
+        {
+          "source_action": 229,
+          "mask_id": 2,
+          "task_instance_iou": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "majority_semantic_class": "door",
+          "majority_semantic_fraction": 0.852
+        }
+      ]
+    }
+  ],
+  "target_5_selected": true,
+  "target_5_source_masks_selected": 2,
+  "target_5_selected_masks": [
+    {
+      "action": 232,
+      "mask_id": 17,
+      "iou": 0.8695
+    },
+    {
+      "action": 235,
+      "mask_id": 15,
+      "iou": 0.8278
+    }
+  ],
+  "target_5_sources_linked_to_report": 0,
+  "target_5_appearance_reviews": {
+    "ACCEPT": 2
+  },
+  "target_5_native_verdicts": {},
+  "target_5_new_observations": 0,
+  "target_5_candidate_with_route": 0,
+  "target_5_visible_one_percent_frames": 10,
+  "target_5_largest_image_fraction": 0.1288409423828125,
+  "formally_accepted_provider_calls": null,
+  "JEPA_worker_calls": 1,
+  "JEPA_chosen": 1,
+  "JEPA_actions_executed": 1,
+  "executed_observation_motion": [
+    {
+      "action_number": 237,
+      "command": 2,
+      "B_image_fraction_before": 0.0460052490234375,
+      "B_visible_in_range_before": true,
+      "B_image_fraction_after": 0.1288409423828125,
+      "B_visible_in_range_after": true,
+      "displacement_m": 0.0,
+      "rotation_deg": 30.0
+    }
+  ],
+  "included_in_formal_scores": false,
+  "gateway": {
+    "event_counts": {
+      "success": 82,
+      "outcome_unknown": 1,
+      "allow_ambiguous_replay": 1
+    },
+    "verified_successes": 82,
+    "unknown_charge_attempts": 1,
+    "unrecovered_request_ids": 0,
+    "source": "Exclusive live campaign gateway window, from native run-log creation to quarantine"
+  },
+  "appearance_rule_changes": 0
+}

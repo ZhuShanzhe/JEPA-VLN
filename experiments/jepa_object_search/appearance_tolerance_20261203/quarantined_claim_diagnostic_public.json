@@ -1,0 +1,19 @@
+{
+  "included_in_scores": false,
+  "source_action": 229,
+  "report_action": 243,
+  "mask_id": 2,
+  "rgb_and_numbered_native_overlay_identical": true,
+  "source_rgb_mean_abs_difference": 0.2772,
+  "advisory": "ACCEPT",
+  "target_iou": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "dominant_category": "door",
+  "dominant_fraction": 0.852,
+  "audit_scope": "Engineering diagnostic on the excluded provider-outcome-unknown arm. No official result."
+}

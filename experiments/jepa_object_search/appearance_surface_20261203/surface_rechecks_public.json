@@ -1,0 +1,203 @@
+{
+  "verified_calls": 9,
+  "provider": "apiyi",
+  "model": "gpt-4o-2024-11-20",
+  "source_sha256": "ac5933a92c40d496f938e920d1a7e6f1209683e5eca2bd2a2a026678e174b723",
+  "mapper_sha256": "59a03317ec007707e941d129b157380503e7f32db7f91332eaa6f49a1c5c5d36",
+  "shared_functions": {
+    "build_surface_review": "e5c60e11f9edc10e42f84b07f0b218a609431fa47546c1f1ea55c2b1833f2486",
+    "apply_surface_verdict": "5818a5840c76796ad9e184dae1a5eda0aca434fac9a891e8350aaf496d538e06"
+  },
+  "rows": [
+    {
+      "case": "task_target_door",
+      "source_action": 232,
+      "mask_id": 17,
+      "prior": "ACCEPT",
+      "effective": "ACCEPT",
+      "raw_model_verdict": "ACCEPT",
+      "light_surface_bin": "light_low_chroma",
+      "measured_pixels": 3999,
+      "lab_median": [
+        65.8,
+        3.5,
+        15.0
+      ],
+      "object_type": "match",
+      "category_evidence": "diagnostic",
+      "ownership": "selected",
+      "color_relation": "compatible_shade",
+      "requested_family": "broad_light_neutral",
+      "surface_finish": "near_neutral"
+    },
+    {
+      "case": "task_target_door",
+      "source_action": 235,
+      "mask_id": 15,
+      "prior": "ACCEPT",
+      "effective": "ACCEPT",
+      "raw_model_verdict": "ACCEPT",
+      "light_surface_bin": "light_low_chroma",
+      "measured_pixels": 5602,
+      "lab_median": [
+        66.1,
+        3.3,
+        15.3
+      ],
+      "object_type": "match",
+      "category_evidence": "diagnostic",
+      "ownership": "selected",
+      "color_relation": "compatible_shade",
+      "requested_family": "broad_light_neutral",
+      "surface_finish": "near_neutral"
+    },
+    {
+      "case": "task_target_door",
+      "source_action": 241,
+      "mask_id": 2,
+      "prior": "REJECT",
+      "effective": "REJECT",
+      "raw_model_verdict": "REJECT",
+      "light_surface_bin": "light_low_chroma",
+      "measured_pixels": 55393,
+      "lab_median": [
+        69.0,
+        3.1,
+        11.7
+      ],
+      "object_type": "match",
+      "category_evidence": "diagnostic",
+      "ownership": "selected",
+      "color_relation": "incompatible",
+      "requested_family": "broad_light_neutral",
+      "surface_finish": "definitely_different"
+    },
+    {
+      "case": "task_target_door",
+      "source_action": 247,
+      "mask_id": 2,
+      "prior": "REJECT",
+      "effective": "ACCEPT",
+      "raw_model_verdict": "ACCEPT",
+      "light_surface_bin": "light_low_chroma",
+      "measured_pixels": 56632,
+      "lab_median": [
+        65.2,
+        4.7,
+        19.0
+      ],
+      "object_type": "match",
+      "category_evidence": "diagnostic",
+      "ownership": "selected",
+      "color_relation": "compatible_shade",
+      "requested_family": "broad_light_neutral",
+      "surface_finish": "near_neutral"
+    },
+    {
+      "case": "other_door_instance",
+      "source_action": 229,
+      "mask_id": 2,
+      "prior": "ACCEPT",
+      "effective": "ACCEPT",
+      "raw_model_verdict": "ACCEPT",
+      "light_surface_bin": "light_low_chroma",
+      "measured_pixels": 58960,
+      "lab_median": [
+        71.3,
+        3.2,
+        11.7
+      ],
+      "object_type": "match",
+      "category_evidence": "diagnostic",
+      "ownership": "selected",
+      "color_relation": "compatible_shade",
+      "requested_family": "broad_light_neutral",
+      "surface_finish": "near_neutral"
+    },
+    {
+      "case": "natural_wrong_category_wall",
+      "source_action": 235,
+      "mask_id": 2,
+      "prior": "ACCEPT",
+      "effective": "REJECT",
+      "raw_model_verdict": "REJECT",
+      "light_surface_bin": "light_low_chroma",
+      "measured_pixels": 37840,
+      "lab_median": [
+        69.7,
+        1.8,
+        5.1
+      ],
+      "object_type": "other",
+      "category_evidence": "insufficient",
+      "ownership": "adjacent_only",
+      "color_relation": "incompatible",
+      "requested_family": "broad_light_neutral",
+      "surface_finish": "definitely_different"
+    },
+    {
+      "case": "counterfactual_goal_bright_blue",
+      "source_action": 232,
+      "mask_id": 17,
+      "prior": "REJECT",
+      "effective": "REJECT",
+      "raw_model_verdict": "REJECT",
+      "light_surface_bin": "light_low_chroma",
+      "measured_pixels": 3999,
+      "lab_median": [
+        65.8,
+        3.5,
+        15.0
+      ],
+      "object_type": "match",
+      "category_evidence": "diagnostic",
+      "ownership": "selected",
+      "color_relation": "incompatible",
+      "requested_family": "other",
+      "surface_finish": "definitely_different"
+    },
+    {
+      "case": "additional_task_door3",
+      "source_action": 229,
+      "mask_id": 12,
+      "prior": null,
+      "effective": "REJECT",
+      "raw_model_verdict": "REJECT",
+      "light_surface_bin": "light_low_chroma",
+      "measured_pixels": 6355,
+      "lab_median": [
+        67.8,
+        3.7,
+        18.6
+      ],
+      "object_type": "other",
+      "category_evidence": "insufficient",
+      "ownership": "adjacent_only",
+      "color_relation": "incompatible",
+      "requested_family": "broad_light_neutral",
+      "surface_finish": "definitely_different"
+    },
+    {
+      "case": "additional_natural_wall",
+      "source_action": 244,
+      "mask_id": 23,
+      "prior": null,
+      "effective": "ACCEPT",
+      "raw_model_verdict": "ACCEPT",
+      "light_surface_bin": "light_low_chroma",
+      "measured_pixels": 822,
+      "lab_median": [
+        93.5,
+        -1.3,
+        -4.4
+      ],
+      "object_type": "match",
+      "category_evidence": "diagnostic",
+      "ownership": "selected",
+      "color_relation": "compatible_shade",
+      "requested_family": "broad_light_neutral",
+      "surface_finish": "near_neutral"
+    }
+  ],
+  "scope": "Single draws on exact previously archived native SAM surfaces. Four views of one target, one other task target, two natural wall selections, one other door outside the task targets, and one counterfactual changed-color instruction. Offline semantic labels do not identify the true reflectance of real surfaces. No navigation or official report was produced."
+}

@@ -1,0 +1,36 @@
+{
+  "source_action": 241,
+  "policy_sha256": "ac5933a92c40d496f938e920d1a7e6f1209683e5eca2bd2a2a026678e174b723",
+  "model": "gpt-4o-2024-11-20",
+  "verified_calls": 3,
+  "cases": [
+    {
+      "intervention": "mild_global_warm_cast",
+      "expected": "ACCEPT",
+      "effective": "REJECT",
+      "raw": "REJECT",
+      "object_type": "match",
+      "color_relation": "incompatible",
+      "bin": "light_low_chroma"
+    },
+    {
+      "intervention": "blue_selected_surface",
+      "expected": "REJECT",
+      "effective": "REJECT",
+      "raw": "REJECT",
+      "object_type": "match",
+      "color_relation": "incompatible",
+      "bin": "strong_chroma"
+    },
+    {
+      "intervention": "color_information_removed",
+      "expected": "UNCERTAIN",
+      "effective": "UNCERTAIN",
+      "raw": "UNCERTAIN",
+      "object_type": "uncertain",
+      "color_relation": "uncertain",
+      "bin": "unreliable_exposure_or_support"
+    }
+  ],
+  "draws_per_case": 1
+}

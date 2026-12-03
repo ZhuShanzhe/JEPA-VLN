@@ -1,0 +1,33 @@
+{
+  "color_space": "OpenCV float sRGB to CIELAB D65",
+  "componentwise_pixel_medians": [
+    {
+      "action": 232,
+      "pixels": 3999,
+      "L_median": 65.79,
+      "a_median": 3.48,
+      "b_median": 15.05
+    },
+    {
+      "action": 235,
+      "pixels": 5602,
+      "L_median": 66.13,
+      "a_median": 3.34,
+      "b_median": 15.28
+    },
+    {
+      "action": 241,
+      "pixels": 55393,
+      "L_median": 69.0,
+      "a_median": 3.09,
+      "b_median": 11.72
+    },
+    {
+      "action": 247,
+      "pixels": 56632,
+      "L_median": 65.23,
+      "a_median": 4.72,
+      "b_median": 19.05
+    }
+  ]
+}

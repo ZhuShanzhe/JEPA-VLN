@@ -1,0 +1,718 @@
+{
+  "included_in_scores": false,
+  "source_masks": [
+    {
+      "review_action": 229,
+      "source_action": 229,
+      "kind": "cue",
+      "scorable": true,
+      "alignment": "logged_source_rgb",
+      "rgb_mae": 0.2772,
+      "mask_count": 24,
+      "max_fifth_iou": 0.8587,
+      "selected": [
+        {
+          "mask_id": 2,
+          "match": {
+            "iou": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "dominant": "door",
+            "purity": 0.852
+          },
+          "candidates": [
+            {
+              "status": "resolved_new",
+              "appearance": [
+                {
+                  "action": 232,
+                  "verdict": "ACCEPT",
+                  "raw": "ACCEPT",
+                  "color": "compatible_shade",
+                  "membership": "selected",
+                  "id_binding": true,
+                  "measured_pixels": 58960,
+                  "light_bin": "light_low_chroma",
+                  "previous": "ACCEPT",
+                  "changed_by_color_rule": false
+                }
+              ],
+              "native_commit": [
+                {
+                  "action": 232,
+                  "verdict": "ACCEPT"
+                }
+              ],
+              "new_observation": true,
+              "new_instance": true,
+              "worker_calls": [
+                237
+              ],
+              "route_choices": [
+                237
+              ],
+              "report_actions": [
+                243
+              ]
+            }
+          ]
+        },
+        {
+          "mask_id": 9,
+          "match": {
+            "iou": [
+              0.0,
+              0.0,
+              0.4671,
+              0.0,
+              0.0
+            ],
+            "dominant": "door",
+            "purity": 0.4839
+          },
+          "candidates": [
+            {
+              "status": "reject",
+              "appearance": [],
+              "native_commit": [
+                {
+                  "action": 232,
+                  "verdict": "REJECT"
+                }
+              ],
+              "new_observation": false,
+              "new_instance": false,
+              "worker_calls": [],
+              "route_choices": [],
+              "report_actions": []
+            }
+          ]
+        },
+        {
+          "mask_id": 12,
+          "match": {
+            "iou": [
+              0.0,
+              0.0,
+              0.6412,
+              0.0,
+              0.0
+            ],
+            "dominant": "door",
+            "purity": 0.67
+          },
+          "candidates": [
+            {
+              "status": "reject",
+              "appearance": [],
+              "native_commit": [
+                {
+                  "action": 232,
+                  "verdict": "REJECT"
+                }
+              ],
+              "new_observation": false,
+              "new_instance": false,
+              "worker_calls": [],
+              "route_choices": [],
+              "report_actions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "review_action": 232,
+      "source_action": 232,
+      "kind": "cue",
+      "scorable": true,
+      "alignment": "logged_source_rgb",
+      "rgb_mae": 0.3124,
+      "mask_count": 24,
+      "max_fifth_iou": 0.8695,
+      "selected": [
+        {
+          "mask_id": 4,
+          "match": {
+            "iou": [
+              0.0,
+              0.0,
+              0.001,
+              0.0,
+              0.0
+            ],
+            "dominant": "wall",
+            "purity": 0.4971
+          },
+          "candidates": [
+            {
+              "status": "pending",
+              "appearance": [
+                {
+                  "action": 237,
+                  "verdict": "ACCEPT",
+                  "raw": "ACCEPT",
+                  "color": "compatible_shade",
+                  "membership": "selected",
+                  "id_binding": true,
+                  "measured_pixels": 26460,
+                  "light_bin": "light_low_chroma",
+                  "previous": "ACCEPT",
+                  "changed_by_color_rule": false
+                }
+              ],
+              "native_commit": [],
+              "new_observation": false,
+              "new_instance": false,
+              "worker_calls": [],
+              "route_choices": [],
+              "report_actions": []
+            }
+          ]
+        },
+        {
+          "mask_id": 5,
+          "match": {
+            "iou": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "dominant": "door frame",
+            "purity": 0.9996
+          },
+          "candidates": [
+            {
+              "status": "pending",
+              "appearance": [
+                {
+                  "action": 239,
+                  "verdict": "UNCERTAIN",
+                  "raw": "UNCERTAIN",
+                  "color": "uncertain",
+                  "membership": "uncertain",
+                  "id_binding": true,
+                  "measured_pixels": 22394,
+                  "light_bin": "no_light_neutral_support",
+                  "previous": "UNCERTAIN",
+                  "changed_by_color_rule": false
+                }
+              ],
+              "native_commit": [],
+              "new_observation": false,
+              "new_instance": false,
+              "worker_calls": [],
+              "route_choices": [],
+              "report_actions": []
+            }
+          ]
+        },
+        {
+          "mask_id": 17,
+          "match": {
+            "iou": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.8695
+            ],
+            "dominant": "door",
+            "purity": 0.9967
+          },
+          "candidates": [
+            {
+              "status": "pending",
+              "appearance": [
+                {
+                  "action": 238,
+                  "verdict": "ACCEPT",
+                  "raw": "ACCEPT",
+                  "color": "compatible_shade",
+                  "membership": "selected",
+                  "id_binding": true,
+                  "measured_pixels": 3999,
+                  "light_bin": "light_low_chroma",
+                  "previous": "ACCEPT",
+                  "changed_by_color_rule": false
+                }
+              ],
+              "native_commit": [],
+              "new_observation": false,
+              "new_instance": false,
+              "worker_calls": [],
+              "route_choices": [],
+              "report_actions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "review_action": 235,
+      "source_action": 235,
+      "kind": "cue",
+      "scorable": true,
+      "alignment": "logged_source_rgb",
+      "rgb_mae": 0.3138,
+      "mask_count": 24,
+      "max_fifth_iou": 0.8278,
+      "selected": [
+        {
+          "mask_id": 2,
+          "match": {
+            "iou": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "dominant": "wall",
+            "purity": 0.9942
+          },
+          "candidates": [
+            {
+              "status": "pending",
+              "appearance": [
+                {
+                  "action": 240,
+                  "verdict": "ACCEPT",
+                  "raw": "ACCEPT",
+                  "color": "compatible_shade",
+                  "membership": "selected",
+                  "id_binding": true,
+                  "measured_pixels": 37840,
+                  "light_bin": "light_low_chroma",
+                  "previous": "ACCEPT",
+                  "changed_by_color_rule": false
+                }
+              ],
+              "native_commit": [],
+              "new_observation": false,
+              "new_instance": false,
+              "worker_calls": [],
+              "route_choices": [],
+              "report_actions": []
+            }
+          ]
+        },
+        {
+          "mask_id": 15,
+          "match": {
+            "iou": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.8278
+            ],
+            "dominant": "door",
+            "purity": 1.0
+          },
+          "candidates": [
+            {
+              "status": "pending",
+              "appearance": [
+                {
+                  "action": 241,
+                  "verdict": "ACCEPT",
+                  "raw": "ACCEPT",
+                  "color": "compatible_shade",
+                  "membership": "selected",
+                  "id_binding": true,
+                  "measured_pixels": 5602,
+                  "light_bin": "light_low_chroma",
+                  "previous": "ACCEPT",
+                  "changed_by_color_rule": false
+                }
+              ],
+              "native_commit": [],
+              "new_observation": false,
+              "new_instance": false,
+              "worker_calls": [],
+              "route_choices": [],
+              "report_actions": []
+            }
+          ]
+        },
+        {
+          "mask_id": 20,
+          "match": {
+            "iou": [
+              0.0,
+              0.0,
+              0.5862,
+              0.0,
+              0.0
+            ],
+            "dominant": "door",
+            "purity": 0.6121
+          },
+          "candidates": [
+            {
+              "status": "pending",
+              "appearance": [
+                {
+                  "action": 242,
+                  "verdict": "UNCERTAIN",
+                  "raw": "UNCERTAIN",
+                  "color": "uncertain",
+                  "membership": "selected",
+                  "id_binding": true,
+                  "measured_pixels": 3527,
+                  "light_bin": "light_low_chroma",
+                  "previous": "UNCERTAIN",
+                  "changed_by_color_rule": false
+                }
+              ],
+              "native_commit": [],
+              "new_observation": false,
+              "new_instance": false,
+              "worker_calls": [],
+              "route_choices": [],
+              "report_actions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "review_action": 238,
+      "source_action": 238,
+      "kind": "cue",
+      "scorable": true,
+      "alignment": "logged_source_rgb",
+      "rgb_mae": 0.3089,
+      "mask_count": 24,
+      "max_fifth_iou": 0.944,
+      "selected": [
+        {
+          "mask_id": 2,
+          "match": {
+            "iou": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.001
+            ],
+            "dominant": "floor",
+            "purity": 0.6113
+          },
+          "candidates": [
+            {
+              "status": "pending",
+              "appearance": [
+                {
+                  "action": 243,
+                  "verdict": "UNCERTAIN",
+                  "raw": "ACCEPT",
+                  "color": "compatible_shade",
+                  "membership": "selected",
+                  "id_binding": true,
+                  "measured_pixels": 44676,
+                  "light_bin": "no_light_neutral_support",
+                  "previous": "UNCERTAIN",
+                  "changed_by_color_rule": false
+                }
+              ],
+              "native_commit": [],
+              "new_observation": false,
+              "new_instance": false,
+              "worker_calls": [],
+              "route_choices": [],
+              "report_actions": []
+            }
+          ]
+        },
+        {
+          "mask_id": 15,
+          "match": {
+            "iou": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "dominant": "ceiling",
+            "purity": 0.9992
+          },
+          "candidates": [
+            {
+              "status": "pending",
+              "appearance": [
+                {
+                  "action": 244,
+                  "verdict": "REJECT",
+                  "raw": "REJECT",
+                  "color": "incompatible",
+                  "membership": "selected",
+                  "id_binding": true,
+                  "measured_pixels": 6181,
+                  "light_bin": "no_light_neutral_support",
+                  "previous": "REJECT",
+                  "changed_by_color_rule": false
+                }
+              ],
+              "native_commit": [],
+              "new_observation": false,
+              "new_instance": false,
+              "worker_calls": [],
+              "route_choices": [],
+              "report_actions": []
+            }
+          ]
+        },
+        {
+          "mask_id": 19,
+          "match": {
+            "iou": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.1221
+            ],
+            "dominant": "door",
+            "purity": 1.0
+          },
+          "candidates": [
+            {
+              "status": "pending",
+              "appearance": [],
+              "native_commit": [],
+              "new_observation": false,
+              "new_instance": false,
+              "worker_calls": [],
+              "route_choices": [],
+              "report_actions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "review_action": 241,
+      "source_action": 241,
+      "kind": "cue",
+      "scorable": true,
+      "alignment": "logged_source_rgb",
+      "rgb_mae": 0.2986,
+      "mask_count": 24,
+      "max_fifth_iou": 0.0,
+      "selected": [
+        {
+          "mask_id": 3,
+          "match": {
+            "iou": [
+              0.0,
+              0.9414,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "dominant": "door",
+            "purity": 0.9838
+          },
+          "candidates": [
+            {
+              "status": "pending",
+              "appearance": [],
+              "native_commit": [],
+              "new_observation": false,
+              "new_instance": false,
+              "worker_calls": [],
+              "route_choices": [],
+              "report_actions": []
+            }
+          ]
+        },
+        {
+          "mask_id": 8,
+          "match": {
+            "iou": [
+              0.0,
+              0.3028,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "dominant": "door",
+            "purity": 1.0
+          },
+          "candidates": [
+            {
+              "status": "pending",
+              "appearance": [],
+              "native_commit": [],
+              "new_observation": false,
+              "new_instance": false,
+              "worker_calls": [],
+              "route_choices": [],
+              "report_actions": []
+            }
+          ]
+        },
+        {
+          "mask_id": 10,
+          "match": {
+            "iou": [
+              0.0,
+              0.1805,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "dominant": "door",
+            "purity": 1.0
+          },
+          "candidates": [
+            {
+              "status": "pending",
+              "appearance": [],
+              "native_commit": [],
+              "new_observation": false,
+              "new_instance": false,
+              "worker_calls": [],
+              "route_choices": [],
+              "report_actions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "review_action": 244,
+      "source_action": 244,
+      "kind": "cue",
+      "scorable": true,
+      "alignment": "logged_source_rgb",
+      "rgb_mae": 0.3138,
+      "mask_count": 24,
+      "max_fifth_iou": 0.0,
+      "selected": [
+        {
+          "mask_id": 1,
+          "match": {
+            "iou": [
+              0.0,
+              0.9813,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "dominant": "door",
+            "purity": 0.9813
+          },
+          "candidates": []
+        },
+        {
+          "mask_id": 2,
+          "match": {
+            "iou": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "dominant": "door frame",
+            "purity": 0.446
+          },
+          "candidates": []
+        },
+        {
+          "mask_id": 3,
+          "match": {
+            "iou": [
+              0.0,
+              0.3794,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "dominant": "door",
+            "purity": 1.0
+          },
+          "candidates": []
+        }
+      ]
+    }
+  ],
+  "all_selected": {
+    "selected_mask_occurrences": 18,
+    "distinct_source_actions": 6,
+    "appearance": {
+      "ACCEPT": 5,
+      "UNCERTAIN": 3,
+      "REJECT": 1
+    },
+    "native_commit": {
+      "ACCEPT": 1,
+      "REJECT": 2
+    },
+    "registered_observation": 1,
+    "new_instance": 1,
+    "candidates_with_worker_calls": 1,
+    "candidates_with_selected_route": 1,
+    "candidates_linked_to_report": 1
+  },
+  "outstanding": {
+    "selected_mask_occurrences": 4,
+    "distinct_source_actions": 3,
+    "appearance": {
+      "ACCEPT": 2,
+      "UNCERTAIN": 1
+    },
+    "native_commit": {
+      "REJECT": 1
+    },
+    "registered_observation": 0,
+    "new_instance": 0,
+    "candidates_with_worker_calls": 0,
+    "candidates_with_selected_route": 0,
+    "candidates_linked_to_report": 0
+  },
+  "fifth": {
+    "selected_mask_occurrences": 2,
+    "distinct_source_actions": 2,
+    "appearance": {
+      "ACCEPT": 2
+    },
+    "native_commit": {},
+    "registered_observation": 0,
+    "new_instance": 0,
+    "candidates_with_worker_calls": 0,
+    "candidates_with_selected_route": 0,
+    "candidates_linked_to_report": 0
+  },
+  "actual_reported": [
+    {
+      "source_action": 229,
+      "mask_id": 2,
+      "match": {
+        "iou": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dominant": "door",
+        "purity": 0.852
+      },
+      "action": 243
+    }
+  ],
+  "distinct_reports": 1,
+  "appearance_events_with_original_bytes_verified": 9,
+  "scope": "Isolated single breakpoint with an unknown gateway outcome; offline diagnostic only. Native SAM selections verified by exact numbered overlay and source-aligned simulation labels. Counts of views can repeat a door. A source-bound report and a position-based evaluator credit measure different events."
+}

@@ -1,0 +1,91 @@
+{
+  "verified_calls": 7,
+  "provider": "apiyi",
+  "model": "gpt-4o-2024-11-20",
+  "source_sha256": "ba9793fd63feccf7e9a5ba6c2e5d952c7589c26bb0bd47a9e1e09db81b67dedb",
+  "shared_functions": {
+    "build_appearance_review": "4539475bdedf10e7f712d6c86cafe53b6e7aeea004a1ab13865679e3401c16ec",
+    "apply_appearance_verdict": "865c41012a82bce33a9d0160198cd12263b0b66f8ffb7fa3451a19af05ea56fe"
+  },
+  "rows": [
+    {
+      "case": "task_target_door",
+      "source_action": 232,
+      "mask_id": 17,
+      "prior": "ACCEPT",
+      "effective": "ACCEPT",
+      "raw_model_verdict": "ACCEPT",
+      "object_type": "match",
+      "color_relation": "compatible_shade",
+      "other_attributes": "none"
+    },
+    {
+      "case": "task_target_door",
+      "source_action": 235,
+      "mask_id": 15,
+      "prior": "ACCEPT",
+      "effective": "ACCEPT",
+      "raw_model_verdict": "ACCEPT",
+      "object_type": "match",
+      "color_relation": "compatible_shade",
+      "other_attributes": "none"
+    },
+    {
+      "case": "task_target_door",
+      "source_action": 241,
+      "mask_id": 2,
+      "prior": "REJECT",
+      "effective": "REJECT",
+      "raw_model_verdict": "REJECT",
+      "object_type": "match",
+      "color_relation": "incompatible",
+      "other_attributes": "none"
+    },
+    {
+      "case": "task_target_door",
+      "source_action": 247,
+      "mask_id": 2,
+      "prior": "REJECT",
+      "effective": "REJECT",
+      "raw_model_verdict": "REJECT",
+      "object_type": "match",
+      "color_relation": "incompatible",
+      "other_attributes": "none"
+    },
+    {
+      "case": "other_door_instance",
+      "source_action": 229,
+      "mask_id": 2,
+      "prior": "ACCEPT",
+      "effective": "ACCEPT",
+      "raw_model_verdict": "ACCEPT",
+      "object_type": "match",
+      "color_relation": "compatible_shade",
+      "other_attributes": "none"
+    },
+    {
+      "case": "natural_wrong_category_wall",
+      "source_action": 235,
+      "mask_id": 2,
+      "prior": null,
+      "effective": "ACCEPT",
+      "raw_model_verdict": "ACCEPT",
+      "object_type": "match",
+      "color_relation": "match",
+      "other_attributes": "none"
+    },
+    {
+      "case": "counterfactual_goal_bright_blue",
+      "source_action": 232,
+      "mask_id": 17,
+      "prior": null,
+      "effective": "REJECT",
+      "raw_model_verdict": "REJECT",
+      "object_type": "match",
+      "color_relation": "incompatible",
+      "other_attributes": "none"
+    }
+  ],
+  "controls": "The second comparison source matches a real wall. The previously falsely registered door is a different instance and its unmarked color is not a negative label. The bright-blue instruction is counterfactual on a fixed real target image; no recolored image was used.",
+  "selection": "Four previously verified masks for one target door, the previously reported non-target door, the earliest audited wall mask with >=99% semantic wall purity (same source as the second positive), and the first positive mask with a counterfactual instruction. One draw per case."
+}

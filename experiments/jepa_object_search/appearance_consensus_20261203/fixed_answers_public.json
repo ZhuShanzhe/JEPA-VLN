@@ -1,0 +1,113 @@
+{
+  "source_sha256": "c61236dc25dc167e1e204b0bd7117ad8f2d452f2dcd7170e2ed4736a83590afe",
+  "function_sha256": {
+    "consensus_profile": "7b1a10396d10564396f9de227b89662e70200c99ee87ee47d36b4c4d06d3b123",
+    "apply_consensus_verdict": "09ec965f7cbc0a43479870c1fb45f615e035e22576846a2d125388cf6249da45"
+  },
+  "paid_requests_in_replay": 0,
+  "archived_real_requests": 9,
+  "archived_synthetic_controls": 3,
+  "unchanged_prompts": 12,
+  "unchanged_images": 36,
+  "unchanged_responses": 12,
+  "navigation_interface_checks": 23,
+  "rows": [
+    {
+      "case": "task_target_door",
+      "source_action": 232,
+      "mask_id": 17,
+      "previous": "ACCEPT",
+      "updated": "ACCEPT",
+      "overridden": false
+    },
+    {
+      "case": "task_target_door",
+      "source_action": 235,
+      "mask_id": 15,
+      "previous": "ACCEPT",
+      "updated": "ACCEPT",
+      "overridden": false
+    },
+    {
+      "case": "task_target_door",
+      "source_action": 241,
+      "mask_id": 2,
+      "previous": "REJECT",
+      "updated": "ACCEPT",
+      "overridden": true
+    },
+    {
+      "case": "task_target_door",
+      "source_action": 247,
+      "mask_id": 2,
+      "previous": "ACCEPT",
+      "updated": "ACCEPT",
+      "overridden": false
+    },
+    {
+      "case": "other_door_instance",
+      "source_action": 229,
+      "mask_id": 2,
+      "previous": "ACCEPT",
+      "updated": "ACCEPT",
+      "overridden": false
+    },
+    {
+      "case": "natural_wrong_category_wall",
+      "source_action": 235,
+      "mask_id": 2,
+      "previous": "REJECT",
+      "updated": "REJECT",
+      "overridden": false
+    },
+    {
+      "case": "counterfactual_goal_bright_blue",
+      "source_action": 232,
+      "mask_id": 17,
+      "previous": "REJECT",
+      "updated": "REJECT",
+      "overridden": false
+    },
+    {
+      "case": "additional_task_door3",
+      "source_action": 229,
+      "mask_id": 12,
+      "previous": "REJECT",
+      "updated": "REJECT",
+      "overridden": false
+    },
+    {
+      "case": "additional_natural_wall",
+      "source_action": 244,
+      "mask_id": 23,
+      "previous": "ACCEPT",
+      "updated": "ACCEPT",
+      "overridden": false
+    },
+    {
+      "case": "mild_global_warm_cast",
+      "source_action": 241,
+      "mask_id": 2,
+      "previous": "REJECT",
+      "updated": "REJECT",
+      "overridden": false
+    },
+    {
+      "case": "blue_selected_surface",
+      "source_action": 241,
+      "mask_id": 2,
+      "previous": "REJECT",
+      "updated": "REJECT",
+      "overridden": false
+    },
+    {
+      "case": "color_information_removed",
+      "source_action": 241,
+      "mask_id": 2,
+      "previous": "UNCERTAIN",
+      "updated": "UNCERTAIN",
+      "overridden": false
+    }
+  ],
+  "scope": "Deterministic rescoring of prior logged model responses. Four views show the same target door. Additional real controls include two wall selections, an out-of-set door and one color-instruction change. The three lighting interventions are synthetic. These known examples can diagnose the rule; they do not estimate accuracy on unseen scenes."
+}
