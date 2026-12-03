@@ -1,0 +1,9 @@
+{
+  "interface_checks_passed": 16,
+  "camera_regression_assertions_passed": 9,
+  "checkpoint_prefix_actions": 228,
+  "last_completed_action": 242,
+  "natural_commit_holds_in_one_physical_step": 15,
+  "included_in_navigation_scores": false,
+  "reason": "Native three-field tool replies did not include the extended structured review. A repeated request loop was stopped at a completed reply boundary."
+}

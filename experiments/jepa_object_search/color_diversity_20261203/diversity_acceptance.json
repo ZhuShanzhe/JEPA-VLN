@@ -1,0 +1,55 @@
+{
+  "images": 8143,
+  "splits": {
+    "calibration": {
+      "images": 1438,
+      "positive": 720,
+      "negative": 718,
+      "materials": 60,
+      "houses": 3,
+      "families": {
+        "white": 288,
+        "off_white": 432,
+        "gray": 286,
+        "beige": 288,
+        "chromatic": 144
+      }
+    },
+    "train": {
+      "images": 4793,
+      "positive": 2397,
+      "negative": 2396,
+      "materials": 200,
+      "houses": 10,
+      "families": {
+        "white": 957,
+        "off_white": 1440,
+        "gray": 956,
+        "beige": 960,
+        "chromatic": 480
+      }
+    },
+    "test": {
+      "images": 1912,
+      "positive": 959,
+      "negative": 953,
+      "materials": 80,
+      "houses": 4,
+      "families": {
+        "white": 384,
+        "off_white": 575,
+        "gray": 377,
+        "beige": 384,
+        "chromatic": 192
+      }
+    }
+  },
+  "overlap_with_first_campaign": false,
+  "overlap_within_campaign": false,
+  "target_day_to_lamp_median_absolute_difference": 34.14058740268931,
+  "room_day_to_lamp_median_absolute_difference": 9.464922707669398,
+  "quality_filtered": 17,
+  "planned_exposures": 8160,
+  "acceptance_rules": "Minimum 350 visible pixels; raw target entirely black or saturated on >85% excluded; at most 60% image coverage.",
+  "manifest_sha256": "447ca2339bcf81272ceedc846285e22ffad46f3ee59e1038321597fda3716bc2"
+}

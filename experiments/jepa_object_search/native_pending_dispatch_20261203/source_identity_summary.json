@@ -1,0 +1,194 @@
+{
+  "claims": [
+    {
+      "action": 250,
+      "instance": 3,
+      "observation_count": 4,
+      "unresolved_observations": [],
+      "clean_target5_with_complete_view": false,
+      "bound_sources": [
+        {
+          "observation_id": 8,
+          "source_action": 229,
+          "mask_id": 9,
+          "target_iou": [
+            0.0,
+            0.0,
+            0.4671,
+            0.0,
+            0.0
+          ],
+          "target_pixel_fractions": [
+            0.0,
+            0.0,
+            0.48393,
+            0.0,
+            0.0
+          ],
+          "semantic_class": "door",
+          "semantic_class_fraction": 0.4839
+        },
+        {
+          "observation_id": 9,
+          "source_action": 235,
+          "mask_id": 15,
+          "target_iou": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.8278
+          ],
+          "target_pixel_fractions": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "semantic_class": "door",
+          "semantic_class_fraction": 1.0
+        },
+        {
+          "observation_id": 10,
+          "source_action": 238,
+          "mask_id": 11,
+          "target_iou": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.2884
+          ],
+          "target_pixel_fractions": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "semantic_class": "door",
+          "semantic_class_fraction": 1.0
+        },
+        {
+          "observation_id": 11,
+          "source_action": 244,
+          "mask_id": 1,
+          "target_iou": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "target_pixel_fractions": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "semantic_class": "wall",
+          "semantic_class_fraction": 0.9903
+        }
+      ]
+    }
+  ],
+  "nodes_with_target5_anchor": [
+    {
+      "instance": 3,
+      "observation_count": 4,
+      "unresolved_observations": [],
+      "clean_target5_with_complete_view": false,
+      "bound_sources": [
+        {
+          "observation_id": 8,
+          "source_action": 229,
+          "mask_id": 9,
+          "target_iou": [
+            0.0,
+            0.0,
+            0.4671,
+            0.0,
+            0.0
+          ],
+          "target_pixel_fractions": [
+            0.0,
+            0.0,
+            0.48393,
+            0.0,
+            0.0
+          ],
+          "semantic_class": "door",
+          "semantic_class_fraction": 0.4839
+        },
+        {
+          "observation_id": 9,
+          "source_action": 235,
+          "mask_id": 15,
+          "target_iou": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.8278
+          ],
+          "target_pixel_fractions": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "semantic_class": "door",
+          "semantic_class_fraction": 1.0
+        },
+        {
+          "observation_id": 10,
+          "source_action": 238,
+          "mask_id": 11,
+          "target_iou": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.2884
+          ],
+          "target_pixel_fractions": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "semantic_class": "door",
+          "semantic_class_fraction": 1.0
+        },
+        {
+          "observation_id": 11,
+          "source_action": 244,
+          "mask_id": 1,
+          "target_iou": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "target_pixel_fractions": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "semantic_class": "wall",
+          "semantic_class_fraction": 0.9903
+        }
+      ]
+    }
+  ],
+  "any_clean_target5_node": false,
+  "any_clean_target5_claim": false,
+  "diagnostic_rule": "At least one source with target IoU >=0.5, each stated source >=90% target pixels, and every observation identified."
+}

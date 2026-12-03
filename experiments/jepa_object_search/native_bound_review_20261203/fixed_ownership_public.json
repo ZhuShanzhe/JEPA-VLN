@@ -1,0 +1,56 @@
+{
+  "cases": [
+    {
+      "source_action": 232,
+      "mask_id": 17,
+      "previous": "REJECT",
+      "gpt_verdict": "ACCEPT",
+      "gpt_object_type": "match",
+      "ownership": "selected",
+      "color": "compatible",
+      "native_effective": "ACCEPT",
+      "basis": "diagnostic_pixel_on_native_selection",
+      "used_learned_head": false,
+      "learned_result": null,
+      "points_inside": 2,
+      "valid_points": 3,
+      "posthoc_point_categories": [
+        "door",
+        "door",
+        "door"
+      ],
+      "semantic_dominant": "door",
+      "dominant_purity": 0.9967,
+      "target_iou": 0.8695
+    },
+    {
+      "source_action": 244,
+      "mask_id": 1,
+      "previous": "ACCEPT",
+      "gpt_verdict": "ACCEPT",
+      "gpt_object_type": "match",
+      "ownership": "selected",
+      "color": "compatible",
+      "native_effective": "ACCEPT",
+      "basis": "diagnostic_pixel_on_native_selection",
+      "used_learned_head": false,
+      "learned_result": null,
+      "points_inside": 3,
+      "valid_points": 3,
+      "posthoc_point_categories": [
+        "wall",
+        "wall",
+        "wall"
+      ],
+      "semantic_dominant": "wall",
+      "dominant_purity": 0.9903,
+      "target_iou": 0.0
+    }
+  ],
+  "provider": "apiyi",
+  "model": "gpt-4o-2024-11-20",
+  "verified_requests": 2,
+  "policy_sha256": "becb0de1c9ddee2e04893602a06cfb0dc1f4f4822994e2db5a04d164e8a037f9",
+  "weight_sha256": "8c93fc3dcf4afb82b54bd92bbf8ac1d0889ed38fd45808782c24782d2e2c8fa3",
+  "scope": "Two preselected archived source regions. Single model draws. Offline semantic labels used only for scoring. This test produced no navigation, registration or official report."
+}

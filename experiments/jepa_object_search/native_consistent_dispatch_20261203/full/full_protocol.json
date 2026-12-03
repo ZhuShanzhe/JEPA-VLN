@@ -1,0 +1,43 @@
+{
+  "case": 32,
+  "episode_sha256": "d869d6d600e937e8220fa4e8770a08618663ce87a4ee8fdde83ee1769b75af93",
+  "goal_type": "description",
+  "target_mode": "many",
+  "required_targets": 3,
+  "effective_action_budget": 300,
+  "native_early_finish": true,
+  "empty_memory_at_start": true,
+  "start_action_number": 1,
+  "provider": "apiyi",
+  "model": "gpt-4o-2024-11-20",
+  "native_baseline": {
+    "steps": 125,
+    "budget": 300,
+    "required": 3,
+    "unique_credited": 2,
+    "reports": 3,
+    "false_positives": 1,
+    "repetitions": 0,
+    "success": false,
+    "mode": "many"
+  },
+  "arguments": {
+    "max_steps": 500,
+    "threshold": 0.25,
+    "instruction_policy": "first",
+    "seed": 0,
+    "action_protocol": "goat",
+    "max_steps_per_target": 500,
+    "episode_timeout_seconds": null,
+    "pool_match_threshold": 2.0
+  },
+  "evaluator_sha256": "079ea2e7d02d6aa839f7bdee99d08a85581a4d2c7b169443c88e77537a3832a8",
+  "environment_config_sha256": "a2ae12f1bc8ffcaa4bc97a83f34f73bb398e35569cebc7b1d6cfc7d49e31716e",
+  "dataset_sha256": {
+    "episodes": "6d37e821763e7fa340b646fd410598965f4df31fceda5699d377d5544e255f41",
+    "queries": "682894cb6f00207158922c72a8bdfb2355d1786a1cada5e0df4ea51ef8c6caa9",
+    "goals": "0d05c6f72966a61f932940619582cee74af97b608bbe7e51d73735770e97605b"
+  },
+  "initial_rgb_sha256": "e35f9b6a47c0abf5454953aa94f3f98027c09f7754d5ae4305b0ff531c484757",
+  "initial_position_matches_episode": true
+}

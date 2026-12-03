@@ -1,0 +1,31 @@
+{
+  "material_manifest_sha256": [
+    "0e033bffd93a7fa41e240bbb05cd2752f4b3900daf2a6eb67be5803fc33a08ea",
+    "447ca2339bcf81272ceedc846285e22ffad46f3ee59e1038321597fda3716bc2"
+  ],
+  "weight_sha256": [
+    "8c93fc3dcf4afb82b54bd92bbf8ac1d0889ed38fd45808782c24782d2e2c8fa3",
+    "e150c4d7f7421195b88e38581868870a232c1c9b20f3323336f23ce27fce3d98"
+  ],
+  "thresholds": [
+    0.145,
+    0.87
+  ],
+  "paired_unaugmented_test_frames": 1912,
+  "frozen_production_replays": 18,
+  "fixed_full_inputs": 12,
+  "archived_ownership_reviews": 2,
+  "new_paid_requests": 0,
+  "additional_navigation_episodes": 0,
+  "changed_closed_loop_appearance_decisions": 0,
+  "color_head_invocations": 1,
+  "historical_door_color_trigger": {
+    "source_action": 241,
+    "region": 2,
+    "older_head_score": 0.116506,
+    "updated_head_score": 0.138766,
+    "newer_threshold_reject": 0.145,
+    "effective": "REJECT"
+  },
+  "scope": "Two frozen color heads evaluated on identical new held-out images and archived requests. Detector, upper model replies and report protocol were held fixed during replay. Distinct official reports or episode completion are not established by these evaluations."
+}

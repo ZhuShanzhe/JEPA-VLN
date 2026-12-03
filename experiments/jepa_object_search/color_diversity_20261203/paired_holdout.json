@@ -1,0 +1,22 @@
+{
+  "first": {
+    "n": 1912,
+    "positive": 959,
+    "negative": 953,
+    "true_accept": 184,
+    "false_accept": 0,
+    "true_reject": 682,
+    "false_reject": 502,
+    "abstain": 544
+  },
+  "second": {
+    "n": 1912,
+    "positive": 959,
+    "negative": 953,
+    "true_accept": 579,
+    "false_accept": 15,
+    "true_reject": 547,
+    "false_reject": 17,
+    "abstain": 754
+  }
+}

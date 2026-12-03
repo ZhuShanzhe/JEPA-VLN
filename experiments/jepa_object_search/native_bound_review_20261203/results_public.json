@@ -1,0 +1,48 @@
+{
+  "dataset_manifest_sha256": "0e033bffd93a7fa41e240bbb05cd2752f4b3900daf2a6eb67be5803fc33a08ea",
+  "weight_sha256": "8c93fc3dcf4afb82b54bd92bbf8ac1d0889ed38fd45808782c24782d2e2c8fa3",
+  "source_sha256": {
+    "bound_review_agent.py": "becb0de1c9ddee2e04893602a06cfb0dc1f4f4822994e2db5a04d164e8a037f9",
+    "learned_color_head.py": "817dffae162d36c668d63caedbb8ea11ff3cc7e90320aaa2ce2a9390b2ca0497",
+    "collect_hssd_color.py": "65c608b10292678a2e77a83378290d10a4854da10feee4a78d4fdc93a15ee01f",
+    "accept_hssd_color.py": "998a24d3212dfb092fab082521723d1e28043ea44760742ff38a61ce08ac46f1",
+    "train_color_head.py": "90f9e072406b561ab21f4526920009c21a34711b26ca17462af9c96ddae85847",
+    "check_bound.py": "b0a781227c46ab6fa374a8bccb5d528b2934bdf30e72dc0447961bc2bad9e4f1",
+    "check_trained_binding.py": "40c6b11b3f82106110ad8b8eaf134ce9d8e2fd2dbcf32444b592e89726de9639",
+    "bound_run.py": "5a29e3b5fe48034a31fafc716389d31b78b3960d8ee7f4aaa0608538b0afb4c8",
+    "live_freeze.py": "fcf90fb556d16d85e836a95720dee16a0d65defd563783bc8580a80beeab8031",
+    "live_launch.py": "bafc7520443ad87984669f09a52f13bed33925d7cf85165b00e65e91cf330bf8",
+    "live_official.py": "de4a9ccb098bc903ec26b7a463e9b24c0e16524827ac89db57c5ae5b363ba759",
+    "run.sh": "6f8d8d731e7207d454df2d247baedd1dad49f56d6806a24bc812b11689226617",
+    "score.sh": "1777ec15fb5752c5d659b2b0a403bb4a97c616b3ee20776d041bbb4ad7e8e2f5",
+    "full/whole_scene.py": "0cdbd683f16895d7a2c720d5c773e1e1b1dc17c491da84b6a30534926b44db79",
+    "full/launch.py": "8d519ecb8c67abaf6b02ad907363e2c9e415e449f2e96aa7f280bb763ee10d1d",
+    "full/run.sh": "b29e05f83f5256b6c15a8c8c78bdaaa0e601cdff3ab916e997646380793ea4b1",
+    "full/audit_run.py": "08776adc7480b2e920d01deeb1980e7e425b132454c7d3c60c517ca12c7513f3"
+  },
+  "thresholds": [
+    0.16,
+    0.915
+  ],
+  "heldout": {
+    "n": 768,
+    "positive": 384,
+    "negative": 384,
+    "true_accept": 290,
+    "false_accept": 5,
+    "true_reject": 347,
+    "false_reject": 7,
+    "abstain": 119,
+    "houses": 4,
+    "materials": 64
+  },
+  "frozen_production_replays": 18,
+  "actual_color_invocations": 1,
+  "paid_fixed_visual_classifications": 2,
+  "paid_new_navigation_episodes": 0,
+  "fixed_sample_outcomes": {
+    "door": "ACCEPT",
+    "wall": "ACCEPT"
+  },
+  "earlier_runner_publication": "The from-start entry verifies the historical episode using the publicly pinned SHA-256."
+}

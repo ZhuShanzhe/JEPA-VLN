@@ -1,0 +1,56 @@
+{
+  "images": 3456,
+  "splits": {
+    "train": {
+      "images": 1920,
+      "positive": 960,
+      "negative": 960,
+      "houses": 10,
+      "materials": 160,
+      "families": {
+        "white": 480,
+        "off_white": 480,
+        "beige": 360,
+        "gray": 360,
+        "chromatic": 240
+      }
+    },
+    "calibration": {
+      "images": 768,
+      "positive": 384,
+      "negative": 384,
+      "houses": 4,
+      "materials": 64,
+      "families": {
+        "white": 192,
+        "off_white": 192,
+        "beige": 144,
+        "gray": 144,
+        "chromatic": 96
+      }
+    },
+    "test": {
+      "images": 768,
+      "positive": 384,
+      "negative": 384,
+      "houses": 4,
+      "materials": 64,
+      "families": {
+        "white": 192,
+        "off_white": 192,
+        "beige": 144,
+        "gray": 144,
+        "chromatic": 96
+      }
+    }
+  },
+  "material_formula_overlap": 0,
+  "house_overlap": 0,
+  "material_id_overlap": 0,
+  "target_median_lighting_mae": 26.204,
+  "background_median_lighting_mae": 5.648,
+  "poses_per_material": 2,
+  "light_setups": 6,
+  "source": "Habitat-Sim renderings of counterbalanced rigid objects in HSSD official training houses",
+  "manifest_sha256": "0e033bffd93a7fa41e240bbb05cd2752f4b3900daf2a6eb67be5803fc33a08ea"
+}

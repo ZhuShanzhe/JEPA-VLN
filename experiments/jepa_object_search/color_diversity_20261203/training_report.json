@@ -1,0 +1,212 @@
+{
+  "manifests": [
+    "0e033bffd93a7fa41e240bbb05cd2752f4b3900daf2a6eb67be5803fc33a08ea",
+    "447ca2339bcf81272ceedc846285e22ffad46f3ee59e1038321597fda3716bc2"
+  ],
+  "thresholds": [
+    0.145,
+    0.87
+  ],
+  "splits": {
+    "train": {
+      "n": 6713,
+      "positive": 3357,
+      "negative": 3356,
+      "true_accept": 2302,
+      "false_accept": 65,
+      "true_reject": 2153,
+      "false_reject": 40,
+      "abstain": 2153,
+      "houses": 20,
+      "family": {
+        "beige": {
+          "n": 1320,
+          "positive": 0,
+          "negative": 1320,
+          "true_accept": 0,
+          "false_accept": 30,
+          "true_reject": 977,
+          "false_reject": 0,
+          "abstain": 313
+        },
+        "chromatic": {
+          "n": 720,
+          "positive": 0,
+          "negative": 720,
+          "true_accept": 0,
+          "false_accept": 0,
+          "true_reject": 670,
+          "false_reject": 0,
+          "abstain": 50
+        },
+        "gray": {
+          "n": 1316,
+          "positive": 0,
+          "negative": 1316,
+          "true_accept": 0,
+          "false_accept": 35,
+          "true_reject": 506,
+          "false_reject": 0,
+          "abstain": 775
+        },
+        "off_white": {
+          "n": 1920,
+          "positive": 1920,
+          "negative": 0,
+          "true_accept": 1298,
+          "false_accept": 0,
+          "true_reject": 0,
+          "false_reject": 27,
+          "abstain": 595
+        },
+        "white": {
+          "n": 1437,
+          "positive": 1437,
+          "negative": 0,
+          "true_accept": 1004,
+          "false_accept": 0,
+          "true_reject": 0,
+          "false_reject": 13,
+          "abstain": 420
+        }
+      }
+    },
+    "calibration": {
+      "n": 1438,
+      "positive": 720,
+      "negative": 718,
+      "true_accept": 493,
+      "false_accept": 14,
+      "true_reject": 468,
+      "false_reject": 12,
+      "abstain": 451,
+      "houses": 3,
+      "family": {
+        "beige": {
+          "n": 288,
+          "positive": 0,
+          "negative": 288,
+          "true_accept": 0,
+          "false_accept": 7,
+          "true_reject": 233,
+          "false_reject": 0,
+          "abstain": 48
+        },
+        "chromatic": {
+          "n": 144,
+          "positive": 0,
+          "negative": 144,
+          "true_accept": 0,
+          "false_accept": 0,
+          "true_reject": 131,
+          "false_reject": 0,
+          "abstain": 13
+        },
+        "gray": {
+          "n": 286,
+          "positive": 0,
+          "negative": 286,
+          "true_accept": 0,
+          "false_accept": 7,
+          "true_reject": 104,
+          "false_reject": 0,
+          "abstain": 175
+        },
+        "off_white": {
+          "n": 432,
+          "positive": 432,
+          "negative": 0,
+          "true_accept": 296,
+          "false_accept": 0,
+          "true_reject": 0,
+          "false_reject": 7,
+          "abstain": 129
+        },
+        "white": {
+          "n": 288,
+          "positive": 288,
+          "negative": 0,
+          "true_accept": 197,
+          "false_accept": 0,
+          "true_reject": 0,
+          "false_reject": 5,
+          "abstain": 86
+        }
+      }
+    },
+    "test": {
+      "n": 1912,
+      "positive": 959,
+      "negative": 953,
+      "true_accept": 579,
+      "false_accept": 15,
+      "true_reject": 547,
+      "false_reject": 17,
+      "abstain": 754,
+      "houses": 4,
+      "family": {
+        "beige": {
+          "n": 384,
+          "positive": 0,
+          "negative": 384,
+          "true_accept": 0,
+          "false_accept": 6,
+          "true_reject": 294,
+          "false_reject": 0,
+          "abstain": 84
+        },
+        "chromatic": {
+          "n": 192,
+          "positive": 0,
+          "negative": 192,
+          "true_accept": 0,
+          "false_accept": 0,
+          "true_reject": 129,
+          "false_reject": 0,
+          "abstain": 63
+        },
+        "gray": {
+          "n": 377,
+          "positive": 0,
+          "negative": 377,
+          "true_accept": 0,
+          "false_accept": 9,
+          "true_reject": 124,
+          "false_reject": 0,
+          "abstain": 244
+        },
+        "off_white": {
+          "n": 575,
+          "positive": 575,
+          "negative": 0,
+          "true_accept": 342,
+          "false_accept": 0,
+          "true_reject": 0,
+          "false_reject": 15,
+          "abstain": 218
+        },
+        "white": {
+          "n": 384,
+          "positive": 384,
+          "negative": 0,
+          "true_accept": 237,
+          "false_accept": 0,
+          "true_reject": 0,
+          "false_reject": 2,
+          "abstain": 145
+        }
+      }
+    }
+  },
+  "augmented_test_including_originals": {
+    "n": 3824,
+    "positive": 1918,
+    "negative": 1906,
+    "true_accept": 1058,
+    "false_accept": 28,
+    "true_reject": 1053,
+    "false_reject": 38,
+    "abstain": 1647
+  },
+  "weight_sha256": "e150c4d7f7421195b88e38581868870a232c1c9b20f3323336f23ce27fce3d98"
+}
