@@ -1,0 +1,25 @@
+{
+  "arm": "cue_queue",
+  "scope": "One accepted 28-action breakpoint continuation.",
+  "source_eligibility": {
+    "measurement": "Reconstruction from end-of-step proposal state, native source frame and box, and the frozen source age limit. These are source eligibility counts, not worker submissions or verified safe routes.",
+    "eligible_distinct_native_candidates": 19,
+    "steps_with_at_least_one_eligible_candidate": 19,
+    "eligible_steps_in_explore_mode": 19,
+    "distinct_candidates_judged_uncertain_by_supplemental_review": 2,
+    "those_uncertain_candidates_eligible_before_expiry": 2,
+    "steps_with_active_native_navigation_target": 0
+  },
+  "route_execution": {
+    "restored_exploration_frontier_follower": false,
+    "follower_availability_inferred_from": "Checkpoint recovery, native frontier activation events, and the frozen code paths that set or clear the exploration follower. No per-step pointer snapshot was recorded.",
+    "first_native_frontier_activation_action_within_window_one_based": 26,
+    "eligible_end_of_step_snapshots_preceded_first_frontier_activation": true,
+    "eligibility_at_dispatch": "By the first frontier activation the two uncertain sources had expired and the later reviewed selections had been rejected. Earlier qualifying sources were seen before the exploration hook had a frontier follower.",
+    "worker_invocations_observed": 0,
+    "route_choices_logged": 0,
+    "route_fallbacks_logged": 0,
+    "jepa_actions_applied": 0
+  },
+  "interpretation": "An eligible candidate alone did not start route inference in this arm. Exploration also required an existing native frontier follower outside recovery. The snapshots establish neither same-instant worker delivery nor any result for JEPA route quality, depth availability or path feasibility."
+}

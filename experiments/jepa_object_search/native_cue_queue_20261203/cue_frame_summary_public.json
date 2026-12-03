@@ -1,0 +1,43 @@
+{
+  "review_stage_counts": {
+    "native": {
+      "review_events": 1,
+      "numbered_image_sent": 1,
+      "numbered_overlay_exact": 1,
+      "fifth_visible_at_least_1pct": 0,
+      "offered_fifth_iou_ge_0_5": 0,
+      "selected_fifth_iou_ge_0_5": 0,
+      "selected_outstanding_iou_ge_0_5": 0,
+      "selected_previously_credited_iou_ge_0_5": 0,
+      "selected_mask_occurrences": 2,
+      "selected_masks_in_native_candidate_ledger": 0,
+      "selected_masks_with_new_native_observation": 0
+    },
+    "cue": {
+      "review_events": 10,
+      "numbered_image_sent": 10,
+      "numbered_overlay_exact": 10,
+      "fifth_visible_at_least_1pct": 8,
+      "offered_fifth_iou_ge_0_5": 8,
+      "selected_fifth_iou_ge_0_5": 4,
+      "selected_outstanding_iou_ge_0_5": 8,
+      "selected_previously_credited_iou_ge_0_5": 0,
+      "selected_mask_occurrences": 22,
+      "selected_masks_in_native_candidate_ledger": 22,
+      "selected_masks_with_new_native_observation": 0
+    }
+  },
+  "source_frames_captured": 10,
+  "reviewed_frames_with_replay_alignment": 11,
+  "verified_review_evidence_pairs": 21,
+  "selected_mask_occurrences_linked_to_reported_new_node": 0,
+  "former_selection_actions": [
+    254,
+    255
+  ],
+  "former_selected_fifth_iou": [
+    0.0,
+    0.0
+  ],
+  "scoring": "One accepted trajectory, observed mask IoU >= 0.5 for diagnostic correspondence. A marker or selected mask is not a credited report."
+}

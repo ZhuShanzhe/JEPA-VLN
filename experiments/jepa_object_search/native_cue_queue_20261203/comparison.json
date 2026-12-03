@@ -1,0 +1,51 @@
+{
+  "same_restored_start": true,
+  "official_replay": true,
+  "cut": 228,
+  "action_budget": 28,
+  "initial_correct": 2,
+  "required": 3,
+  "route_control": {
+    "actions": 28,
+    "visible_and_within_range": 17,
+    "target_peak_image_fraction": 0.406531982421875,
+    "frames_at_least_one_percent": 22,
+    "observations_added": 0,
+    "instances_added": 0,
+    "route_choices": 0,
+    "route_moves_executed": 0,
+    "reports": 0,
+    "correct_new": 0,
+    "final_correct": 2,
+    "false_reports": 0,
+    "duplicate_reports": 0,
+    "success": false
+  },
+  "cue_queue": {
+    "actions": 28,
+    "visible_and_within_range": 17,
+    "target_peak_image_fraction": 0.406531982421875,
+    "frames_at_least_one_percent": 22,
+    "observations_added": 0,
+    "instances_added": 0,
+    "route_choices": 0,
+    "route_moves_executed": 0,
+    "reports": 0,
+    "correct_new": 0,
+    "final_correct": 2,
+    "false_reports": 0,
+    "duplicate_reports": 0,
+    "success": false
+  },
+  "target_B_new_official_credit": false,
+  "cue_event_counts": {
+    "cue_captured": 10,
+    "cue_review": 10,
+    "cue_selection": 10,
+    "cue_pick": 15,
+    "cue_hold": 18,
+    "cue_evidence": 21,
+    "cue_navigation_eligibility": 41
+  },
+  "observation_route_fallbacks": {}
+}

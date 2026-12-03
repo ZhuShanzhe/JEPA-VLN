@@ -1,0 +1,14 @@
+{
+  "reviewed_frames": 10,
+  "distinct_frame_mask_selections": 22,
+  "ever_queued": 19,
+  "queued_then_registered_same_frame": 19,
+  "queued_without_candidate_at_window_end": 0,
+  "distinct_frame_masks_in_native_proposals": 22,
+  "delayed_registration_min_actions": 2,
+  "delayed_registration_max_actions": 5,
+  "evidence_verdicts_same_source": {
+    "REJECT": 19,
+    "UNCERTAIN": 2
+  }
+}

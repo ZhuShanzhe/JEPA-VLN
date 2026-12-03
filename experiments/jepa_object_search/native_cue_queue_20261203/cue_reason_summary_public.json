@@ -1,0 +1,244 @@
+{
+  "high_iou_proposals": [
+    {
+      "source_action": 229,
+      "evidence_action": 234,
+      "mask_id": 12,
+      "dominant_semantic": "door",
+      "closest_target_iou": 0.6412,
+      "verdict": "REJECT",
+      "reason_mentions_three": false,
+      "reason_mentions_red": true,
+      "reason_mentions_beige": false,
+      "matched_ordinal": 3,
+      "original_median_rgb": [
+        186,
+        164,
+        127
+      ],
+      "original_red_dominant_fraction": 0.3921,
+      "panel_median_rgb": [
+        222,
+        92,
+        73
+      ],
+      "panel_red_dominant_fraction": 0.9701
+    },
+    {
+      "source_action": 232,
+      "evidence_action": 238,
+      "mask_id": 17,
+      "dominant_semantic": "door",
+      "closest_target_iou": 0.8695,
+      "verdict": "REJECT",
+      "reason_mentions_three": false,
+      "reason_mentions_red": true,
+      "reason_mentions_beige": false,
+      "matched_ordinal": 5,
+      "original_median_rgb": [
+        178,
+        162,
+        143
+      ],
+      "original_red_dominant_fraction": 0.3622,
+      "panel_median_rgb": [
+        218,
+        88,
+        74
+      ],
+      "panel_red_dominant_fraction": 0.9507
+    },
+    {
+      "source_action": 235,
+      "evidence_action": 241,
+      "mask_id": 15,
+      "dominant_semantic": "door",
+      "closest_target_iou": 0.8278,
+      "verdict": "REJECT",
+      "reason_mentions_three": false,
+      "reason_mentions_red": true,
+      "reason_mentions_beige": false,
+      "matched_ordinal": 5,
+      "original_median_rgb": [
+        178,
+        162,
+        142
+      ],
+      "original_red_dominant_fraction": 0.3711,
+      "panel_median_rgb": [
+        218,
+        88,
+        74
+      ],
+      "panel_red_dominant_fraction": 0.9651
+    },
+    {
+      "source_action": 235,
+      "evidence_action": 242,
+      "mask_id": 20,
+      "dominant_semantic": "door",
+      "closest_target_iou": 0.5862,
+      "verdict": "REJECT",
+      "reason_mentions_three": false,
+      "reason_mentions_red": false,
+      "reason_mentions_beige": false,
+      "matched_ordinal": 3,
+      "original_median_rgb": [
+        183,
+        160,
+        119
+      ],
+      "original_red_dominant_fraction": 0.4545,
+      "panel_median_rgb": [
+        219,
+        90,
+        68
+      ],
+      "panel_red_dominant_fraction": 0.937
+    },
+    {
+      "source_action": 241,
+      "evidence_action": 247,
+      "mask_id": 2,
+      "dominant_semantic": "door",
+      "closest_target_iou": 0.9362,
+      "verdict": "REJECT",
+      "reason_mentions_three": false,
+      "reason_mentions_red": true,
+      "reason_mentions_beige": false,
+      "matched_ordinal": 5,
+      "original_median_rgb": [
+        181,
+        167,
+        149
+      ],
+      "original_red_dominant_fraction": 0.2912,
+      "panel_median_rgb": [
+        221,
+        92,
+        83
+      ],
+      "panel_red_dominant_fraction": 0.9964
+    },
+    {
+      "source_action": 247,
+      "evidence_action": 252,
+      "mask_id": 1,
+      "dominant_semantic": "door",
+      "closest_target_iou": 0.7655,
+      "verdict": "REJECT",
+      "reason_mentions_three": false,
+      "reason_mentions_red": true,
+      "reason_mentions_beige": false,
+      "matched_ordinal": 4,
+      "original_median_rgb": [
+        201,
+        186,
+        178
+      ],
+      "original_red_dominant_fraction": 0.258,
+      "panel_median_rgb": [
+        230,
+        101,
+        96
+      ],
+      "panel_red_dominant_fraction": 0.9982
+    },
+    {
+      "source_action": 247,
+      "evidence_action": 253,
+      "mask_id": 2,
+      "dominant_semantic": "door",
+      "closest_target_iou": 0.9052,
+      "verdict": "REJECT",
+      "reason_mentions_three": false,
+      "reason_mentions_red": true,
+      "reason_mentions_beige": true,
+      "matched_ordinal": 5,
+      "original_median_rgb": [
+        179,
+        156,
+        127
+      ],
+      "original_red_dominant_fraction": 0.4436,
+      "panel_median_rgb": [
+        221,
+        87,
+        75
+      ],
+      "panel_red_dominant_fraction": 0.9969
+    },
+    {
+      "source_action": 247,
+      "evidence_action": 254,
+      "mask_id": 3,
+      "dominant_semantic": "door",
+      "closest_target_iou": 0.7058,
+      "verdict": "REJECT",
+      "reason_mentions_three": false,
+      "reason_mentions_red": false,
+      "reason_mentions_beige": false,
+      "matched_ordinal": 4,
+      "original_median_rgb": [
+        203,
+        191,
+        185
+      ],
+      "original_red_dominant_fraction": 0.0003,
+      "panel_median_rgb": [
+        230,
+        104,
+        100
+      ],
+      "panel_red_dominant_fraction": 0.9966
+    }
+  ],
+  "quota_mentions": [
+    {
+      "source_action": 232,
+      "evidence_action": 239,
+      "mask_id": 5,
+      "dominant_semantic": "door frame",
+      "closest_target_iou": 0.0,
+      "verdict": "UNCERTAIN",
+      "reason_mentions_three": true,
+      "reason_mentions_red": false,
+      "reason_mentions_beige": false
+    },
+    {
+      "source_action": 238,
+      "evidence_action": 244,
+      "mask_id": 2,
+      "dominant_semantic": "wall",
+      "closest_target_iou": 0.0,
+      "verdict": "REJECT",
+      "reason_mentions_three": true,
+      "reason_mentions_red": false,
+      "reason_mentions_beige": false
+    },
+    {
+      "source_action": 241,
+      "evidence_action": 246,
+      "mask_id": 1,
+      "dominant_semantic": "wall",
+      "closest_target_iou": 0.0,
+      "verdict": "REJECT",
+      "reason_mentions_three": true,
+      "reason_mentions_red": false,
+      "reason_mentions_beige": true
+    },
+    {
+      "source_action": 241,
+      "evidence_action": 248,
+      "mask_id": 6,
+      "dominant_semantic": "floor",
+      "closest_target_iou": 0.0021,
+      "verdict": "REJECT",
+      "reason_mentions_three": true,
+      "reason_mentions_red": false,
+      "reason_mentions_beige": true
+    }
+  ],
+  "overlay_rendering": "Original MOST-Nav candidate evidence panel blends native RGB at 45% with RGB [255,32,32] at 55% inside the mask. Color medians compare the same eroded mask on transmitted unmarked RGB and the panel's global view.",
+  "interpretation": "The reasons and the actual panel colors are measurable. A counterfactual color judgement by the model on an unmarked panel was not tested."
+}
