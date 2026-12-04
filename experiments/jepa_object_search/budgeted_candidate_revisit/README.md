@@ -23,3 +23,5 @@
 
 
 [原帧留存、主动补图与同一断点复测](aligned_revisit.md)
+
+[观察位可见性与原导航目标恢复](view_choice_and_goal_resume.md)
