@@ -27,3 +27,5 @@
 [观察位可见性与原导航目标恢复](view_choice_and_goal_resume.md)
 
 [连续视角实例复核](continuous_instance_revisit.md)
+
+[跟踪位置提示与原生选区](tracked_location_prompt.md)
