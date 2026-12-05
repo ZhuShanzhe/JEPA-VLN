@@ -29,3 +29,5 @@
 [连续视角实例复核](continuous_instance_revisit.md)
 
 [跟踪位置提示与原生选区](tracked_location_prompt.md)
+
+[短暂入镜候选的可达回访](persistent_view_revisit.md)
