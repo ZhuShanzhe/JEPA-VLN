@@ -1,0 +1,457 @@
+{
+  "date": "2026-12-13",
+  "set": "single development episode, not a benchmark average",
+  "scope": {
+    "goal_count": 3,
+    "episode_action_limit": 300,
+    "threshold_m": 0.25,
+    "protocol": "goat",
+    "baseline_model": "gpt-4o-2024-11-20",
+    "development_model": "gpt-6.2-sol"
+  },
+  "original": {
+    "verified": true,
+    "actions": 300,
+    "reportable_targets": 1,
+    "correct": 0,
+    "false_positives": 2,
+    "repeat_count": 0,
+    "success": false,
+    "report_steps": [
+      217,
+      256
+    ],
+    "report_ne_m": [
+      1.9201,
+      1.9395
+    ]
+  },
+  "development": [
+    {
+      "name": "approach_and_floor",
+      "inherited": 106,
+      "official_success": false,
+      "actions": 300,
+      "physics_verified_steps": 300,
+      "correct": 1,
+      "false_positives": 1,
+      "repeat_count": 0,
+      "correct_steps": [
+        108
+      ],
+      "third_seen_frames": 0,
+      "third_closest_m": 10.2305
+    },
+    {
+      "name": "plus_live_handoff",
+      "inherited": 174,
+      "official_success": false,
+      "actions": 254,
+      "physics_verified_steps": 254,
+      "correct": 2,
+      "false_positives": 1,
+      "repeat_count": 0,
+      "correct_steps": [
+        108,
+        193
+      ],
+      "third_seen_frames": 0,
+      "third_closest_m": 2.6329
+    },
+    {
+      "name": "plus_report_archive",
+      "inherited": 223,
+      "official_success": false,
+      "actions": 300,
+      "physics_verified_steps": 300,
+      "correct": 2,
+      "false_positives": 0,
+      "repeat_count": 0,
+      "correct_steps": [
+        108,
+        193
+      ],
+      "third_seen_frames": 0,
+      "third_closest_m": 1.2352
+    }
+  ],
+  "partial": {
+    "name": "area_scoped_sight",
+    "inherited": 223,
+    "recorded_actions": 271,
+    "persisted_post_action_feedback": 270,
+    "intended_remainder_executed": 12,
+    "status": "user_paused",
+    "official_score": null
+  },
+  "local_approach": {
+    "order": [
+      "before_changes",
+      "approach_parent",
+      "conservative"
+    ],
+    "development": {
+      "houses": 4,
+      "starts": 136,
+      "objects": 105,
+      "classes": 33,
+      "eligible": [
+        81,
+        108,
+        111
+      ],
+      "moves": [
+        608,
+        932,
+        961
+      ],
+      "reached": [
+        83,
+        111,
+        114
+      ],
+      "outcomes": {
+        "ready_in_range": 111,
+        "not_admitted": 3,
+        "review_outside": 7,
+        "needs_outer_obstacle_guard": 2,
+        "replan_after_no_progress": 9,
+        "blocked_translation": 4
+      },
+      "bands": [
+        {
+          "starts": 103,
+          "eligible": [
+            81,
+            83,
+            85
+          ]
+        },
+        {
+          "starts": 33,
+          "eligible": [
+            0,
+            25,
+            26
+          ]
+        }
+      ],
+      "vs_old": {
+        "wins": 30,
+        "losses": 0,
+        "improved_houses": 4,
+        "tied_houses": 0,
+        "worse_houses": 0
+      },
+      "vs_parent": {
+        "wins": 3,
+        "losses": 0,
+        "improved_houses": 2,
+        "tied_houses": 2,
+        "worse_houses": 0
+      }
+    },
+    "fifth_house": {
+      "groups": 32,
+      "instances": 27,
+      "previous": 26,
+      "current": 26,
+      "costs": 4,
+      "gains": 0,
+      "losses": 0,
+      "reasons": {
+        "ready_in_range": 26,
+        "local_alignment_lost": 1,
+        "not_admitted": 2,
+        "review_outside": 1,
+        "replan_after_no_progress": 2
+      }
+    },
+    "transfer": {
+      "houses": 31,
+      "starts": 293,
+      "objects": 250,
+      "classes": 72,
+      "eligible": [
+        200,
+        234,
+        236
+      ],
+      "moves": [
+        1430,
+        1872,
+        1897
+      ],
+      "reached": [
+        208,
+        247,
+        249
+      ],
+      "outcomes": {
+        "local_alignment_lost": 5,
+        "ready_in_range": 236,
+        "replan_after_no_progress": 15,
+        "blocked_translation": 5,
+        "not_admitted": 14,
+        "review_outside": 16,
+        "needs_outer_obstacle_guard": 2
+      },
+      "bands": [
+        {
+          "starts": 239,
+          "eligible": [
+            200,
+            205,
+            207
+          ]
+        },
+        {
+          "starts": 54,
+          "eligible": [
+            0,
+            29,
+            29
+          ]
+        }
+      ],
+      "vs_old": {
+        "wins": 37,
+        "losses": 1,
+        "improved_houses": 22,
+        "tied_houses": 8,
+        "worse_houses": 1,
+        "mean_house_pp": 12.33,
+        "ci95_house_pp": [
+          8.665,
+          15.923
+        ]
+      },
+      "vs_parent": {
+        "wins": 2,
+        "losses": 0,
+        "improved_houses": 2,
+        "tied_houses": 29,
+        "worse_houses": 0,
+        "mean_house_pp": 0.645,
+        "ci95_house_pp": [
+          0,
+          1.613
+        ]
+      }
+    },
+    "last_frame_checked": {
+      "houses": 31,
+      "starts": 293,
+      "objects": 250,
+      "classes": 72,
+      "eligible": [
+        201,
+        236,
+        238
+      ],
+      "moves": [
+        1430,
+        1872,
+        1897
+      ],
+      "reached": [
+        208,
+        247,
+        249
+      ],
+      "outcomes": {
+        "local_alignment_lost": 5,
+        "ready_in_range": 238,
+        "replan_after_no_progress": 15,
+        "not_admitted": 14,
+        "review_outside": 16,
+        "blocked_translation": 3,
+        "needs_outer_obstacle_guard": 2
+      },
+      "bands": [
+        {
+          "starts": 239,
+          "eligible": [
+            201,
+            207,
+            209
+          ]
+        },
+        {
+          "starts": 54,
+          "eligible": [
+            0,
+            29,
+            29
+          ]
+        }
+      ],
+      "vs_old": {
+        "wins": 37,
+        "losses": 0,
+        "improved_houses": 22,
+        "tied_houses": 9,
+        "worse_houses": 0,
+        "mean_house_pp": 12.652,
+        "ci95_house_pp": [
+          9.22,
+          16.12
+        ]
+      },
+      "vs_parent": {
+        "wins": 2,
+        "losses": 0,
+        "improved_houses": 2,
+        "tied_houses": 29,
+        "worse_houses": 0,
+        "mean_house_pp": 0.645,
+        "ci95_house_pp": [
+          0,
+          1.613
+        ]
+      }
+    }
+  },
+  "cost_and_failures": {
+    "all": {
+      "commands": [
+        1430,
+        1872,
+        1897
+      ],
+      "common_n": 201,
+      "common_cost": [
+        1186,
+        1194,
+        1211
+      ],
+      "gains": 37,
+      "gain_classes": 16,
+      "gain_targets": 36,
+      "n_increase": 22
+    },
+    "near": {
+      "commands": [
+        1430,
+        1444,
+        1465
+      ],
+      "common_n": 201,
+      "common_cost": [
+        1186,
+        1194,
+        1211
+      ],
+      "gains": 8,
+      "gain_classes": 6,
+      "gain_targets": 8,
+      "n_increase": 22
+    },
+    "handoff": {
+      "commands": [
+        0,
+        428,
+        432
+      ],
+      "common_n": 0,
+      "common_cost": [
+        0,
+        0,
+        0
+      ],
+      "gains": 29,
+      "gain_classes": 14,
+      "gain_targets": 29,
+      "n_increase": 0
+    },
+    "failure_near": {
+      "local_alignment_lost": 5,
+      "replan_after_no_progress": 7,
+      "review_outside": 13,
+      "blocked_translation": 3,
+      "needs_outer_obstacle_guard": 2
+    },
+    "failure_handoff": {
+      "not_admitted": 14,
+      "replan_after_no_progress": 8,
+      "review_outside": 3
+    }
+  },
+  "prior_tasks": {
+    "protocol": "fixed prior actions and recorded proposals, offline only",
+    "cases": [
+      "lamp",
+      "clock",
+      "mirror",
+      "door"
+    ],
+    "actions": [
+      269,
+      113,
+      161,
+      300
+    ],
+    "proposals": [
+      33,
+      6,
+      20,
+      168
+    ],
+    "after_first_report": [
+      29,
+      5,
+      17,
+      134
+    ],
+    "sufficient_depth": [
+      22,
+      4,
+      17,
+      132
+    ],
+    "candidate_pairs": [
+      56,
+      4,
+      32,
+      132
+    ],
+    "would_archive": [
+      3,
+      3,
+      12,
+      24
+    ],
+    "overlap_uncredited_targets": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "later_report_observations": [
+      5,
+      1,
+      2,
+      0
+    ],
+    "blocked_later_report_observations": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "selected_route_screen": {
+      "visual_routes": 5,
+      "handoff_possible": 0,
+      "local_takeovers": 2,
+      "reverse_block_eligible": 0,
+      "excludes": "legacy door"
+    },
+    "limitations": "Mirror E strict replay stopped before action 79. Door uses an earlier agent. These checks cannot establish end-to-end non-inferiority."
+  },
+  "candidate": {
+    "snapshot": "9ed5b00bd79a708cdad79bbe8b7db0aa1adbc9cab58d10e9086859bb169ad795",
+    "checked_files": 161,
+    "tests_passed": 61,
+    "from_start_certified": false
+  }
+}
