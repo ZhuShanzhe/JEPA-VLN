@@ -209,3 +209,5 @@ HSSD 的代理目标是新增可见性。开发集 48 个起点中只有 2 个�
 [目标导航中的相近颜色复核](appearance_consensus_20261203/README.md)
 
 [不同照明下的颜色复判与导航回归](color_diversity_20261203/README.md)
+
+[同层探索分支与寻镜回归](level_branch_navigation_20261212/README.md)

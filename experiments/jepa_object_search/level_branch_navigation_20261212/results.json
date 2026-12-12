@@ -1,0 +1,80 @@
+{
+  "task": "MOST-Bench HM3D multi-instance search, development",
+  "model": "gpt-6.2-sol",
+  "action_budget": 300,
+  "official_report_distance_m": 0.25,
+  "checkpoint_after_actions": 114,
+  "prefix_actions_verified": 114,
+  "prefix_model_inputs_verified": 104,
+  "mirror_previous": {
+    "success": false,
+    "steps_taken": 274,
+    "required_target_count": 3,
+    "true_positive_count": 2,
+    "false_positive_count": 1,
+    "repeat_report_count": 0
+  },
+  "mirror_candidate": {
+    "success": true,
+    "steps_taken": 171,
+    "required_target_count": 3,
+    "true_positive_count": 3,
+    "false_positive_count": 0,
+    "repeat_report_count": 0
+  },
+  "previously_unseen_objects": {
+    "original_visible_frames": [
+      0,
+      0
+    ],
+    "candidate_visible_frames": [
+      27,
+      26
+    ],
+    "independently_selected_new_reports": 1,
+    "objects_in_range_of_last_report": 2
+  },
+  "geometry_only_test": {
+    "actions": 19,
+    "reached": true
+  },
+  "late_stop_check": {
+    "recoverable_actions_including_finish": 27,
+    "max_planar_travel_m": 6.75,
+    "planar_distance_lower_bound_m": 7.705
+  },
+  "scope": "One development checkpoint and two archived trajectory regressions; paired actions and camera evidence.",
+  "original_trajectories": {
+    "door": {
+      "actions": 300,
+      "correct": 3,
+      "fp": 0,
+      "duplicate": 0,
+      "verified_report_events": 1,
+      "same_floor_guard_paths": 0,
+      "success": true,
+      "changed_exploration_paths": 0
+    },
+    "lamp": {
+      "actions": 269,
+      "correct": 5,
+      "fp": 1,
+      "duplicate": 0,
+      "verified_report_events": 5,
+      "same_floor_guard_paths": 27,
+      "success": true,
+      "changed_exploration_paths": 0
+    }
+  },
+  "first_candidate_potential_floor_warnings_on_lamp": 27,
+  "candidate_action_and_feedback_identical_after_refining_gate": true,
+  "runtime_sha256": {
+    "level_branches.py": "a200f1658eee5f098b63bb86d005cde4d17a85d81cb298e2711c8f8084aefeb2",
+    "exit_memory.py": "492f300fe45a8137eaf26c6528ce70149d0aa43167db3d368da1a787e924e868",
+    "metric_passage.py": "7e77a3893a76fc39fe2ae54b6a59e1ebddf16e76646fffb3efa4a0231c3e3d25",
+    "area_evidence.py": "ed1391fe51908463dd6a7afb93a18b1a055fbc96a5fd98528a53b8b122429a41",
+    "panel_evidence.py": "d1f1123eb2a7845ef35ffb3b4bac076ed691be13f4fefc2b0800b0e1529f628c",
+    "category_evidence.py": "b57230676bd4c1bbfde5bba6000cca2466249ff811e869e690d43d91b93bde86",
+    "unit_context.py": "31becbf15f9d352b67bbf35725c92c892115c5874b46887345c658e2ff5b7d02"
+  }
+}
