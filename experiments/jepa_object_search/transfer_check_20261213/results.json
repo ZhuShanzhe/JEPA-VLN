@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-13",
+  "scope": "one deliberately selected many-target development transfer, fresh start",
+  "category": "chair",
+  "total_eligible": 13,
+  "protocol": {
+    "actions": "goat",
+    "threshold_metres_to_report_viewpoint": 0.25,
+    "max_actions": 300,
+    "original_model": "gpt-4o-2024-11-20",
+    "current_model": "gpt-6.2-sol",
+    "start_state": "no map or instance memory",
+    "camera_shape": [
+      1280,
+      1280
+    ],
+    "presence_rule": "at least 0.1% native semantic pixels in at least two pre-action frames; diagnostic only"
+  },
+  "policy_sha256": "f32d100e3c5cb1300682895e0d867e6aa5cd7c9ee3e26730545f5021ece34a22",
+  "parent_policy_sha256": "d4c3c02bf80a9782cfcadcebb092b7ad741b9195870a9b2a8a9b499dd684caf5",
+  "original": {
+    "success": false,
+    "required": 4,
+    "budget": 300,
+    "actions": 233,
+    "finish": true,
+    "in_range": 2,
+    "found": 2,
+    "credited": 2,
+    "false_positives": 3,
+    "repeats": 3,
+    "reports": 4,
+    "reports_with_gain": 1,
+    "empty_reports": 0,
+    "within_quota_hits": 2,
+    "excess_hits": 3,
+    "forward": 106,
+    "yaw": 122,
+    "pitch": 0,
+    "travel_m": 9.91,
+    "forward_under_10cm": 66,
+    "visible_instances_min_two_frames": 2
+  },
+  "current": {
+    "success": true,
+    "required": 4,
+    "budget": 300,
+    "actions": 123,
+    "finish": true,
+    "in_range": 9,
+    "found": 9,
+    "credited": 4,
+    "false_positives": 0,
+    "repeats": 0,
+    "reports": 4,
+    "reports_with_gain": 3,
+    "empty_reports": 0,
+    "within_quota_hits": 7,
+    "excess_hits": 0,
+    "forward": 62,
+    "yaw": 52,
+    "pitch": 4,
+    "travel_m": 15.5,
+    "forward_under_10cm": 0,
+    "visible_instances_min_two_frames": 12
+  },
+  "analysis": {
+    "numbering": "one-based action numbers",
+    "first_credited_action_original": 64,
+    "first_credited_action_current": 36,
+    "first_completion_action": 116,
+    "distinct_tracked_at_report": 3,
+    "other_instances_credited_by_proximity": 6,
+    "unpenalized_repeat_of_same_tracked_target": 1,
+    "credited_in_both": 2,
+    "credited_outside_initial_nearby_set": 7,
+    "source_target_test": "The point in each reported source region and the largest chair pixel count in that region agree. This is an offline association check, not an official score.",
+    "unreached_by_min_report_distance_m": [
+      0.385,
+      2.619,
+      2.995,
+      5.437
+    ]
+  },
+  "identity_diagnosis": {
+    "newly_registered_instance_in_second_comparison": false,
+    "shared_later_observation_matches_both": true,
+    "both_have_mutual_depth_mask_support": true,
+    "unchanged_camera_and_rgb_on_first_two_reports": true,
+    "isolated_queue_probe": {
+      "synthetic_geometry_and_injected_pair_labels": true,
+      "saved_neighbors_claims": 2,
+      "refreshed_neighbors_without_pair_evidence": "unresolved",
+      "refreshed_with_same_label_claims": 1,
+      "refreshed_with_distinct_label_claims": 2,
+      "production_policy_changed": false
+    }
+  },
+  "checks": {
+    "baseline_steps_reproduced": 233,
+    "baseline_reports_reproduced": 4,
+    "steps_reproduced": 123,
+    "reports_reproduced": 4,
+    "model_outputs_verified": true,
+    "origin_scene_separate_from_development_five": true,
+    "sequence_started_at_zero": true,
+    "official_terminal": true,
+    "baseline_report_events_matched": true,
+    "current_report_events_matched": true
+  }
+}
