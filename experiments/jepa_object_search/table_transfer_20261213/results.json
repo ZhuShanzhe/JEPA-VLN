@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-13",
+  "scope": "one fresh, non-random many-category transfer episode",
+  "selection": "First frozen ordinal among previously unused houses and categories with a verified full-budget baseline and zero true positives. No new-policy performance data was used to select the episode.",
+  "task": "three distinct tables",
+  "pool": 4,
+  "action_numbering": "one-based",
+  "budget": 300,
+  "threshold_m_to_eligible_viewpoint": 0.25,
+  "action_protocol": "goat",
+  "sensor_resolution": [
+    1280,
+    1280
+  ],
+  "run_sha256": "a808e92c1ba851bd8f506b8214196c6bacfc11937b7543412676607e157a4e15",
+  "module_sha256": "d518bfac4d7e8d0acb4b44a7f459bbb7677fbe1f4603b62337f92665166368ad",
+  "previous": {
+    "model": "gpt-4o-2024-11-20",
+    "success": false,
+    "required": 3,
+    "budget": 300,
+    "actions": 300,
+    "finish": false,
+    "in_range": 0,
+    "found": 0,
+    "credited": 0,
+    "false_positives": 2,
+    "repeats": 0,
+    "reports": 2,
+    "reports_with_gain": 0,
+    "empty_reports": 2,
+    "within_quota_hits": 0,
+    "excess_hits": 0,
+    "forward": 127,
+    "yaw": 171,
+    "pitch": 0,
+    "travel_m": 22.53,
+    "forward_under_10cm": 29,
+    "visible_instances_min_two_frames": 1
+  },
+  "updated": {
+    "model": "gpt-6.2-sol",
+    "success": true,
+    "required": 3,
+    "budget": 300,
+    "actions": 78,
+    "finish": true,
+    "in_range": 3,
+    "found": 3,
+    "credited": 3,
+    "false_positives": 1,
+    "repeats": 1,
+    "reports": 3,
+    "reports_with_gain": 2,
+    "empty_reports": 0,
+    "within_quota_hits": 2,
+    "excess_hits": 1,
+    "forward": 23,
+    "yaw": 49,
+    "pitch": 2,
+    "travel_m": 5.75,
+    "forward_under_10cm": 0,
+    "visible_instances_min_two_frames": 4,
+    "first_quota_action": 77
+  },
+  "report_overlap": [
+    {
+      "action": 19,
+      "new_targets": 2,
+      "allowed": 0,
+      "over_quota": 0,
+      "main_candidate_in_range": true,
+      "candidate_bbox_iou": 0.915,
+      "diagnostic_pixel_agrees": true
+    },
+    {
+      "action": 49,
+      "new_targets": 0,
+      "allowed": 2,
+      "over_quota": 0,
+      "main_candidate_in_range": true,
+      "candidate_bbox_iou": 0.818,
+      "diagnostic_pixel_agrees": false
+    },
+    {
+      "action": 77,
+      "new_targets": 1,
+      "allowed": 0,
+      "over_quota": 1,
+      "main_candidate_in_range": true,
+      "candidate_bbox_iou": 0.952,
+      "diagnostic_pixel_agrees": false
+    }
+  ],
+  "diagnostic": {
+    "distinct_largest_box_matches": 3,
+    "matched_source_pixel_and_dominant_target": 1,
+    "unverified_by_strict_pixel_rule": 2,
+    "guard_events": {}
+  },
+  "verified": {
+    "baseline_positions": 300,
+    "baseline_reports_checked": 2,
+    "matched_rgb_pose": 78,
+    "checked_reports": 3,
+    "empty_start": true,
+    "official_natural_end": true,
+    "confirmed_bundle": true,
+    "model_responses_verified": true,
+    "receipts": {
+      "upper": {
+        "requests": 265,
+        "accepted": 254,
+        "truncated": 11,
+        "new_accepted": 254,
+        "intermediate_errors": 2,
+        "new_truncated": 11
+      },
+      "caption": {
+        "requests": 33,
+        "accepted": 33,
+        "truncated": 0,
+        "new_accepted": 33
+      }
+    },
+    "parsed_decisions_and_reviews": 253,
+    "rejected_malformed_decisions": 1,
+    "receipt_note": "Accepted counts refer to transport receipts. The malformed strategy response is included in transport but not parsed outputs."
+  }
+}
