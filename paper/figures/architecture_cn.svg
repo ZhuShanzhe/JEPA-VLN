@@ -1,0 +1,473 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="958" viewBox="0 0 1120 958" stroke-linejoin="round" stroke-linecap="round"><title>MOST-Nav and the JEPA-based search system</title>
+<rect x="0" y="0" width="1120" height="958" rx="0"  fill="#FFFFFF" stroke="none" stroke-width="1.5" />
+<text x="6" y="30" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-weight="700" font-size="27.00" fill="#132F55" text-anchor="start">(a)  MOST-Nav 原版</text>
+<polyline points="298.00,21.00 1114.00,21.00"  fill="none" stroke="#ADBAC9" stroke-width="1.7" />
+<rect x="5" y="51" width="284" height="121" rx="16"  fill="#F0F5FE" stroke="#265BB8" stroke-width="2.1" />
+<text x="147.0" y="83" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-weight="700" font-size="23.60" fill="#265BB8" text-anchor="middle">GPT-4o 决策</text>
+<rect x="17" y="99" width="260" height="28" rx="7"  fill="#FFFFFF" stroke="#265BB8" stroke-width="1.45" stroke-dasharray="5 4"/>
+<text x="147.0" y="119.46000000000001" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-weight="400" font-size="19.00" fill="#265BB8" text-anchor="middle">检索关键帧</text>
+<rect x="17" y="134" width="260" height="28" rx="7"  fill="#FFFFFF" stroke="#265BB8" stroke-width="1.45" stroke-dasharray="5 4"/>
+<text x="147.0" y="154.46" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-weight="400" font-size="19.00" fill="#265BB8" text-anchor="middle">选择目标或探索前沿</text>
+<rect x="5" y="193" width="284" height="121" rx="16"  fill="#FFF8E9" stroke="#A46004" stroke-width="2.1" />
+<text x="147.0" y="225" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-weight="700" font-size="23.60" fill="#A46004" text-anchor="middle">视觉与记忆交互</text>
+<rect x="17" y="240" width="260" height="28" rx="7"  fill="#FFFFFF" stroke="#A46004" stroke-width="1.45" stroke-dasharray="5 4"/>
+<text x="147.0" y="260.46" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-weight="400" font-size="19.00" fill="#A46004" text-anchor="middle">SAM 选区与三维投影</text>
+<rect x="17" y="275" width="260" height="28" rx="7"  fill="#FFFFFF" stroke="#A46004" stroke-width="1.45" stroke-dasharray="5 4"/>
+<text x="147.0" y="295.46" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-weight="400" font-size="19.00" fill="#A46004" text-anchor="middle">比较已登记实例</text>
+<polyline points="135.00,173.00 135.00,186.10"  fill="none" stroke="#265BB8" stroke-width="2.3" />
+<polygon points="135.00,191.00 139.20,184.00 130.80,184.00"  fill="#265BB8" stroke="none" stroke-width="1" />
+<polyline points="159.00,192.00 159.00,178.90"  fill="none" stroke="#A46004" stroke-width="2.3" />
+<polygon points="159.00,174.00 154.80,181.00 163.20,181.00"  fill="#A46004" stroke="none" stroke-width="1" />
+<rect x="327" y="51" width="466" height="263" rx="16"  fill="#F8F9FB" stroke="#44566B" stroke-width="2.1" />
+<text x="560.0" y="83" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-weight="700" font-size="23.60" fill="#44566B" text-anchor="middle">VGGT-SLAM 三维记忆</text>
+<g transform="translate(355 101) scale(1)"><title>Illustrative spatial memory and camera path</title>
+<polygon points="427.68,70.28 370.41,162.74 370.41,165.74 427.68,73.28"  fill="#8A9BA7" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="-2.27,113.46 370.41,162.74 370.41,165.74 -2.27,116.46"  fill="#AABBC4" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="55.00,21.00 427.68,70.28 370.41,162.74 -2.27,113.46"  fill="#DCE2E7" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="56.59,22.56 424.43,71.20 368.82,160.98 0.98,112.34"  fill="#EBE1CF" stroke="none" stroke-width="1" />
+<polyline points="51.61,30.60 417.03,78.92"  fill="none" stroke="#D9CBB5" stroke-width="0.73" />
+<polyline points="46.63,38.64 412.05,86.96"  fill="none" stroke="#D9CBB5" stroke-width="0.73" />
+<polyline points="41.65,46.68 407.07,95.00"  fill="none" stroke="#D9CBB5" stroke-width="0.73" />
+<polyline points="36.67,54.72 402.09,103.04"  fill="none" stroke="#D9CBB5" stroke-width="0.73" />
+<polyline points="31.69,62.76 397.11,111.08"  fill="none" stroke="#D9CBB5" stroke-width="0.73" />
+<polyline points="26.71,70.80 392.13,119.12"  fill="none" stroke="#D9CBB5" stroke-width="0.73" />
+<polyline points="21.73,78.84 387.15,127.16"  fill="none" stroke="#D9CBB5" stroke-width="0.73" />
+<polyline points="16.75,86.88 382.17,135.20"  fill="none" stroke="#D9CBB5" stroke-width="0.73" />
+<polyline points="11.77,94.92 377.19,143.24"  fill="none" stroke="#D9CBB5" stroke-width="0.73" />
+<polyline points="6.79,102.96 372.21,151.28"  fill="none" stroke="#D9CBB5" stroke-width="0.73" />
+<polygon points="427.68,51.28 425.69,54.50 425.69,76.50 427.68,73.28"  fill="#B8C8D3" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="53.01,5.22 425.69,54.50 425.69,76.50 53.01,27.22"  fill="#DCE5EA" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="55.00,2.00 427.68,51.28 425.69,54.50 53.01,5.22"  fill="#FBFCFC" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="58.18,5.32 2.57,95.10 2.57,117.10 58.18,27.32"  fill="#B8C8D3" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="-2.27,94.46 2.57,95.10 2.57,117.10 -2.27,116.46"  fill="#DCE5EA" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="53.34,4.68 58.18,5.32 2.57,95.10 -2.27,94.46"  fill="#FBFCFC" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="426.02,61.96 370.41,151.74 370.41,165.74 426.02,75.96"  fill="#B8C8D3" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="365.57,151.10 370.41,151.74 370.41,165.74 365.57,165.10"  fill="#DCE5EA" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="421.18,61.32 426.02,61.96 370.41,151.74 365.57,151.10"  fill="#FBFCFC" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="259.04,31.88 240.78,61.36 240.78,83.36 259.04,53.88"  fill="#B8C8D3" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="235.94,60.72 240.78,61.36 240.78,83.36 235.94,82.72"  fill="#DCE5EA" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="254.20,31.24 259.04,31.88 240.78,61.36 235.94,60.72"  fill="#FBFCFC" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="225.84,85.48 203.43,121.66 203.43,143.66 225.84,107.48"  fill="#B8C8D3" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="198.59,121.02 203.43,121.66 203.43,143.66 198.59,143.02"  fill="#DCE5EA" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="221.00,84.84 225.84,85.48 203.43,121.66 198.59,121.02"  fill="#FBFCFC" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="132.49,123.38 130.83,126.06 130.83,134.06 132.49,131.38"  fill="#B8C8D3" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="2.57,109.10 130.83,126.06 130.83,134.06 2.57,117.10"  fill="#DCE5EA" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="4.23,106.42 132.49,123.38 130.83,126.06 2.57,109.10"  fill="#FBFCFC" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="367.23,154.42 365.57,157.10 365.57,165.10 367.23,162.42"  fill="#B8C8D3" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="167.13,130.86 365.57,157.10 365.57,165.10 167.13,138.86"  fill="#DCE5EA" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="168.79,128.18 367.23,154.42 365.57,157.10 167.13,130.86"  fill="#FBFCFC" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="179.87,40.66 169.08,58.08 169.08,68.08 179.87,50.66"  fill="#668695" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="60.18,43.68 169.08,58.08 169.08,68.08 60.18,53.68"  fill="#89A7B4" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="70.97,26.26 179.87,40.66 169.08,58.08 60.18,43.68"  fill="#ADC4CC" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="181.53,29.98 179.04,34.00 179.04,52.00 181.53,47.98"  fill="#647E8B" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="70.14,19.60 179.04,34.00 179.04,52.00 70.14,37.60"  fill="#89A7B4" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="72.63,15.58 181.53,29.98 179.04,34.00 70.14,19.60"  fill="#A0B9C4" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="78.23,23.22 67.44,40.64 67.44,54.64 78.23,37.22"  fill="#637E8B" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="60.18,39.68 67.44,40.64 67.44,54.64 60.18,53.68"  fill="#85A1AE" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="70.97,22.26 78.23,23.22 67.44,40.64 60.18,39.68"  fill="#ACC3CC" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="179.87,36.66 169.08,54.08 169.08,68.08 179.87,50.66"  fill="#637E8B" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="161.82,53.12 169.08,54.08 169.08,68.08 161.82,67.12"  fill="#85A1AE" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="172.61,35.70 179.87,36.66 169.08,54.08 161.82,53.12"  fill="#ACC3CC" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="105.61,32.74 97.31,46.14 97.31,57.14 105.61,43.74"  fill="#788F9A" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="70.69,42.62 97.31,46.14 97.31,57.14 70.69,53.62"  fill="#A1B5C1" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="78.99,29.22 105.61,32.74 97.31,46.14 70.69,42.62"  fill="#D3E1E5" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="137.07,36.90 128.77,50.30 128.77,61.30 137.07,47.90"  fill="#788F9A" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="102.15,46.78 128.77,50.30 128.77,61.30 102.15,57.78"  fill="#A1B5C1" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="110.45,33.38 137.07,36.90 128.77,50.30 102.15,46.78"  fill="#D3E1E5" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="168.53,41.06 160.23,54.46 160.23,65.46 168.53,52.06"  fill="#788F9A" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="133.61,50.94 160.23,54.46 160.23,65.46 133.61,61.94"  fill="#A1B5C1" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="141.91,37.54 168.53,41.06 160.23,54.46 133.61,50.94"  fill="#D3E1E5" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="139.07,68.26 129.94,83.00 129.94,89.00 139.07,74.26"  fill="#B28750" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="76.70,75.96 129.94,83.00 129.94,89.00 76.70,81.96"  fill="#BF9A6A" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="85.83,61.22 139.07,68.26 129.94,83.00 76.70,75.96"  fill="#FFF5DC" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="57.96,78.08 47.17,95.50 47.17,108.50 57.96,91.08"  fill="#896544" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="30.23,93.26 47.17,95.50 47.17,108.50 30.23,106.26"  fill="#B9895F" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="41.02,75.84 57.96,78.08 47.17,95.50 30.23,93.26"  fill="#CBA37C" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="395.32,63.80 388.68,74.52 388.68,85.52 395.32,74.80"  fill="#987854" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="282.20,60.44 388.68,74.52 388.68,85.52 282.20,71.44"  fill="#BF9A70" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="288.84,49.72 395.32,63.80 388.68,74.52 282.20,60.44"  fill="#F2D9B7" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="360.05,96.38 348.43,115.14 348.43,125.14 360.05,106.38"  fill="#AD7D4C" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="292.77,107.78 348.43,115.14 348.43,125.14 292.77,117.78"  fill="#CB9F6B" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="304.39,89.02 360.05,96.38 348.43,115.14 292.77,107.78"  fill="#FFF3DB" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="340.90,83.80 335.92,91.84 335.92,98.84 340.90,90.80"  fill="#417380" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="318.98,89.60 335.92,91.84 335.92,98.84 318.98,96.60"  fill="#49879C" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="323.96,81.56 340.90,83.80 335.92,91.84 318.98,89.60"  fill="#92BAC3" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="340.90,77.80 339.65,79.81 339.65,92.81 340.90,90.80"  fill="#417380" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="322.72,77.57 339.65,79.81 339.65,92.81 322.72,90.57"  fill="#49879C" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="323.96,75.56 340.90,77.80 339.65,79.81 322.72,77.57"  fill="#77A9B4" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="382.59,105.26 377.61,113.30 377.61,120.30 382.59,112.26"  fill="#417380" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="360.67,111.06 377.61,113.30 377.61,120.30 360.67,118.06"  fill="#49879C" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="365.65,103.02 382.59,105.26 377.61,113.30 360.67,111.06"  fill="#92BAC3" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="382.59,99.26 381.34,101.27 381.34,114.27 382.59,112.26"  fill="#417380" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="364.40,99.03 381.34,101.27 381.34,114.27 364.40,112.03"  fill="#49879C" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="365.65,97.02 382.59,99.26 381.34,101.27 364.40,99.03"  fill="#77A9B4" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="324.16,119.28 319.18,127.32 319.18,134.32 324.16,126.28"  fill="#417380" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="302.24,125.08 319.18,127.32 319.18,134.32 302.24,132.08"  fill="#49879C" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="307.22,117.04 324.16,119.28 319.18,127.32 302.24,125.08"  fill="#92BAC3" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="324.16,113.28 322.91,115.29 322.91,128.29 324.16,126.28"  fill="#417380" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="305.97,113.05 322.91,115.29 322.91,128.29 305.97,126.05"  fill="#49879C" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="307.22,111.04 324.16,113.28 322.91,115.29 305.97,113.05"  fill="#77A9B4" stroke="#8F9BA4" stroke-width="0.85" />
+<polyline points="152.75,123.26 156.28,104.88 137.82,96.64 154.97,85.86 180.34,84.67"  fill="none" stroke="#265BB8" stroke-width="3.3" />
+<polygon points="187.33,84.34 177.06,78.82 177.62,90.80"  fill="#265BB8" stroke="none" stroke-width="1" />
+<circle cx="152.75" cy="123.25999999999999" r="4.5"  fill="#265BB8" stroke="#FFFFFF" stroke-width="1.4" />
+<circle cx="156.28" cy="104.88" r="4.5"  fill="#265BB8" stroke="#FFFFFF" stroke-width="1.4" />
+<circle cx="137.82" cy="96.64" r="4.5"  fill="#265BB8" stroke="#FFFFFF" stroke-width="1.4" />
+<circle cx="154.97" cy="85.86000000000001" r="4.5"  fill="#265BB8" stroke="#FFFFFF" stroke-width="1.4" />
+<polygon points="44.96,73.76 51.36,80.16 44.96,86.56 38.56,80.16"  fill="#7444A5" stroke="#FFFFFF" stroke-width="1.25" />
+<polygon points="329.63,66.46 336.03,72.86 329.63,79.26 323.23,72.86"  fill="#7444A5" stroke="#FFFFFF" stroke-width="1.25" />
+<polygon points="372.91,89.58 379.31,95.98 372.91,102.38 366.51,95.98"  fill="#7444A5" stroke="#FFFFFF" stroke-width="1.25" />
+<polyline points="187.33,84.34 212.36,86.20 258.66,92.32"  fill="none" stroke="#265BB8" stroke-width="3.3" stroke-dasharray="7 5"/>
+<polygon points="265.60,93.24 256.47,85.98 254.90,97.88"  fill="#265BB8" stroke="none" stroke-width="1" />
+<circle cx="270.44" cy="93.88" r="6"  fill="#FFFFFF" stroke="#377732" stroke-width="2.8" />
+</g>
+<circle cx="352" cy="290" r="5"  fill="#265BB8" stroke="none" stroke-width="1.5" />
+<text x="371" y="296" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-weight="400" font-size="18.00" fill="#44566B" text-anchor="start">历史机位</text>
+<polygon points="502.00,283.00 509.00,290.00 502.00,297.00 495.00,290.00"  fill="#7444A5" stroke="none" stroke-width="1" />
+<text x="521" y="296" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-weight="400" font-size="18.00" fill="#44566B" text-anchor="start">目标实例</text>
+<circle cx="646" cy="290" r="5"  fill="#FFFFFF" stroke="#377732" stroke-width="2" />
+<text x="665" y="296" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-weight="400" font-size="18.00" fill="#44566B" text-anchor="start">探索前沿</text>
+<rect x="831" y="51" width="284" height="263" rx="16"  fill="#F2F8EC" stroke="#377732" stroke-width="2.1" />
+<text x="973.0" y="83" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-weight="700" font-size="23.60" fill="#377732" text-anchor="middle">导航与上报</text>
+<rect x="844" y="99" width="258" height="42" rx="7"  fill="#FFFFFF" stroke="#377732" stroke-width="1.45" stroke-dasharray="5 4"/>
+<text x="973.0" y="126.8" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-weight="400" font-size="20.00" fill="#377732" text-anchor="middle">A* 路径规划</text>
+<rect x="844" y="176" width="258" height="42" rx="7"  fill="#FFFFFF" stroke="#377732" stroke-width="1.45" stroke-dasharray="5 4"/>
+<text x="973.0" y="203.8" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-weight="400" font-size="20.00" fill="#377732" text-anchor="middle">移动并更新观测</text>
+<rect x="844" y="253" width="258" height="42" rx="7"  fill="#FFFFFF" stroke="#377732" stroke-width="1.45" stroke-dasharray="5 4"/>
+<text x="973.0" y="280.8" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-weight="400" font-size="20.00" fill="#377732" text-anchor="middle">上报或结束</text>
+<polyline points="973.00,143.00 973.00,166.00"  fill="none" stroke="#377732" stroke-width="2.7" />
+<polygon points="973.00,173.00 979.00,163.00 967.00,163.00"  fill="#377732" stroke="none" stroke-width="1" />
+<polyline points="973.00,220.00 973.00,243.00"  fill="none" stroke="#377732" stroke-width="2.7" />
+<polygon points="973.00,250.00 979.00,240.00 967.00,240.00"  fill="#377732" stroke="none" stroke-width="1" />
+<polyline points="325.00,111.00 298.00,111.00"  fill="none" stroke="#265BB8" stroke-width="2.9" />
+<polygon points="291.00,111.00 301.00,117.00 301.00,105.00"  fill="#265BB8" stroke="none" stroke-width="1" />
+<polyline points="291.00,255.00 318.00,255.00"  fill="none" stroke="#A46004" stroke-width="2.9" />
+<polygon points="325.00,255.00 315.00,249.00 315.00,261.00"  fill="#A46004" stroke="none" stroke-width="1" />
+<polyline points="795.00,120.00 822.00,120.00"  fill="none" stroke="#377732" stroke-width="2.9" />
+<polygon points="829.00,120.00 819.00,114.00 819.00,126.00"  fill="#377732" stroke="none" stroke-width="1" />
+<polyline points="829.00,198.00 802.00,198.00"  fill="none" stroke="#44566B" stroke-width="2.9" />
+<polygon points="795.00,198.00 805.00,204.00 805.00,192.00"  fill="#44566B" stroke="none" stroke-width="1" />
+<text x="6" y="362" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-weight="700" font-size="27.00" fill="#132F55" text-anchor="start">(b)  引入 JEPA 的多实例寻物系统</text>
+<polyline points="456.00,353.00 1114.00,353.00"  fill="none" stroke="#ADBAC9" stroke-width="1.7" />
+<rect x="5" y="387" width="284" height="254" rx="16"  fill="#F0F5FE" stroke="#265BB8" stroke-width="2.1" />
+<text x="147.0" y="419" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-weight="700" font-size="23.60" fill="#265BB8" text-anchor="middle">Sol 与 SAM 联合核验</text>
+<g transform="translate(21 433) scale(1)"><title>Illustrative camera view</title>
+<rect x="0" y="0" width="252" height="116" rx="0"  fill="#F7F0E4" stroke="none" stroke-width="1.5" />
+<polygon points="0.00,0.00 50.40,16.24 50.40,71.92 0.00,92.80"  fill="#CFD5D4" stroke="none" stroke-width="1" />
+<polygon points="50.40,16.24 252.00,0.00 252.00,77.72 50.40,71.92"  fill="#E7DFD0" stroke="none" stroke-width="1" />
+<polygon points="0.00,92.80 50.40,71.92 252.00,77.72 252.00,116.00 0.00,116.00"  fill="#C0A98A" stroke="none" stroke-width="1" />
+<polyline points="68.04,75.40 25.20,116.00"  fill="none" stroke="#AB9271" stroke-width="0.8" />
+<polyline points="138.60,75.40 95.76,116.00"  fill="none" stroke="#AB9271" stroke-width="0.8" />
+<polyline points="204.12,75.40 161.28,116.00"  fill="none" stroke="#AB9271" stroke-width="0.8" />
+<rect x="78.12" y="23.200000000000003" width="47.88" height="31.32" rx="0.4"  fill="#FEFCF7" stroke="#795F43" stroke-width="2" />
+<polygon points="80.64,46.40 95.76,33.64 108.36,42.46 120.96,37.12 120.96,51.04 80.64,51.04"  fill="#80998C" stroke="none" stroke-width="1" />
+<rect x="201.60000000000002" y="11.02" width="37.8" height="64.14800000000001" rx="1"  fill="#A18E79" stroke="#94836D" stroke-width="1.5" />
+<rect x="206.136" y="14.5" width="32.76" height="59.276" rx="0"  fill="#827568" stroke="none" stroke-width="1.5" />
+<polyline points="211.68,41.76 216.72,41.76"  fill="none" stroke="#EEDBB4" stroke-width="2" />
+<g transform="translate(70.56 45.24) scale(1.1252)"><title>Chair</title>
+<polyline points="6.00,32.00 6.00,52.00"  fill="none" stroke="#614D3B" stroke-width="3" />
+<polyline points="33.00,32.00 33.00,52.00"  fill="none" stroke="#614D3B" stroke-width="3" />
+<polyline points="14.00,27.00 14.00,47.00"  fill="none" stroke="#614D3B" stroke-width="3" />
+<polyline points="42.00,27.00 42.00,47.00"  fill="none" stroke="#614D3B" stroke-width="3" />
+<polygon points="4.00,6.00 31.00,6.00 35.00,32.00 8.00,32.00"  fill="#4C899B" stroke="#2D556B" stroke-width="1.1" />
+<polygon points="31.00,6.00 35.00,3.00 39.00,28.00 35.00,32.00"  fill="#2D556B" stroke="#2D556B" stroke-width="1" />
+<polygon points="4.00,6.00 8.00,3.00 35.00,3.00 31.00,6.00"  fill="#85B7C1" stroke="#2D556B" stroke-width="0.9" />
+<polygon points="5.00,34.00 34.00,34.00 45.00,27.00 16.00,27.00"  fill="#85B7C1" stroke="#2D556B" stroke-width="1" />
+<polygon points="5.00,34.00 34.00,34.00 34.00,38.00 5.00,38.00"  fill="#4C899B" stroke="#2D556B" stroke-width="1" />
+<polygon points="34.00,34.00 45.00,27.00 45.00,31.00 34.00,38.00"  fill="#2D556B" stroke="none" stroke-width="1" />
+</g>
+<g transform="translate(158.76 35.96) scale(1.276)"><title>Chair</title>
+<polyline points="6.00,32.00 6.00,52.00"  fill="none" stroke="#614D3B" stroke-width="3" />
+<polyline points="33.00,32.00 33.00,52.00"  fill="none" stroke="#614D3B" stroke-width="3" />
+<polyline points="14.00,27.00 14.00,47.00"  fill="none" stroke="#614D3B" stroke-width="3" />
+<polyline points="42.00,27.00 42.00,47.00"  fill="none" stroke="#614D3B" stroke-width="3" />
+<polygon points="4.00,6.00 31.00,6.00 35.00,32.00 8.00,32.00"  fill="#A97545" stroke="#78512F" stroke-width="1.1" />
+<polygon points="31.00,6.00 35.00,3.00 39.00,28.00 35.00,32.00"  fill="#78512F" stroke="#78512F" stroke-width="1" />
+<polygon points="4.00,6.00 8.00,3.00 35.00,3.00 31.00,6.00"  fill="#D1A977" stroke="#78512F" stroke-width="0.9" />
+<polygon points="5.00,34.00 34.00,34.00 45.00,27.00 16.00,27.00"  fill="#D1A977" stroke="#78512F" stroke-width="1" />
+<polygon points="5.00,34.00 34.00,34.00 34.00,38.00 5.00,38.00"  fill="#A97545" stroke="#78512F" stroke-width="1" />
+<polygon points="34.00,34.00 45.00,27.00 45.00,31.00 34.00,38.00"  fill="#78512F" stroke="none" stroke-width="1" />
+<polyline points="8.00,16.00 31.00,16.00"  fill="none" stroke="#D1A977" stroke-width="3" />
+</g>
+<rect x="65.52" y="41.76" width="61.480000000000004" height="67.28" rx="3"  fill="none" stroke="#047A78" stroke-width="2.8" />
+<rect x="153.72" y="32.480000000000004" width="67.28" height="76.56" rx="3"  fill="none" stroke="#A46004" stroke-width="2.4" stroke-dasharray="5 3"/>
+<rect x="0" y="0" width="252" height="116" rx="1"  fill="none" stroke="#8996A1" stroke-width="1.15" />
+</g>
+<text x="147" y="584" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-weight="400" font-size="20.00" fill="#265BB8" text-anchor="middle">Sol 审核类别和属性</text>
+<text x="147" y="617" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-weight="400" font-size="20.00" fill="#265BB8" text-anchor="middle">SAM 分割候选实例</text>
+<rect x="327" y="387" width="466" height="254" rx="16"  fill="#F8F9FB" stroke="#44566B" stroke-width="2.1" />
+<text x="560.0" y="419" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-weight="700" font-size="23.60" fill="#44566B" text-anchor="middle">三维地图、视角与出口记忆</text>
+<g transform="translate(355 431) scale(1)"><title>Illustrative spatial memory and camera path</title>
+<polygon points="427.68,70.28 370.41,162.74 370.41,165.74 427.68,73.28"  fill="#8A9BA7" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="-2.27,113.46 370.41,162.74 370.41,165.74 -2.27,116.46"  fill="#AABBC4" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="55.00,21.00 427.68,70.28 370.41,162.74 -2.27,113.46"  fill="#DCE2E7" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="56.59,22.56 424.43,71.20 368.82,160.98 0.98,112.34"  fill="#EBE1CF" stroke="none" stroke-width="1" />
+<polyline points="51.61,30.60 417.03,78.92"  fill="none" stroke="#D9CBB5" stroke-width="0.73" />
+<polyline points="46.63,38.64 412.05,86.96"  fill="none" stroke="#D9CBB5" stroke-width="0.73" />
+<polyline points="41.65,46.68 407.07,95.00"  fill="none" stroke="#D9CBB5" stroke-width="0.73" />
+<polyline points="36.67,54.72 402.09,103.04"  fill="none" stroke="#D9CBB5" stroke-width="0.73" />
+<polyline points="31.69,62.76 397.11,111.08"  fill="none" stroke="#D9CBB5" stroke-width="0.73" />
+<polyline points="26.71,70.80 392.13,119.12"  fill="none" stroke="#D9CBB5" stroke-width="0.73" />
+<polyline points="21.73,78.84 387.15,127.16"  fill="none" stroke="#D9CBB5" stroke-width="0.73" />
+<polyline points="16.75,86.88 382.17,135.20"  fill="none" stroke="#D9CBB5" stroke-width="0.73" />
+<polyline points="11.77,94.92 377.19,143.24"  fill="none" stroke="#D9CBB5" stroke-width="0.73" />
+<polyline points="6.79,102.96 372.21,151.28"  fill="none" stroke="#D9CBB5" stroke-width="0.73" />
+<polygon points="427.68,51.28 425.69,54.50 425.69,76.50 427.68,73.28"  fill="#B8C8D3" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="53.01,5.22 425.69,54.50 425.69,76.50 53.01,27.22"  fill="#DCE5EA" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="55.00,2.00 427.68,51.28 425.69,54.50 53.01,5.22"  fill="#FBFCFC" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="58.18,5.32 2.57,95.10 2.57,117.10 58.18,27.32"  fill="#B8C8D3" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="-2.27,94.46 2.57,95.10 2.57,117.10 -2.27,116.46"  fill="#DCE5EA" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="53.34,4.68 58.18,5.32 2.57,95.10 -2.27,94.46"  fill="#FBFCFC" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="426.02,61.96 370.41,151.74 370.41,165.74 426.02,75.96"  fill="#B8C8D3" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="365.57,151.10 370.41,151.74 370.41,165.74 365.57,165.10"  fill="#DCE5EA" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="421.18,61.32 426.02,61.96 370.41,151.74 365.57,151.10"  fill="#FBFCFC" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="259.04,31.88 240.78,61.36 240.78,83.36 259.04,53.88"  fill="#B8C8D3" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="235.94,60.72 240.78,61.36 240.78,83.36 235.94,82.72"  fill="#DCE5EA" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="254.20,31.24 259.04,31.88 240.78,61.36 235.94,60.72"  fill="#FBFCFC" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="225.84,85.48 203.43,121.66 203.43,143.66 225.84,107.48"  fill="#B8C8D3" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="198.59,121.02 203.43,121.66 203.43,143.66 198.59,143.02"  fill="#DCE5EA" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="221.00,84.84 225.84,85.48 203.43,121.66 198.59,121.02"  fill="#FBFCFC" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="132.49,123.38 130.83,126.06 130.83,134.06 132.49,131.38"  fill="#B8C8D3" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="2.57,109.10 130.83,126.06 130.83,134.06 2.57,117.10"  fill="#DCE5EA" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="4.23,106.42 132.49,123.38 130.83,126.06 2.57,109.10"  fill="#FBFCFC" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="367.23,154.42 365.57,157.10 365.57,165.10 367.23,162.42"  fill="#B8C8D3" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="167.13,130.86 365.57,157.10 365.57,165.10 167.13,138.86"  fill="#DCE5EA" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="168.79,128.18 367.23,154.42 365.57,157.10 167.13,130.86"  fill="#FBFCFC" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="179.87,40.66 169.08,58.08 169.08,68.08 179.87,50.66"  fill="#668695" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="60.18,43.68 169.08,58.08 169.08,68.08 60.18,53.68"  fill="#89A7B4" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="70.97,26.26 179.87,40.66 169.08,58.08 60.18,43.68"  fill="#ADC4CC" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="181.53,29.98 179.04,34.00 179.04,52.00 181.53,47.98"  fill="#647E8B" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="70.14,19.60 179.04,34.00 179.04,52.00 70.14,37.60"  fill="#89A7B4" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="72.63,15.58 181.53,29.98 179.04,34.00 70.14,19.60"  fill="#A0B9C4" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="78.23,23.22 67.44,40.64 67.44,54.64 78.23,37.22"  fill="#637E8B" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="60.18,39.68 67.44,40.64 67.44,54.64 60.18,53.68"  fill="#85A1AE" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="70.97,22.26 78.23,23.22 67.44,40.64 60.18,39.68"  fill="#ACC3CC" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="179.87,36.66 169.08,54.08 169.08,68.08 179.87,50.66"  fill="#637E8B" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="161.82,53.12 169.08,54.08 169.08,68.08 161.82,67.12"  fill="#85A1AE" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="172.61,35.70 179.87,36.66 169.08,54.08 161.82,53.12"  fill="#ACC3CC" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="105.61,32.74 97.31,46.14 97.31,57.14 105.61,43.74"  fill="#788F9A" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="70.69,42.62 97.31,46.14 97.31,57.14 70.69,53.62"  fill="#A1B5C1" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="78.99,29.22 105.61,32.74 97.31,46.14 70.69,42.62"  fill="#D3E1E5" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="137.07,36.90 128.77,50.30 128.77,61.30 137.07,47.90"  fill="#788F9A" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="102.15,46.78 128.77,50.30 128.77,61.30 102.15,57.78"  fill="#A1B5C1" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="110.45,33.38 137.07,36.90 128.77,50.30 102.15,46.78"  fill="#D3E1E5" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="168.53,41.06 160.23,54.46 160.23,65.46 168.53,52.06"  fill="#788F9A" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="133.61,50.94 160.23,54.46 160.23,65.46 133.61,61.94"  fill="#A1B5C1" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="141.91,37.54 168.53,41.06 160.23,54.46 133.61,50.94"  fill="#D3E1E5" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="139.07,68.26 129.94,83.00 129.94,89.00 139.07,74.26"  fill="#B28750" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="76.70,75.96 129.94,83.00 129.94,89.00 76.70,81.96"  fill="#BF9A6A" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="85.83,61.22 139.07,68.26 129.94,83.00 76.70,75.96"  fill="#FFF5DC" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="57.96,78.08 47.17,95.50 47.17,108.50 57.96,91.08"  fill="#896544" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="30.23,93.26 47.17,95.50 47.17,108.50 30.23,106.26"  fill="#B9895F" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="41.02,75.84 57.96,78.08 47.17,95.50 30.23,93.26"  fill="#CBA37C" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="395.32,63.80 388.68,74.52 388.68,85.52 395.32,74.80"  fill="#987854" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="282.20,60.44 388.68,74.52 388.68,85.52 282.20,71.44"  fill="#BF9A70" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="288.84,49.72 395.32,63.80 388.68,74.52 282.20,60.44"  fill="#F2D9B7" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="360.05,96.38 348.43,115.14 348.43,125.14 360.05,106.38"  fill="#AD7D4C" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="292.77,107.78 348.43,115.14 348.43,125.14 292.77,117.78"  fill="#CB9F6B" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="304.39,89.02 360.05,96.38 348.43,115.14 292.77,107.78"  fill="#FFF3DB" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="340.90,83.80 335.92,91.84 335.92,98.84 340.90,90.80"  fill="#417380" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="318.98,89.60 335.92,91.84 335.92,98.84 318.98,96.60"  fill="#49879C" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="323.96,81.56 340.90,83.80 335.92,91.84 318.98,89.60"  fill="#92BAC3" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="340.90,77.80 339.65,79.81 339.65,92.81 340.90,90.80"  fill="#417380" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="322.72,77.57 339.65,79.81 339.65,92.81 322.72,90.57"  fill="#49879C" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="323.96,75.56 340.90,77.80 339.65,79.81 322.72,77.57"  fill="#77A9B4" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="382.59,105.26 377.61,113.30 377.61,120.30 382.59,112.26"  fill="#417380" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="360.67,111.06 377.61,113.30 377.61,120.30 360.67,118.06"  fill="#49879C" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="365.65,103.02 382.59,105.26 377.61,113.30 360.67,111.06"  fill="#92BAC3" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="382.59,99.26 381.34,101.27 381.34,114.27 382.59,112.26"  fill="#417380" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="364.40,99.03 381.34,101.27 381.34,114.27 364.40,112.03"  fill="#49879C" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="365.65,97.02 382.59,99.26 381.34,101.27 364.40,99.03"  fill="#77A9B4" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="324.16,119.28 319.18,127.32 319.18,134.32 324.16,126.28"  fill="#417380" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="302.24,125.08 319.18,127.32 319.18,134.32 302.24,132.08"  fill="#49879C" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="307.22,117.04 324.16,119.28 319.18,127.32 302.24,125.08"  fill="#92BAC3" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="324.16,113.28 322.91,115.29 322.91,128.29 324.16,126.28"  fill="#417380" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="305.97,113.05 322.91,115.29 322.91,128.29 305.97,126.05"  fill="#49879C" stroke="#8F9BA4" stroke-width="0.85" />
+<polygon points="307.22,111.04 324.16,113.28 322.91,115.29 305.97,113.05"  fill="#77A9B4" stroke="#8F9BA4" stroke-width="0.85" />
+<polyline points="152.75,123.26 156.28,104.88 137.82,96.64 154.97,85.86 180.34,84.67"  fill="none" stroke="#265BB8" stroke-width="3.3" />
+<polygon points="187.33,84.34 177.06,78.82 177.62,90.80"  fill="#265BB8" stroke="none" stroke-width="1" />
+<circle cx="152.75" cy="123.25999999999999" r="4.5"  fill="#265BB8" stroke="#FFFFFF" stroke-width="1.4" />
+<circle cx="156.28" cy="104.88" r="4.5"  fill="#265BB8" stroke="#FFFFFF" stroke-width="1.4" />
+<circle cx="137.82" cy="96.64" r="4.5"  fill="#265BB8" stroke="#FFFFFF" stroke-width="1.4" />
+<circle cx="154.97" cy="85.86000000000001" r="4.5"  fill="#265BB8" stroke="#FFFFFF" stroke-width="1.4" />
+<polygon points="44.96,73.76 51.36,80.16 44.96,86.56 38.56,80.16"  fill="#7444A5" stroke="#FFFFFF" stroke-width="1.25" />
+<polygon points="329.63,66.46 336.03,72.86 329.63,79.26 323.23,72.86"  fill="#7444A5" stroke="#FFFFFF" stroke-width="1.25" />
+<polygon points="372.91,89.58 379.31,95.98 372.91,102.38 366.51,95.98"  fill="#7444A5" stroke="#FFFFFF" stroke-width="1.25" />
+<polyline points="187.33,84.34 233.31,90.42 259.93,93.94 275.56,86.73"  fill="none" stroke="#377732" stroke-width="3.3" />
+<polygon points="281.92,83.80 270.33,82.54 275.35,93.44"  fill="#377732" stroke="none" stroke-width="1" />
+<circle cx="187.33" cy="84.34" r="4.5"  fill="#377732" stroke="#FFFFFF" stroke-width="1.4" />
+<circle cx="233.31" cy="90.42000000000002" r="4.5"  fill="#377732" stroke="#FFFFFF" stroke-width="1.4" />
+<circle cx="259.93" cy="93.94" r="4.5"  fill="#377732" stroke="#FFFFFF" stroke-width="1.4" />
+<polyline points="259.93,93.94 252.18,123.36 279.12,126.92"  fill="none" stroke="#047A78" stroke-width="3.3" stroke-dasharray="7 5"/>
+<polygon points="286.06,127.84 276.93,120.58 275.36,132.48"  fill="#047A78" stroke="none" stroke-width="1" />
+<polygon points="281.92,83.80 320.09,72.90 323.82,92.24"  fill="#E0ECDC" stroke="#377732" stroke-width="1.2" />
+<circle cx="281.92" cy="83.80000000000001" r="5"  fill="#377732" stroke="#ffffff" stroke-width="1.3" />
+<polyline points="238.36,78.04 223.42,102.16"  fill="none" stroke="#A46004" stroke-width="4" stroke-dasharray="3 4"/>
+</g>
+<circle cx="352" cy="618" r="5"  fill="#265BB8" stroke="none" stroke-width="1.5" />
+<text x="371" y="624" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-weight="400" font-size="18.00" fill="#44566B" text-anchor="start">历史机位</text>
+<polygon points="502.00,611.00 509.00,618.00 502.00,625.00 495.00,618.00"  fill="#7444A5" stroke="none" stroke-width="1" />
+<text x="521" y="624" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-weight="400" font-size="18.00" fill="#44566B" text-anchor="start">目标实例</text>
+<polyline points="642.00,618.00 654.10,618.00"  fill="none" stroke="#377732" stroke-width="2.7" />
+<polygon points="659.00,618.00 652.00,613.80 652.00,622.20"  fill="#377732" stroke="none" stroke-width="1" />
+<text x="665" y="624" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-weight="400" font-size="18.00" fill="#44566B" text-anchor="start">可达路线</text>
+<rect x="831" y="387" width="284" height="254" rx="16"  fill="#F2F8EC" stroke="#377732" stroke-width="2.1" />
+<text x="973.0" y="419" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-weight="700" font-size="23.60" fill="#377732" text-anchor="middle">任务调度与路线执行</text>
+<rect x="843" y="432" width="260" height="41" rx="7"  fill="#FFFFFF" stroke="#377732" stroke-width="1.45" stroke-dasharray="5 4"/>
+<text x="973.0" y="459.3" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-weight="400" font-size="20.00" fill="#377732" text-anchor="middle">接近已登记实例</text>
+<rect x="843" y="483" width="260" height="41" rx="7"  fill="#FFFFFF" stroke="#377732" stroke-width="1.45" stroke-dasharray="5 4"/>
+<text x="973.0" y="510.3" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-weight="400" font-size="20.00" fill="#377732" text-anchor="middle">按序复看疑似目标</text>
+<rect x="843" y="534" width="260" height="41" rx="7"  fill="#FFFFFF" stroke="#377732" stroke-width="1.45" stroke-dasharray="5 4"/>
+<text x="973.0" y="561.3" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-weight="400" font-size="20.00" fill="#377732" text-anchor="middle">探索当前区域与出口</text>
+<text x="973" y="613" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-weight="400" font-size="19.50" fill="#377732" text-anchor="middle">复看后恢复原路线</text>
+<polyline points="291.00,483.00 318.00,483.00"  fill="none" stroke="#265BB8" stroke-width="2.9" />
+<polygon points="325.00,483.00 315.00,477.00 315.00,489.00"  fill="#265BB8" stroke="none" stroke-width="1" />
+<polyline points="795.00,483.00 822.00,483.00"  fill="none" stroke="#377732" stroke-width="2.9" />
+<polygon points="829.00,483.00 819.00,477.00 819.00,489.00"  fill="#377732" stroke="none" stroke-width="1" />
+<polyline points="325.00,535.00 298.00,535.00"  fill="none" stroke="#44566B" stroke-width="2.9" />
+<polygon points="291.00,535.00 301.00,541.00 301.00,529.00"  fill="#44566B" stroke="none" stroke-width="1" />
+<polyline points="829.00,535.00 802.00,535.00"  fill="none" stroke="#44566B" stroke-width="2.9" />
+<polygon points="795.00,535.00 805.00,541.00 805.00,529.00"  fill="#44566B" stroke="none" stroke-width="1" />
+<rect x="5" y="686" width="284" height="266" rx="16"  fill="#FFF8E9" stroke="#A46004" stroke-width="2.1" />
+<text x="147.0" y="718" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-weight="700" font-size="23.60" fill="#A46004" text-anchor="middle">三维定位与实例关联</text>
+<g transform="translate(28 735) scale(1)"><title>Corresponding views with depth support</title>
+<rect x="0" y="0" width="98" height="96" rx="7"  fill="#F6F1E5" stroke="#B79B78" stroke-width="1.5" />
+<rect x="141" y="0" width="98" height="96" rx="7"  fill="#F6F1E5" stroke="#B79B78" stroke-width="1.5" />
+<g transform="translate(12 6) scale(1.55)"><title>Chair</title>
+<polyline points="6.00,32.00 6.00,52.00"  fill="none" stroke="#614D3B" stroke-width="3" />
+<polyline points="33.00,32.00 33.00,52.00"  fill="none" stroke="#614D3B" stroke-width="3" />
+<polyline points="14.00,27.00 14.00,47.00"  fill="none" stroke="#614D3B" stroke-width="3" />
+<polyline points="42.00,27.00 42.00,47.00"  fill="none" stroke="#614D3B" stroke-width="3" />
+<polygon points="4.00,6.00 31.00,6.00 35.00,32.00 8.00,32.00"  fill="#4C899B" stroke="#2D556B" stroke-width="1.1" />
+<polygon points="31.00,6.00 35.00,3.00 39.00,28.00 35.00,32.00"  fill="#2D556B" stroke="#2D556B" stroke-width="1" />
+<polygon points="4.00,6.00 8.00,3.00 35.00,3.00 31.00,6.00"  fill="#85B7C1" stroke="#2D556B" stroke-width="0.9" />
+<polygon points="5.00,34.00 34.00,34.00 45.00,27.00 16.00,27.00"  fill="#85B7C1" stroke="#2D556B" stroke-width="1" />
+<polygon points="5.00,34.00 34.00,34.00 34.00,38.00 5.00,38.00"  fill="#4C899B" stroke="#2D556B" stroke-width="1" />
+<polygon points="34.00,34.00 45.00,27.00 45.00,31.00 34.00,38.00"  fill="#2D556B" stroke="none" stroke-width="1" />
+</g>
+<g transform="translate(161 15) scale(1.3)"><title>Chair</title>
+<polyline points="6.00,32.00 6.00,52.00"  fill="none" stroke="#614D3B" stroke-width="3" />
+<polyline points="33.00,32.00 33.00,52.00"  fill="none" stroke="#614D3B" stroke-width="3" />
+<polyline points="14.00,27.00 14.00,47.00"  fill="none" stroke="#614D3B" stroke-width="3" />
+<polyline points="42.00,27.00 42.00,47.00"  fill="none" stroke="#614D3B" stroke-width="3" />
+<polygon points="4.00,6.00 31.00,6.00 35.00,32.00 8.00,32.00"  fill="#4C899B" stroke="#2D556B" stroke-width="1.1" />
+<polygon points="31.00,6.00 35.00,3.00 39.00,28.00 35.00,32.00"  fill="#2D556B" stroke="#2D556B" stroke-width="1" />
+<polygon points="4.00,6.00 8.00,3.00 35.00,3.00 31.00,6.00"  fill="#85B7C1" stroke="#2D556B" stroke-width="0.9" />
+<polygon points="5.00,34.00 34.00,34.00 45.00,27.00 16.00,27.00"  fill="#85B7C1" stroke="#2D556B" stroke-width="1" />
+<polygon points="5.00,34.00 34.00,34.00 34.00,38.00 5.00,38.00"  fill="#4C899B" stroke="#2D556B" stroke-width="1" />
+<polygon points="34.00,34.00 45.00,27.00 45.00,31.00 34.00,38.00"  fill="#2D556B" stroke="none" stroke-width="1" />
+</g>
+<polyline points="40.00,27.00 185.00,34.00"  fill="none" stroke="#A76C27" stroke-width="1.6" stroke-dasharray="5 4"/>
+<circle cx="40" cy="27" r="4.3"  fill="#FFE58F" stroke="#895401" stroke-width="1.5" />
+<circle cx="185" cy="34" r="4.3"  fill="#FFE58F" stroke="#895401" stroke-width="1.5" />
+<polyline points="48.00,53.00 190.00,54.00"  fill="none" stroke="#A76C27" stroke-width="1.6" stroke-dasharray="5 4"/>
+<circle cx="48" cy="53" r="4.3"  fill="#FFE58F" stroke="#895401" stroke-width="1.5" />
+<circle cx="190" cy="54" r="4.3"  fill="#FFE58F" stroke="#895401" stroke-width="1.5" />
+<polyline points="61.00,24.00 199.00,31.00"  fill="none" stroke="#A76C27" stroke-width="1.6" stroke-dasharray="5 4"/>
+<circle cx="61" cy="24" r="4.3"  fill="#FFE58F" stroke="#895401" stroke-width="1.5" />
+<circle cx="199" cy="31" r="4.3"  fill="#FFE58F" stroke="#895401" stroke-width="1.5" />
+</g>
+<text x="147" y="866" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-weight="400" font-size="20.00" fill="#A46004" text-anchor="middle">掩膜内多点定位</text>
+<text x="147" y="900" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-weight="400" font-size="20.00" fill="#A46004" text-anchor="middle">双向投影核对同一实例</text>
+<text x="147" y="933" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-weight="400" font-size="20.00" fill="#A46004" text-anchor="middle">保留同帧不同实例</text>
+<rect x="327" y="686" width="466" height="266" rx="16"  fill="#F6F2FC" stroke="#7444A5" stroke-width="2.1" />
+<text x="560.0" y="718" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-weight="700" font-size="23.60" fill="#7444A5" text-anchor="middle">JEPA 局部绕行与主动复看</text>
+<g transform="translate(346 732) scale(1)"><title>Illustrative camera view</title>
+<rect x="0" y="0" width="164" height="102" rx="0"  fill="#F7F0E4" stroke="none" stroke-width="1.5" />
+<polygon points="0.00,0.00 32.80,14.28 32.80,63.24 0.00,81.60"  fill="#CFD5D4" stroke="none" stroke-width="1" />
+<polygon points="32.80,14.28 164.00,0.00 164.00,68.34 32.80,63.24"  fill="#E7DFD0" stroke="none" stroke-width="1" />
+<polygon points="0.00,81.60 32.80,63.24 164.00,68.34 164.00,102.00 0.00,102.00"  fill="#C0A98A" stroke="none" stroke-width="1" />
+<polyline points="44.28,66.30 16.40,102.00"  fill="none" stroke="#AB9271" stroke-width="0.8" />
+<polyline points="90.20,66.30 62.32,102.00"  fill="none" stroke="#AB9271" stroke-width="0.8" />
+<polyline points="132.84,66.30 104.96,102.00"  fill="none" stroke="#AB9271" stroke-width="0.8" />
+<rect x="50.839999999999996" y="20.400000000000002" width="31.16" height="27.540000000000003" rx="0.4"  fill="#FEFCF7" stroke="#795F43" stroke-width="2" />
+<polygon points="52.48,40.80 62.32,29.58 70.52,37.33 78.72,32.64 78.72,44.88 52.48,44.88"  fill="#80998C" stroke="none" stroke-width="1" />
+<rect x="131.20000000000002" y="9.69" width="24.599999999999998" height="56.406000000000006" rx="1"  fill="#A18E79" stroke="#94836D" stroke-width="1.5" />
+<rect x="134.152" y="12.75" width="21.32" height="52.122" rx="0"  fill="#827568" stroke="none" stroke-width="1.5" />
+<polyline points="137.76,36.72 141.04,36.72"  fill="none" stroke="#EEDBB4" stroke-width="2" />
+<g transform="translate(86.92 36.72) scale(1.0914)"><title>Chair</title>
+<polyline points="6.00,32.00 6.00,52.00"  fill="none" stroke="#614D3B" stroke-width="3" />
+<polyline points="33.00,32.00 33.00,52.00"  fill="none" stroke="#614D3B" stroke-width="3" />
+<polyline points="14.00,27.00 14.00,47.00"  fill="none" stroke="#614D3B" stroke-width="3" />
+<polyline points="42.00,27.00 42.00,47.00"  fill="none" stroke="#614D3B" stroke-width="3" />
+<polygon points="4.00,6.00 31.00,6.00 35.00,32.00 8.00,32.00"  fill="#4C899B" stroke="#2D556B" stroke-width="1.1" />
+<polygon points="31.00,6.00 35.00,3.00 39.00,28.00 35.00,32.00"  fill="#2D556B" stroke="#2D556B" stroke-width="1" />
+<polygon points="4.00,6.00 8.00,3.00 35.00,3.00 31.00,6.00"  fill="#85B7C1" stroke="#2D556B" stroke-width="0.9" />
+<polygon points="5.00,34.00 34.00,34.00 45.00,27.00 16.00,27.00"  fill="#85B7C1" stroke="#2D556B" stroke-width="1" />
+<polygon points="5.00,34.00 34.00,34.00 34.00,38.00 5.00,38.00"  fill="#4C899B" stroke="#2D556B" stroke-width="1" />
+<polygon points="34.00,34.00 45.00,27.00 45.00,31.00 34.00,38.00"  fill="#2D556B" stroke="none" stroke-width="1" />
+</g>
+<rect x="9.02" y="53.04" width="104.96000000000001" height="14.280000000000001" rx="2"  fill="#9D7E61" stroke="#805B3F" stroke-width="1.5" />
+<rect x="13.120000000000001" y="66.3" width="4" height="27.540000000000003" rx="0"  fill="#836346" stroke="none" stroke-width="1.5" />
+<rect x="104.96000000000001" y="66.3" width="4" height="27.540000000000003" rx="0"  fill="#836346" stroke="none" stroke-width="1.5" />
+<rect x="0" y="0" width="164" height="102" rx="1"  fill="none" stroke="#8996A1" stroke-width="1.15" />
+</g>
+<g transform="translate(608 732) scale(1)"><title>Illustrative camera view</title>
+<rect x="0" y="0" width="164" height="102" rx="0"  fill="#F7F0E4" stroke="none" stroke-width="1.5" />
+<polygon points="0.00,0.00 32.80,14.28 32.80,63.24 0.00,81.60"  fill="#CFD5D4" stroke="none" stroke-width="1" />
+<polygon points="32.80,14.28 164.00,0.00 164.00,68.34 32.80,63.24"  fill="#E7DFD0" stroke="none" stroke-width="1" />
+<polygon points="0.00,81.60 32.80,63.24 164.00,68.34 164.00,102.00 0.00,102.00"  fill="#C0A98A" stroke="none" stroke-width="1" />
+<polyline points="44.28,66.30 16.40,102.00"  fill="none" stroke="#AB9271" stroke-width="0.8" />
+<polyline points="90.20,66.30 62.32,102.00"  fill="none" stroke="#AB9271" stroke-width="0.8" />
+<polyline points="132.84,66.30 104.96,102.00"  fill="none" stroke="#AB9271" stroke-width="0.8" />
+<rect x="50.839999999999996" y="20.400000000000002" width="31.16" height="27.540000000000003" rx="0.4"  fill="#FEFCF7" stroke="#795F43" stroke-width="2" />
+<polygon points="52.48,40.80 62.32,29.58 70.52,37.33 78.72,32.64 78.72,44.88 52.48,44.88"  fill="#80998C" stroke="none" stroke-width="1" />
+<rect x="131.20000000000002" y="9.69" width="24.599999999999998" height="56.406000000000006" rx="1"  fill="#A18E79" stroke="#94836D" stroke-width="1.5" />
+<rect x="134.152" y="12.75" width="21.32" height="52.122" rx="0"  fill="#827568" stroke="none" stroke-width="1.5" />
+<polyline points="137.76,36.72 141.04,36.72"  fill="none" stroke="#EEDBB4" stroke-width="2" />
+<g transform="translate(45.92 12.24) scale(1.6014)"><title>Chair</title>
+<polyline points="6.00,32.00 6.00,52.00"  fill="none" stroke="#614D3B" stroke-width="3" />
+<polyline points="33.00,32.00 33.00,52.00"  fill="none" stroke="#614D3B" stroke-width="3" />
+<polyline points="14.00,27.00 14.00,47.00"  fill="none" stroke="#614D3B" stroke-width="3" />
+<polyline points="42.00,27.00 42.00,47.00"  fill="none" stroke="#614D3B" stroke-width="3" />
+<polygon points="4.00,6.00 31.00,6.00 35.00,32.00 8.00,32.00"  fill="#4C899B" stroke="#2D556B" stroke-width="1.1" />
+<polygon points="31.00,6.00 35.00,3.00 39.00,28.00 35.00,32.00"  fill="#2D556B" stroke="#2D556B" stroke-width="1" />
+<polygon points="4.00,6.00 8.00,3.00 35.00,3.00 31.00,6.00"  fill="#85B7C1" stroke="#2D556B" stroke-width="0.9" />
+<polygon points="5.00,34.00 34.00,34.00 45.00,27.00 16.00,27.00"  fill="#85B7C1" stroke="#2D556B" stroke-width="1" />
+<polygon points="5.00,34.00 34.00,34.00 34.00,38.00 5.00,38.00"  fill="#4C899B" stroke="#2D556B" stroke-width="1" />
+<polygon points="34.00,34.00 45.00,27.00 45.00,31.00 34.00,38.00"  fill="#2D556B" stroke="none" stroke-width="1" />
+</g>
+<rect x="44.28" y="12.24" width="79.968" height="85.67999999999999" rx="4"  fill="none" stroke="#047A78" stroke-width="2.4" />
+<rect x="0" y="0" width="164" height="102" rx="1"  fill="none" stroke="#8996A1" stroke-width="1.15" />
+</g>
+<polyline points="518.00,782.00 590.90,782.00"  fill="none" stroke="#7444A5" stroke-width="3.4" />
+<polygon points="600.00,782.00 587.00,774.20 587.00,789.80"  fill="#7444A5" stroke="none" stroke-width="1" />
+<rect x="531" y="742" width="7" height="24" rx="1"  fill="#A28BCB" stroke="none" stroke-width="1.5" />
+<rect x="541" y="752" width="7" height="14" rx="1"  fill="#7251A8" stroke="none" stroke-width="1.5" />
+<rect x="551" y="735" width="7" height="31" rx="1"  fill="#A28BCB" stroke="none" stroke-width="1.5" />
+<rect x="561" y="748" width="7" height="18" rx="1"  fill="#7251A8" stroke="none" stroke-width="1.5" />
+<rect x="571" y="740" width="7" height="26" rx="1"  fill="#A28BCB" stroke="none" stroke-width="1.5" />
+<rect x="581" y="754" width="7" height="12" rx="1"  fill="#7251A8" stroke="none" stroke-width="1.5" />
+<text x="428" y="861" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-weight="400" font-size="18.70" fill="#44566B" text-anchor="middle">遮挡或证据不足</text>
+<text x="690" y="861" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-weight="400" font-size="18.70" fill="#44566B" text-anchor="middle">换位后交回 Sol 核验</text>
+<rect x="342" y="875" width="436" height="31" rx="7"  fill="#FFFFFF" stroke="#7444A5" stroke-width="1.45" stroke-dasharray="5 4"/>
+<text x="560.0" y="896.96" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-weight="400" font-size="19.00" fill="#7444A5" text-anchor="middle">预测沿途新视野与目标可见性</text>
+<text x="560" y="935" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-weight="400" font-size="19.50" fill="#7444A5" text-anchor="middle">联合选择可达位置、朝向和俯仰角</text>
+<rect x="831" y="686" width="284" height="266" rx="16"  fill="#ECFAF7" stroke="#047A78" stroke-width="2.1" />
+<text x="973.0" y="718" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-weight="700" font-size="23.60" fill="#047A78" text-anchor="middle">接近与上报复核</text>
+<rect x="843" y="736" width="260" height="40" rx="7"  fill="#FFFFFF" stroke="#047A78" stroke-width="1.45" stroke-dasharray="5 4"/>
+<text x="973.0" y="762.8" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-weight="400" font-size="20.00" fill="#047A78" text-anchor="middle">选可达的接近点</text>
+<rect x="843" y="811" width="260" height="40" rx="7"  fill="#FFFFFF" stroke="#047A78" stroke-width="1.45" stroke-dasharray="5 4"/>
+<text x="973.0" y="837.8" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-weight="400" font-size="20.00" fill="#047A78" text-anchor="middle">核对历史上报记录</text>
+<rect x="843" y="886" width="260" height="40" rx="7"  fill="#FFFFFF" stroke="#047A78" stroke-width="1.45" stroke-dasharray="5 4"/>
+<text x="973.0" y="912.8" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-weight="400" font-size="20.00" fill="#047A78" text-anchor="middle">上报并归档同一实例</text>
+<polyline points="973.00,778.00 973.00,801.00"  fill="none" stroke="#047A78" stroke-width="2.7" />
+<polygon points="973.00,808.00 979.00,798.00 967.00,798.00"  fill="#047A78" stroke="none" stroke-width="1" />
+<polyline points="973.00,853.00 973.00,876.00"  fill="none" stroke="#047A78" stroke-width="2.7" />
+<polygon points="973.00,883.00 979.00,873.00 967.00,873.00"  fill="#047A78" stroke="none" stroke-width="1" />
+<polyline points="131.00,643.00 131.00,676.00"  fill="none" stroke="#A46004" stroke-width="2.7" />
+<polygon points="131.00,683.00 137.00,673.00 125.00,673.00"  fill="#A46004" stroke="none" stroke-width="1" />
+<polyline points="162.00,684.00 162.00,651.00"  fill="none" stroke="#265BB8" stroke-width="2.7" />
+<polygon points="162.00,644.00 156.00,654.00 168.00,654.00"  fill="#265BB8" stroke="none" stroke-width="1" />
+<polyline points="540.00,643.00 540.00,676.00"  fill="none" stroke="#7444A5" stroke-width="2.7" />
+<polygon points="540.00,683.00 546.00,673.00 534.00,673.00"  fill="#7444A5" stroke="none" stroke-width="1" />
+<polyline points="582.00,684.00 582.00,651.00"  fill="none" stroke="#7444A5" stroke-width="2.7" />
+<polygon points="582.00,644.00 576.00,654.00 588.00,654.00"  fill="#7444A5" stroke="none" stroke-width="1" />
+<polyline points="973.00,643.00 973.00,676.00"  fill="none" stroke="#047A78" stroke-width="2.7" />
+<polygon points="973.00,683.00 979.00,673.00 967.00,673.00"  fill="#047A78" stroke="none" stroke-width="1" />
+<polyline points="291.00,776.00 318.00,776.00"  fill="none" stroke="#7444A5" stroke-width="2.8" />
+<polygon points="325.00,776.00 315.00,770.00 315.00,782.00"  fill="#7444A5" stroke="none" stroke-width="1" />
+<polyline points="325.00,876.00 298.00,876.00"  fill="none" stroke="#7444A5" stroke-width="2.8" />
+<polygon points="291.00,876.00 301.00,882.00 301.00,870.00"  fill="#7444A5" stroke="none" stroke-width="1" />
+<polyline points="829.00,789.00 802.00,789.00"  fill="none" stroke="#047A78" stroke-width="2.8" />
+<polygon points="795.00,789.00 805.00,795.00 805.00,783.00"  fill="#047A78" stroke="none" stroke-width="1" />
+</svg>

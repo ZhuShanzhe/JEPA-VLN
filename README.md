@@ -1,4 +1,22 @@
-# 用 JEPA 为多实例寻物选择探索方向
+# 面向多实例目标导航的 JEPA 观察位选择
+
+[冻结版代码与复现入口](paper/README.md) · [任务配置](paper/configs/) · [评测清单与验收](paper/evaluation/) · [开发任务记录](paper/results/) · [原始材料许可](NOTICE.md)
+
+系统根据语言要求，在有限动作预算内寻找多个不同的物体。上层模型和地图安排区域探索，JEPA 预测绕行或换位后的新视野。Sol 与 SAM 核验真实观测，系统将图像和几何证据绑定到同一实例，再接近并上报。
+
+![原版与改进系统示意](paper/figures/architecture_en.svg)
+
+## 使用当前实现
+
+1. 从 [代码索引](paper/src/) 了解地图、主动复看、可达性与上报模块，训练方法见 [training](paper/training/)。
+2. 在仓库根目录执行 `python -B paper/tests/check.py`，可核对源文件散列和评测清单逻辑，无需连接模型服务或载入场景。
+3. 完整导航使用授权环境。先核对[冻结环境](paper/ops/REPRODUCIBILITY.md)与[原版预检](paper/ops/NATIVE_PREFLIGHT.md)，再按方法和回合检查缺口。已有完整结果均复用，任务得分不参与调度。
+
+冻结范围为 MOST-Bench 文本 ManyON 的 300 个回合。开发案例、局部离线验证和新版本冷启动结果分别记录。开发对照的上层模型不同，不能从中单独估计 JEPA 的作用。
+
+## 历史研究记录
+
+以下材料记录了历次路线选择实验、先验研究和原始配置。当前运行范围与模块分工以冻结版为准。
 
 [多路线 JEPA 选路与仿真验收](experiments/jepa_object_search/jepa_variable_v16/README.md)
 

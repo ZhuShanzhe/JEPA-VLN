@@ -1,0 +1,34 @@
+{
+  "revision": "20261213",
+  "policy_sha256": "eea3e4f09537fc410e8169495d3d011b707656fca10be913af61c91a47f091f3",
+  "policy_files": 165,
+  "panel_sha256": "48f0f21020b3038121efd48e4f6dc880e47d3d1420c3a54745b3b55301d5cd3d",
+  "native_lock_sha256": "987088778722085c9b9836df741e090783798a61a2d586cdfae58c60d11e0dc4",
+  "benchmark": "MOST-Bench",
+  "group": "ManyON",
+  "dataset": "HM3D",
+  "conditions": {
+    "many_category": 150,
+    "many_attribute": 150
+  },
+  "max_steps": 300,
+  "action_protocol": "goat",
+  "threshold_m": 0.25,
+  "seed": 0,
+  "native": "gpt-4o-2024-11-20",
+  "system": "gpt-6.2-sol",
+  "cadence": {
+    "routes": 4,
+    "second_round_wait_s": 180
+  },
+  "freeze_inventory": {
+    "native_accepted": 118,
+    "native_unattempted": 171,
+    "native_quarantined": 11,
+    "archived_development": 7,
+    "eligible": 111,
+    "awaiting_native": 182
+  },
+  "development_is_held_out_test": false,
+  "eligibility_for_rerun_by_score": false
+}
