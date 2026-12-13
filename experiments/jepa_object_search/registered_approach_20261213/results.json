@@ -73,6 +73,44 @@
       ],
       "third_seen_frames": 0,
       "third_closest_m": 1.2352
+    },
+    {
+      "name": "plus_direct_trail",
+      "inherited": 223,
+      "strict_action_reconstruction": 271,
+      "official_success": true,
+      "actions": 273,
+      "physics_verified_steps": 273,
+      "correct": 3,
+      "false_positives": 0,
+      "repeat_count": 0,
+      "correct_steps": [
+        108,
+        193,
+        271
+      ],
+      "report_distances_to_eligible_viewpoint_m": [
+        0.0058,
+        0.1172,
+        0.1152
+      ],
+      "third_seen_frames": 11,
+      "third_first_seen": 243,
+      "third_closest_m": 0.0956,
+      "guard": {
+        "distinct_cue_sources_deferred": 1,
+        "evaluations_deferred": 4,
+        "reverse_span_m": 0.979,
+        "unfinished_exploration_preserved_steps": 12
+      },
+      "continuation": {
+        "request_matches": 171,
+        "boundary_requests_reused": 4,
+        "additional_model_calls": 2,
+        "new_verified_responses": 2,
+        "paid_amount_verified": false,
+        "actions_after_reconstruction": 2
+      }
     }
   ],
   "partial": {
@@ -449,9 +487,217 @@
     "limitations": "Mirror E strict replay stopped before action 79. Door uses an earlier agent. These checks cannot establish end-to-end non-inferiority."
   },
   "candidate": {
+    "snapshot": "d4c3c02bf80a9782cfcadcebb092b7ad741b9195870a9b2a8a9b499dd684caf5",
+    "checked_files": 161,
+    "tests_passed": 70,
+    "from_start_certified": false,
+    "protocol_differences_from_checkpoint": "Runner, launcher and response transport differ. The 158 remaining packaged files match."
+  },
+  "previous_candidate": {
     "snapshot": "9ed5b00bd79a708cdad79bbe8b7db0aa1adbc9cab58d10e9086859bb169ad795",
     "checked_files": 161,
     "tests_passed": 61,
     "from_start_certified": false
+  },
+  "direct_trail_regression": {
+    "scope": "One successful development run per previous task. Offline replay uses the original successful controller with only the route check added, where supported.",
+    "sources": {
+      "clock_a": {
+        "ok": true,
+        "checks": {
+          "completed": true,
+          "actions": true,
+          "sensor_feedback": true,
+          "protocol": true,
+          "requests": true,
+          "official_events": true
+        },
+        "steps": 113,
+        "actions_match_to_stop": true,
+        "feedback_matches_to_stop": true,
+        "exact_requests": 89,
+        "expected_requests": 89,
+        "deferrals": 0,
+        "score": {
+          "steps_taken": 113,
+          "required_target_count": 2,
+          "true_positive_count": 2,
+          "false_positive_count": 0,
+          "repeat_report_count": 0,
+          "success": true
+        }
+      },
+      "lamp_a": {
+        "ok": true,
+        "checks": {
+          "completed": true,
+          "actions": true,
+          "sensor_feedback": true,
+          "protocol": true,
+          "requests": true,
+          "official_events": true
+        },
+        "steps": 269,
+        "actions_match_to_stop": true,
+        "feedback_matches_to_stop": true,
+        "exact_requests": 312,
+        "expected_requests": 312,
+        "deferrals": 0,
+        "score": {
+          "steps_taken": 269,
+          "required_target_count": 5,
+          "true_positive_count": 5,
+          "false_positive_count": 1,
+          "repeat_report_count": 0,
+          "success": true
+        }
+      },
+      "mirror_a": {
+        "ok": false,
+        "checks": {
+          "completed": false,
+          "actions": false,
+          "sensor_feedback": false,
+          "protocol": true,
+          "requests": false,
+          "official_events": false
+        },
+        "steps": 79,
+        "actions_match_to_stop": true,
+        "feedback_matches_to_stop": true,
+        "exact_requests": 106,
+        "expected_requests": 203,
+        "deferrals": 0,
+        "score": null
+      },
+      "mirror_b": {
+        "ok": false,
+        "checks": {
+          "completed": false,
+          "actions": false,
+          "sensor_feedback": false,
+          "protocol": true,
+          "requests": false,
+          "official_events": false
+        },
+        "steps": 79,
+        "actions_match_to_stop": true,
+        "feedback_matches_to_stop": true,
+        "exact_requests": 106,
+        "expected_requests": 203,
+        "deferrals": 0,
+        "score": null
+      },
+      "mirror_c": {
+        "ok": false,
+        "checks": {
+          "completed": false,
+          "actions": false,
+          "sensor_feedback": false,
+          "protocol": true,
+          "requests": false,
+          "official_events": false
+        },
+        "steps": 79,
+        "actions_match_to_stop": true,
+        "feedback_matches_to_stop": true,
+        "exact_requests": 106,
+        "expected_requests": 203,
+        "deferrals": 0,
+        "score": null
+      },
+      "mirror_d": {
+        "ok": true,
+        "checks": {
+          "completed": true,
+          "actions": true,
+          "sensor_feedback": true,
+          "protocol": true,
+          "requests": true,
+          "official_events": true
+        },
+        "steps": 161,
+        "actions_match_to_stop": true,
+        "feedback_matches_to_stop": true,
+        "exact_requests": 203,
+        "expected_requests": 203,
+        "deferrals": 0,
+        "score": {
+          "steps_taken": 161,
+          "required_target_count": 3,
+          "true_positive_count": 3,
+          "false_positive_count": 0,
+          "repeat_report_count": 0,
+          "success": true
+        }
+      },
+      "door": {
+        "source": "archived physics only",
+        "actions": 300,
+        "correct": 3,
+        "required": 3,
+        "false_positives": 0,
+        "repeated": 0,
+        "controller_hook": false
+      },
+      "mirror_free_run": {
+        "inherited": 14,
+        "trajectory_constrained_after_checkpoint": false,
+        "terminal": {
+          "required_target_count": 3,
+          "true_positive_count": 3,
+          "success": true,
+          "repeat_report_count": 0,
+          "false_positive_count": 0,
+          "steps_taken": 161
+        },
+        "verified_feedback": 160,
+        "verified_reports": 3,
+        "official_consistency": true,
+        "same_action_sequence": true,
+        "deferred": 0,
+        "transport": {
+          "upper": {
+            "requests": 193,
+            "accepted": 184,
+            "truncated": 9,
+            "reused": 173,
+            "new_attempts": 20,
+            "new_http_200": 20,
+            "new_accepted": 20,
+            "new_tokens": 268855
+          },
+          "caption": {
+            "requests": 56,
+            "accepted": 56,
+            "truncated": 0,
+            "reused": 56
+          }
+        }
+      },
+      "distance_tolerance_used_requests": 0,
+      "mirror_incomplete_attempts": 3
+    },
+    "archive": {
+      "actions": 843,
+      "report_actions": 11,
+      "visual_handoffs": 5,
+      "handed_off_while_local_active": 2,
+      "incorrect_deferrals": 0,
+      "mirror_unexecuted_suffix_variants": 19683,
+      "position_sensitivity": {
+        "horizontal_shift_m": [
+          0.01,
+          0.1,
+          0.25,
+          0.5
+        ],
+        "directions": 360,
+        "segments": 4,
+        "comparisons": 5760,
+        "changed_decisions": 0,
+        "scope": "Rigid horizontal shift of the pre-entry history against the recorded path prefix. No simulated score changes."
+      }
+    }
   }
 }
