@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-13",
+  "scope": "Offline binding replay and geometry controls on archived observations. No new navigation episode.",
+  "online_rerun": false,
+  "run_sha256": "eea3e4f09537fc410e8169495d3d011b707656fca10be913af61c91a47f091f3",
+  "parent_sha256": "a808e92c1ba851bd8f506b8214196c6bacfc11937b7543412676607e157a4e15",
+  "modules": {
+    "surface_evidence.py": "d3eb3e9d40f952a7f0be720d9a535db0ef2ba5c47a11030ab6742d2fb4dc97ef",
+    "surface_support.py": "3aea24db4b9a7a8159e69d6b87ca736f0371ed4f70416e2373679793d9be2e4c",
+    "test_surface_support.py": "c307253a3aaec952ebbb4411b68b226ae07a76679b0cc3f9346328a29f460250"
+  },
+  "results": {
+    "source_observations": 39,
+    "centroid_only": 31,
+    "unchanged": 33,
+    "extended": 37,
+    "restored": 4,
+    "unique_rgb_and_mask_pairs_restored": 3,
+    "still_missing": 2,
+    "table": {
+      "mismatch_refused": 14,
+      "source": 14,
+      "original": 12,
+      "patched": 14,
+      "unique_recovered_views": 1,
+      "prompt_restored": 2
+    },
+    "chair": {
+      "mismatch_refused": 25,
+      "source": 25,
+      "original": 21,
+      "patched": 23,
+      "unique_recovered_views": 2,
+      "prompt_restored": 0
+    }
+  },
+  "verified": {
+    "unit_tests": 11,
+    "mismatch_rejected": 39,
+    "pre_existing_anchors_exact": true,
+    "registration_observations_included": 39,
+    "shapes_and_centroids_verified": true,
+    "annotations_offline_only": true,
+    "table_reporting_source_votes": [
+      {
+        "action": 19,
+        "on_same_target": 5,
+        "samples": 5
+      },
+      {
+        "action": 49,
+        "on_same_target": 5,
+        "samples": 5
+      },
+      {
+        "action": 77,
+        "on_same_target": 4,
+        "samples": 5
+      }
+    ]
+  },
+  "controls": {
+    "kind": "Raw per-mask camera ray only. These include non-target objects and background, separate from complete binding.",
+    "development": {
+      "frames": 90,
+      "masks": 2160,
+      "retained_valid_rays": 1961,
+      "additional_rays": 30,
+      "additional_agreeing_with_majority_label": 30,
+      "additional_on_task_targets": 0
+    },
+    "additional_distinct_frames_same_scenes": {
+      "frames": 47,
+      "masks": 1123,
+      "retained_valid_rays": 960,
+      "additional_rays": 13,
+      "additional_agreeing_with_majority_label": 13,
+      "additional_on_task_targets": 0
+    }
+  }
+}
