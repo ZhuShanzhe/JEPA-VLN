@@ -1,4 +1,12 @@
-# 面向多实例目标导航的 JEPA 观察位选择
+# 面向多实例寻物的 JEPA 选路与观察位选择
+
+## 当前开发入口
+
+[研究边界、模型与训练设计](research/rgb_frontier/README.md) · [RGB 选路接口](research/rgb_frontier/route.py) · [离线接口测试](research/rgb_frontier/test_route.py)
+
+新实验固定 Qwen3.8-Flash，文本 ManyON 使用论文 800 步口径。新主线只在原版决定探索并给出多条可行路线时进行排序。定位和地图从 RGB 估计，继续由原系统处理识别、分割、去重和上报。当前阶段完成了候选接口的离线检查。目标条件预测训练与独立复看消融尚未完成。
+
+## 历史整机冻结版
 
 [冻结版代码与复现入口](paper/README.md) · [任务配置](paper/configs/) · [评测清单与验收](paper/evaluation/) · [开发任务记录](paper/results/) · [原始材料许可](NOTICE.md)
 
@@ -6,7 +14,7 @@
 
 ![原版与改进系统示意](paper/figures/architecture_en.svg)
 
-## 使用当前实现
+### 复现冻结实现
 
 1. 从 [代码索引](paper/src/) 了解地图、主动复看、可达性与上报模块，训练方法见 [training](paper/training/)。
 2. 在仓库根目录执行 `python -B paper/tests/check.py`，可核对源文件散列和评测清单逻辑，无需连接模型服务或载入场景。
@@ -16,7 +24,7 @@
 
 ## 历史研究记录
 
-以下材料记录了历次路线选择实验、先验研究和原始配置。当前运行范围与模块分工以冻结版为准。
+以下材料记录了历次路线选择实验、先验研究和原始配置。历史结果与各自冻结的模型、传感输入和协议绑定。
 
 [多路线 JEPA 选路与仿真验收](experiments/jepa_object_search/jepa_variable_v16/README.md)
 
@@ -34,4 +42,4 @@
 | [训练与开发材料](experiments/jepa_object_search/README.md) | HSSD 配对分支、Blender 受控场景、视觉预测先导实验 |
 | [冻结评测与离线诊断代码](experiments/jepa_object_search/mapping_runtime/README.md) | 原版基线批量执行、按回合配对、轨迹核验和指标汇总 |
 
-正式评测选用 MOST-Bench 的 300 个文本 ManyON 回合，类别、属性各 150 个，每回合最多执行 300 个动作。基线和方向模块共用冻结清单、建图、动作和裁判。首批统计覆盖两栋房屋。完整批次的结果以实验分支中通过验收的报告为准。[实验分支结果目录](https://github.com/ZhuShanzhe/JEPA-VLN/tree/jepa-image-nav-datasets-20261014/experiments/jepa_object_search/pipeline)
+早期工程评测选用 MOST-Bench 的 300 个文本 ManyON 回合，类别、属性各 150 个，当时每回合最多执行 300 个动作。该批次的数据不并入新口径。基线和方向模块共用冻结清单、建图、动作和裁判。首批统计覆盖两栋房屋。完整批次的结果以实验分支中通过验收的报告为准。[实验分支结果目录](https://github.com/ZhuShanzhe/JEPA-VLN/tree/jepa-image-nav-datasets-20261014/experiments/jepa_object_search/pipeline)
