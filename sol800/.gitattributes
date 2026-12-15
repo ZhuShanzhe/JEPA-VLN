@@ -1,0 +1,2 @@
+# Preserve exact source bytes, including historical mixed line endings.
+* -text
